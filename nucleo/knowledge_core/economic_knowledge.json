@@ -1,0 +1,58 @@
+[
+    {
+        "author": "Schumpeter",
+        "concept": "destruicao_criativa",
+        "description": "Inovação substitui estruturas antigas gerando ciclos econômicos.",
+        "applications": [
+            "avaliar_inovacao",
+            "risco_tecnologico"
+        ],
+        "variables": [
+            "taxa_inovacao",
+            "entrada_concorrentes"
+        ],
+        "created_at": "2026-02-21T21:11:15.633488"
+    },
+    {
+        "author": "Douglass North",
+        "concept": "instituicoes_economicas",
+        "description": "Instituições reduzem incerteza e estruturam mercados.",
+        "applications": [
+            "analise_bancaria",
+            "governanca"
+        ],
+        "variables": [
+            "estabilidade_regulatoria",
+            "confiança_institucional"
+        ],
+        "created_at": "2026-02-21T21:11:15.633488"
+    },
+    {
+        "author": "Frank Knight",
+        "concept": "incerteza_real",
+        "description": "Diferença entre risco mensurável e incerteza verdadeira.",
+        "applications": [
+            "avaliacao_risco",
+            "investimento"
+        ],
+        "variables": [
+            "volatilidade",
+            "imprevisibilidade"
+        ],
+        "created_at": "2026-02-21T21:11:15.633488"
+    },
+    {
+        "author": "Braudel",
+        "concept": "economia_mundo",
+        "description": "Economia funciona em múltiplos centros simultâneos.",
+        "applications": [
+            "analise_global",
+            "expansao_mercado"
+        ],
+        "variables": [
+            "multipolaridade",
+            "fluxos_comerciais"
+        ],
+        "created_at": "2026-02-21T21:11:15.633488"
+    }
+]

@@ -1,0 +1,16 @@
+{
+    "data": "2026-03-01T18:49:48.808621",
+    "engenharia": {
+        "arquivos_python": 43,
+        "linhas_codigo": 2752,
+        "anos_homem_equivalente": 0.23
+    },
+    "risco_operacional": {
+        "indice_resiliencia_percentual": 100,
+        "nivel": "ALTO"
+    },
+    "capacidade_arrecadacao_teorica": {
+        "receita_diaria_estimada_BRL": 6450,
+        "modelo": "projecao ecossistema digital"
+    }
+}

@@ -1,0 +1,3 @@
+[LOG] Console Mestre iniciado.
+
+[CORE] Encerrando console.

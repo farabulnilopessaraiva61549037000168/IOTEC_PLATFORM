@@ -1,0 +1,1639 @@
+﻿{
+    "projeto":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM",
+    "data_hora":  "2026-03-11 22:24:15",
+    "total_python":  69,
+    "modulos_locais":  [
+                           "",
+                           "__init__",
+                           "AdaptacaoGerente",
+                           "adaptive_gateway",
+                           "ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC",
+                           "audit_logger",
+                           "Auditoria_e_Sabatina_Inteligente",
+                           "auditoria_forense_iotec",
+                           "auditoria_total_iotec",
+                           "auto_library_loader",
+                           "bank_meeting_simulator",
+                           "bom_generator",
+                           "BOOTSTRAP_PROFISSIONAL",
+                           "Commercial_Brain",
+                           "config",
+                           "core_daemon",
+                           "database",
+                           "emergency_trigger",
+                           "ESQUELETO_PYTHON_DO_NÚCLEO_main",
+                           "event_bus",
+                           "EvolutionBrain",
+                           "Fluxo_central_nucleo_central",
+                           "full_spectrum",
+                           "Incorporacoes_Nucleo",
+                           "Incorporacoes_Nucleo_alfa",
+                           "Incorporacoes_Nucleo_V2",
+                           "institucional_brian",
+                           "INSTITUTIONA_ECOSYSTEM_CORE",
+                           "INSTITUTIONAL__ECOSYSTEM_CORE",
+                           "institutional_environment",
+                           "institutional_gateway",
+                           "Interface_Meta_Console",
+                           "IOBooster_Main",
+                           "iotec_boot",
+                           "IOTEC_COMMERCIAL_INTELLIGENCE",
+                           "iotec_kernel_supercode",
+                           "IOTEC_META_CONSOLE",
+                           "iotec_strategic_core",
+                           "KNOWLEDGE_ENGINE",
+                           "main",
+                           "meta_console",
+                           "module_voice_supervisor",
+                           "module_voice_supervisor_continuo",
+                           "nucleo",
+                           "NUCLEO_3_BRAINS_ENGINE",
+                           "nucleo_auto",
+                           "NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA",
+                           "NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER",
+                           "NUCLEO_MASTER_CONSOLE",
+                           "nucleo_perfis_coringa",
+                           "Plataforma_IO_Booster",
+                           "prev_integrada_avancada",
+                           "prevencao_integrada",
+                           "raban_engine",
+                           "reparo_completo_automatico",
+                           "reparo_nucleo",
+                           "report_generator",
+                           "rfq_generator",
+                           "rum",
+                           "run",
+                           "scanner_nucleo_iotec",
+                           "sistema_de_inteligencia_interna",
+                           "StrategicCore",
+                           "Technical_Brain",
+                           "telemetry_receiver",
+                           "teste_voz",
+                           "ThreeBrainsEngine",
+                           "TRANSFORMATION_CORE_ENGINE",
+                           "vitals_analyzer"
+                       ],
+    "imports_internos":  [
+                             {
+                                 "nome":  "modules.nucleo",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "modules.wearable_designer",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "modules.product_variants",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "metrics.architecture_analyzer",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "metrics.risk_analyzer",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "metrics.revenue_analyzer",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "metrics.market_analyzer",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "modules.pricing",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "core.kernel",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "raban_engine",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "auto_library_loader",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "config",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "modules.documentation",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "modules.device_designer",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "core.event_bus",
+                                 "ocorrencias":  1
+                             }
+                         ],
+    "imports_externos":  [
+                             {
+                                 "nome":  "datetime",
+                                 "ocorrencias":  27
+                             },
+                             {
+                                 "nome":  "os",
+                                 "ocorrencias":  19
+                             },
+                             {
+                                 "nome":  "json",
+                                 "ocorrencias":  16
+                             },
+                             {
+                                 "nome":  "time",
+                                 "ocorrencias":  11
+                             },
+                             {
+                                 "nome":  "typing",
+                                 "ocorrencias":  8
+                             },
+                             {
+                                 "nome":  "random",
+                                 "ocorrencias":  6
+                             },
+                             {
+                                 "nome":  "subprocess",
+                                 "ocorrencias":  5
+                             },
+                             {
+                                 "nome":  "sys",
+                                 "ocorrencias":  5
+                             },
+                             {
+                                 "nome":  "dataclasses",
+                                 "ocorrencias":  5
+                             },
+                             {
+                                 "nome":  "http.server",
+                                 "ocorrencias":  5
+                             },
+                             {
+                                 "nome":  "pathlib",
+                                 "ocorrencias":  4
+                             },
+                             {
+                                 "nome":  "threading",
+                                 "ocorrencias":  3
+                             },
+                             {
+                                 "nome":  "math",
+                                 "ocorrencias":  3
+                             },
+                             {
+                                 "nome":  "uuid",
+                                 "ocorrencias":  3
+                             },
+                             {
+                                 "nome":  "pyttsx3",
+                                 "ocorrencias":  2
+                             },
+                             {
+                                 "nome":  "fpdf",
+                                 "ocorrencias":  2
+                             },
+                             {
+                                 "nome":  "statistics",
+                                 "ocorrencias":  2
+                             },
+                             {
+                                 "nome":  "shutil",
+                                 "ocorrencias":  2
+                             },
+                             {
+                                 "nome":  "re",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "importlib.util",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "webbrowser",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "tkinter",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "enum",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "flask",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "pandas",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "engines.loader",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "socketserver",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "hashlib",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "importlib",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "devices.telemetry_receiver",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "health.vitals_analyzer",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "security.emergency_trigger",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "licenses.manager",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "sqlite3",
+                                 "ocorrencias":  1
+                             },
+                             {
+                                 "nome":  "compliance.audit_logger",
+                                 "ocorrencias":  1
+                             }
+                         ],
+    "pacotes_pip":  [
+                        {
+                            "name":  "aiohappyeyeballs",
+                            "version":  "2.6.1"
+                        },
+                        {
+                            "name":  "aiohttp",
+                            "version":  "3.13.3"
+                        },
+                        {
+                            "name":  "aiosignal",
+                            "version":  "1.4.0"
+                        },
+                        {
+                            "name":  "altgraph",
+                            "version":  "0.17.5"
+                        },
+                        {
+                            "name":  "annotated-doc",
+                            "version":  "0.0.4"
+                        },
+                        {
+                            "name":  "annotated-types",
+                            "version":  "0.7.0"
+                        },
+                        {
+                            "name":  "anyio",
+                            "version":  "4.12.1"
+                        },
+                        {
+                            "name":  "asttokens",
+                            "version":  "3.0.1"
+                        },
+                        {
+                            "name":  "attrs",
+                            "version":  "25.4.0"
+                        },
+                        {
+                            "name":  "blinker",
+                            "version":  "1.9.0"
+                        },
+                        {
+                            "name":  "brotlicffi",
+                            "version":  "1.2.0.0"
+                        },
+                        {
+                            "name":  "certifi",
+                            "version":  "2026.1.4"
+                        },
+                        {
+                            "name":  "cffi",
+                            "version":  "2.0.0"
+                        },
+                        {
+                            "name":  "charset-normalizer",
+                            "version":  "3.4.4"
+                        },
+                        {
+                            "name":  "click",
+                            "version":  "8.3.1"
+                        },
+                        {
+                            "name":  "colorama",
+                            "version":  "0.4.6"
+                        },
+                        {
+                            "name":  "comm",
+                            "version":  "0.2.3"
+                        },
+                        {
+                            "name":  "comtypes",
+                            "version":  "1.4.15"
+                        },
+                        {
+                            "name":  "contourpy",
+                            "version":  "1.3.3"
+                        },
+                        {
+                            "name":  "cryptography",
+                            "version":  "46.0.5"
+                        },
+                        {
+                            "name":  "customtkinter",
+                            "version":  "5.2.2"
+                        },
+                        {
+                            "name":  "cycler",
+                            "version":  "0.12.1"
+                        },
+                        {
+                            "name":  "darkdetect",
+                            "version":  "0.8.0"
+                        },
+                        {
+                            "name":  "dash",
+                            "version":  "4.0.0"
+                        },
+                        {
+                            "name":  "decorator",
+                            "version":  "5.2.1"
+                        },
+                        {
+                            "name":  "docutils",
+                            "version":  "0.22.4"
+                        },
+                        {
+                            "name":  "et_xmlfile",
+                            "version":  "2.0.0"
+                        },
+                        {
+                            "name":  "executing",
+                            "version":  "2.2.1"
+                        },
+                        {
+                            "name":  "fastapi",
+                            "version":  "0.128.5"
+                        },
+                        {
+                            "name":  "filetype",
+                            "version":  "1.2.0"
+                        },
+                        {
+                            "name":  "Flask",
+                            "version":  "3.1.2"
+                        },
+                        {
+                            "name":  "fonttools",
+                            "version":  "4.61.1"
+                        },
+                        {
+                            "name":  "frozenlist",
+                            "version":  "1.8.0"
+                        },
+                        {
+                            "name":  "h11",
+                            "version":  "0.16.0"
+                        },
+                        {
+                            "name":  "idna",
+                            "version":  "3.11"
+                        },
+                        {
+                            "name":  "ImageIO",
+                            "version":  "2.37.2"
+                        },
+                        {
+                            "name":  "imageio-ffmpeg",
+                            "version":  "0.6.0"
+                        },
+                        {
+                            "name":  "importlib_metadata",
+                            "version":  "8.7.1"
+                        },
+                        {
+                            "name":  "ipydatawidgets",
+                            "version":  "4.3.5"
+                        },
+                        {
+                            "name":  "ipython",
+                            "version":  "9.10.0"
+                        },
+                        {
+                            "name":  "ipython_pygments_lexers",
+                            "version":  "1.1.1"
+                        },
+                        {
+                            "name":  "ipywidgets",
+                            "version":  "8.1.8"
+                        },
+                        {
+                            "name":  "itsdangerous",
+                            "version":  "2.2.0"
+                        },
+                        {
+                            "name":  "jedi",
+                            "version":  "0.19.2"
+                        },
+                        {
+                            "name":  "Jinja2",
+                            "version":  "3.1.6"
+                        },
+                        {
+                            "name":  "jupyterlab_widgets",
+                            "version":  "3.0.16"
+                        },
+                        {
+                            "name":  "Kivy",
+                            "version":  "2.3.1"
+                        },
+                        {
+                            "name":  "kivy-deps.angle",
+                            "version":  "0.4.0"
+                        },
+                        {
+                            "name":  "kivy-deps.glew",
+                            "version":  "0.3.1"
+                        },
+                        {
+                            "name":  "kivy_deps.sdl2",
+                            "version":  "0.8.0"
+                        },
+                        {
+                            "name":  "Kivy-Garden",
+                            "version":  "0.1.5"
+                        },
+                        {
+                            "name":  "kiwisolver",
+                            "version":  "1.4.9"
+                        },
+                        {
+                            "name":  "lxml",
+                            "version":  "6.0.2"
+                        },
+                        {
+                            "name":  "markdown-it-py",
+                            "version":  "4.0.0"
+                        },
+                        {
+                            "name":  "MarkupSafe",
+                            "version":  "3.0.3"
+                        },
+                        {
+                            "name":  "matplotlib",
+                            "version":  "3.10.8"
+                        },
+                        {
+                            "name":  "matplotlib-inline",
+                            "version":  "0.2.1"
+                        },
+                        {
+                            "name":  "mdurl",
+                            "version":  "0.1.2"
+                        },
+                        {
+                            "name":  "moviepy",
+                            "version":  "2.2.1"
+                        },
+                        {
+                            "name":  "multidict",
+                            "version":  "6.7.1"
+                        },
+                        {
+                            "name":  "narwhals",
+                            "version":  "2.16.0"
+                        },
+                        {
+                            "name":  "nest-asyncio",
+                            "version":  "1.6.0"
+                        },
+                        {
+                            "name":  "numpy",
+                            "version":  "2.4.2"
+                        },
+                        {
+                            "name":  "opencv-python",
+                            "version":  "4.13.0.92"
+                        },
+                        {
+                            "name":  "openpyxl",
+                            "version":  "3.1.5"
+                        },
+                        {
+                            "name":  "packaging",
+                            "version":  "26.0"
+                        },
+                        {
+                            "name":  "pandas",
+                            "version":  "3.0.0"
+                        },
+                        {
+                            "name":  "parso",
+                            "version":  "0.8.6"
+                        },
+                        {
+                            "name":  "pdfminer.six",
+                            "version":  "20251230"
+                        },
+                        {
+                            "name":  "pdfplumber",
+                            "version":  "0.11.9"
+                        },
+                        {
+                            "name":  "pefile",
+                            "version":  "2024.8.26"
+                        },
+                        {
+                            "name":  "pillow",
+                            "version":  "11.3.0"
+                        },
+                        {
+                            "name":  "pip",
+                            "version":  "24.0"
+                        },
+                        {
+                            "name":  "plotly",
+                            "version":  "6.5.2"
+                        },
+                        {
+                            "name":  "proglog",
+                            "version":  "0.1.12"
+                        },
+                        {
+                            "name":  "prompt_toolkit",
+                            "version":  "3.0.52"
+                        },
+                        {
+                            "name":  "propcache",
+                            "version":  "0.4.1"
+                        },
+                        {
+                            "name":  "pure_eval",
+                            "version":  "0.2.3"
+                        },
+                        {
+                            "name":  "pyarrow",
+                            "version":  "23.0.0"
+                        },
+                        {
+                            "name":  "pycparser",
+                            "version":  "3.0"
+                        },
+                        {
+                            "name":  "pydantic",
+                            "version":  "2.12.5"
+                        },
+                        {
+                            "name":  "pydantic_core",
+                            "version":  "2.41.5"
+                        },
+                        {
+                            "name":  "pygame",
+                            "version":  "2.6.1"
+                        },
+                        {
+                            "name":  "pyglet",
+                            "version":  "2.1.13"
+                        },
+                        {
+                            "name":  "Pygments",
+                            "version":  "2.19.2"
+                        },
+                        {
+                            "name":  "pyinstaller",
+                            "version":  "6.19.0"
+                        },
+                        {
+                            "name":  "pyinstaller-hooks-contrib",
+                            "version":  "2026.2"
+                        },
+                        {
+                            "name":  "pyparsing",
+                            "version":  "3.3.2"
+                        },
+                        {
+                            "name":  "pypdfium2",
+                            "version":  "5.4.0"
+                        },
+                        {
+                            "name":  "pypiwin32",
+                            "version":  "223"
+                        },
+                        {
+                            "name":  "PyQt5",
+                            "version":  "5.15.11"
+                        },
+                        {
+                            "name":  "PyQt5-Qt5",
+                            "version":  "5.15.2"
+                        },
+                        {
+                            "name":  "PyQt5_sip",
+                            "version":  "12.18.0"
+                        },
+                        {
+                            "name":  "python-dateutil",
+                            "version":  "2.9.0.post0"
+                        },
+                        {
+                            "name":  "python-docx",
+                            "version":  "1.2.0"
+                        },
+                        {
+                            "name":  "python-dotenv",
+                            "version":  "1.2.1"
+                        },
+                        {
+                            "name":  "pythreejs",
+                            "version":  "2.4.2"
+                        },
+                        {
+                            "name":  "pyttsx3",
+                            "version":  "2.99"
+                        },
+                        {
+                            "name":  "pywin32",
+                            "version":  "311"
+                        },
+                        {
+                            "name":  "pywin32-ctypes",
+                            "version":  "0.2.3"
+                        },
+                        {
+                            "name":  "reportlab",
+                            "version":  "4.4.10"
+                        },
+                        {
+                            "name":  "requests",
+                            "version":  "2.32.5"
+                        },
+                        {
+                            "name":  "retrying",
+                            "version":  "1.4.2"
+                        },
+                        {
+                            "name":  "rich",
+                            "version":  "14.3.2"
+                        },
+                        {
+                            "name":  "schedule",
+                            "version":  "1.2.2"
+                        },
+                        {
+                            "name":  "seaborn",
+                            "version":  "0.13.2"
+                        },
+                        {
+                            "name":  "setuptools",
+                            "version":  "65.5.0"
+                        },
+                        {
+                            "name":  "six",
+                            "version":  "1.17.0"
+                        },
+                        {
+                            "name":  "sounddevice",
+                            "version":  "0.5.5"
+                        },
+                        {
+                            "name":  "stack-data",
+                            "version":  "0.6.3"
+                        },
+                        {
+                            "name":  "starlette",
+                            "version":  "0.52.1"
+                        },
+                        {
+                            "name":  "tabulate",
+                            "version":  "0.9.0"
+                        },
+                        {
+                            "name":  "tqdm",
+                            "version":  "4.67.3"
+                        },
+                        {
+                            "name":  "traitlets",
+                            "version":  "5.14.3"
+                        },
+                        {
+                            "name":  "traittypes",
+                            "version":  "0.2.3"
+                        },
+                        {
+                            "name":  "typing_extensions",
+                            "version":  "4.15.0"
+                        },
+                        {
+                            "name":  "typing-inspection",
+                            "version":  "0.4.2"
+                        },
+                        {
+                            "name":  "tzdata",
+                            "version":  "2025.3"
+                        },
+                        {
+                            "name":  "urllib3",
+                            "version":  "2.6.3"
+                        },
+                        {
+                            "name":  "uvicorn",
+                            "version":  "0.40.0"
+                        },
+                        {
+                            "name":  "vtk",
+                            "version":  "9.6.0"
+                        },
+                        {
+                            "name":  "watchdog",
+                            "version":  "6.0.0"
+                        },
+                        {
+                            "name":  "wcwidth",
+                            "version":  "0.6.0"
+                        },
+                        {
+                            "name":  "websockets",
+                            "version":  "16.0"
+                        },
+                        {
+                            "name":  "Werkzeug",
+                            "version":  "3.1.5"
+                        },
+                        {
+                            "name":  "widgetsnbextension",
+                            "version":  "4.0.15"
+                        },
+                        {
+                            "name":  "xlrd",
+                            "version":  "2.0.2"
+                        },
+                        {
+                            "name":  "xlsxwriter",
+                            "version":  "3.2.9"
+                        },
+                        {
+                            "name":  "yarl",
+                            "version":  "1.22.0"
+                        },
+                        {
+                            "name":  "zipp",
+                            "version":  "3.23.0"
+                        }
+                    ],
+    "externas_disponiveis":  [
+                                 "flask",
+                                 "pandas",
+                                 "pyttsx3"
+                             ],
+    "externas_ausentes":  [
+                              "compliance.audit_logger",
+                              "dataclasses",
+                              "datetime",
+                              "devices.telemetry_receiver",
+                              "engines.loader",
+                              "enum",
+                              "fpdf",
+                              "hashlib",
+                              "health.vitals_analyzer",
+                              "http.server",
+                              "importlib",
+                              "importlib.util",
+                              "json",
+                              "licenses.manager",
+                              "math",
+                              "os",
+                              "pathlib",
+                              "random",
+                              "re",
+                              "security.emergency_trigger",
+                              "shutil",
+                              "socketserver",
+                              "sqlite3",
+                              "statistics",
+                              "subprocess",
+                              "sys",
+                              "threading",
+                              "time",
+                              "tkinter",
+                              "typing",
+                              "uuid",
+                              "webbrowser"
+                          ],
+    "analise_arquivo_a_arquivo":  [
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\.py",
+                                          "relativo":  "modules\\.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "time"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\AdaptacaoGerente.py",
+                                          "relativo":  "modules\\AdaptacaoGerente.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\adaptive_gateway.py",
+                                          "relativo":  "modules\\adaptive_gateway.py",
+                                          "imports_internos":  [
+                                                                   "auto_library_loader"
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "http.server",
+                                                                   "socketserver"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                                          "relativo":  "modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Auditoria_e_Sabatina_Inteligente.py",
+                                          "relativo":  "modules\\Auditoria_e_Sabatina_Inteligente.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\auditoria_forense_iotec.py",
+                                          "relativo":  "modules\\auditoria_forense_iotec.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "os"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\auditoria_total_iotec.py",
+                                          "relativo":  "modules\\auditoria_total_iotec.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "hashlib",
+                                                                   "json",
+                                                                   "os"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\audit_logger.py",
+                                          "relativo":  "modules\\audit_logger.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\auto_library_loader.py",
+                                          "relativo":  "modules\\auto_library_loader.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "importlib",
+                                                                   "subprocess",
+                                                                   "sys"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\bank_meeting_simulator.py",
+                                          "relativo":  "modules\\bank_meeting_simulator.py",
+                                          "imports_internos":  [
+                                                                   "raban_engine"
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "flask",
+                                                                   "json",
+                                                                   "os"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\bom_generator.py",
+                                          "relativo":  "modules\\bom_generator.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "json",
+                                                                   "pandas"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\BOOTSTRAP_PROFISSIONAL.py",
+                                          "relativo":  "modules\\BOOTSTRAP_PROFISSIONAL.py",
+                                          "imports_internos":  [
+                                                                   "core.kernel"
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "engines.loader",
+                                                                   "licenses.manager"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Commercial_Brain.py",
+                                          "relativo":  "modules\\Commercial_Brain.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\config.py",
+                                          "relativo":  "modules\\config.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\core_daemon.py",
+                                          "relativo":  "modules\\core_daemon.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "os",
+                                                                   "subprocess",
+                                                                   "time"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\database.py",
+                                          "relativo":  "modules\\database.py",
+                                          "imports_internos":  [
+                                                                   "config"
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "sqlite3"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\emergency_trigger.py",
+                                          "relativo":  "modules\\emergency_trigger.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                                          "relativo":  "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                                          "imports_internos":  [
+                                                                   "core.event_bus"
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "compliance.audit_logger",
+                                                                   "devices.telemetry_receiver",
+                                                                   "health.vitals_analyzer",
+                                                                   "security.emergency_trigger"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\event_bus.py",
+                                          "relativo":  "modules\\event_bus.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\EvolutionBrain.py",
+                                          "relativo":  "modules\\EvolutionBrain.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Fluxo_central_nucleo_central.py",
+                                          "relativo":  "modules\\Fluxo_central_nucleo_central.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\full_spectrum.py",
+                                          "relativo":  "modules\\full_spectrum.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Incorporacoes_Nucleo.py",
+                                          "relativo":  "modules\\Incorporacoes_Nucleo.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "math",
+                                                                   "typing"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Incorporacoes_Nucleo_alfa.py",
+                                          "relativo":  "modules\\Incorporacoes_Nucleo_alfa.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "math",
+                                                                   "typing"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Incorporacoes_Nucleo_V2.py",
+                                          "relativo":  "modules\\Incorporacoes_Nucleo_V2.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "math",
+                                                                   "time",
+                                                                   "typing"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\institucional_brian.py",
+                                          "relativo":  "modules\\institucional_brian.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\institutional_environment.py",
+                                          "relativo":  "modules\\institutional_environment.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\institutional_gateway.py",
+                                          "relativo":  "modules\\institutional_gateway.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "http.server",
+                                                                   "json"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                                          "relativo":  "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "dataclasses",
+                                                                   "statistics",
+                                                                   "time",
+                                                                   "typing",
+                                                                   "uuid"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                                          "relativo":  "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "dataclasses",
+                                                                   "statistics",
+                                                                   "time",
+                                                                   "typing",
+                                                                   "uuid"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Interface_Meta_Console.py",
+                                          "relativo":  "modules\\Interface_Meta_Console.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\IOBooster_Main.py",
+                                          "relativo":  "modules\\IOBooster_Main.py",
+                                          "imports_internos":  [
+                                                                   "modules.device_designer",
+                                                                   "modules.documentation",
+                                                                   "modules.pricing",
+                                                                   "modules.product_variants",
+                                                                   "modules.wearable_designer"
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\iotec_boot.py",
+                                          "relativo":  "modules\\iotec_boot.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "os",
+                                                                   "sys",
+                                                                   "tkinter"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                                          "relativo":  "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "os",
+                                                                   "pathlib"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\iotec_kernel_supercode.py",
+                                          "relativo":  "modules\\iotec_kernel_supercode.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "dataclasses",
+                                                                   "enum",
+                                                                   "time",
+                                                                   "typing",
+                                                                   "uuid"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\IOTEC_META_CONSOLE.py",
+                                          "relativo":  "modules\\IOTEC_META_CONSOLE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "subprocess"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\iotec_strategic_core.py",
+                                          "relativo":  "modules\\iotec_strategic_core.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "dataclasses",
+                                                                   "time",
+                                                                   "typing"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\KNOWLEDGE_ENGINE.py",
+                                          "relativo":  "modules\\KNOWLEDGE_ENGINE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "os"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\main.py",
+                                          "relativo":  "modules\\main.py",
+                                          "imports_internos":  [
+                                                                   "modules.nucleo"
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "os",
+                                                                   "sys"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\meta_console.py",
+                                          "relativo":  "modules\\meta_console.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\module_voice_supervisor.py",
+                                          "relativo":  "modules\\module_voice_supervisor.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "os",
+                                                                   "pyttsx3"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\module_voice_supervisor_continuo.py",
+                                          "relativo":  "modules\\module_voice_supervisor_continuo.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "os",
+                                                                   "pyttsx3",
+                                                                   "threading",
+                                                                   "time"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\nucleo.py",
+                                          "relativo":  "modules\\nucleo.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                                          "relativo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "os",
+                                                                   "pathlib"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\nucleo_auto.py",
+                                          "relativo":  "modules\\nucleo_auto.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "os"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\nucleo_perfis_coringa.py",
+                                          "relativo":  "modules\\nucleo_perfis_coringa.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "http.server",
+                                                                   "json",
+                                                                   "random",
+                                                                   "threading",
+                                                                   "time"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                                          "relativo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "random"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                                          "relativo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "json",
+                                                                   "random"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Plataforma_IO_Booster.py",
+                                          "relativo":  "modules\\Plataforma_IO_Booster.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\prevencao_integrada.py",
+                                          "relativo":  "modules\\prevencao_integrada.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "random",
+                                                                   "time"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\prev_integrada_avancada.py",
+                                          "relativo":  "modules\\prev_integrada_avancada.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "http.server",
+                                                                   "json",
+                                                                   "random",
+                                                                   "threading",
+                                                                   "time"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\raban_engine.py",
+                                          "relativo":  "modules\\raban_engine.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "dataclasses",
+                                                                   "datetime",
+                                                                   "json"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\reparo_completo_automatico.py",
+                                          "relativo":  "modules\\reparo_completo_automatico.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\reparo_nucleo.py",
+                                          "relativo":  "modules\\reparo_nucleo.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "os",
+                                                                   "re",
+                                                                   "shutil",
+                                                                   "subprocess",
+                                                                   "sys"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\report_generator.py",
+                                          "relativo":  "modules\\report_generator.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "fpdf"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\rfq_generator.py",
+                                          "relativo":  "modules\\rfq_generator.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "fpdf",
+                                                                   "json"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\rum.py",
+                                          "relativo":  "modules\\rum.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "os",
+                                                                   "subprocess",
+                                                                   "sys"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\run.py",
+                                          "relativo":  "modules\\run.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "http.server",
+                                                                   "os",
+                                                                   "webbrowser"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\scanner_nucleo_iotec.py",
+                                          "relativo":  "modules\\scanner_nucleo_iotec.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "os"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\sistema_de_inteligencia_interna.py",
+                                          "relativo":  "modules\\sistema_de_inteligencia_interna.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "random",
+                                                                   "typing"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\StrategicCore.py",
+                                          "relativo":  "modules\\StrategicCore.py",
+                                          "imports_internos":  [
+                                                                   "metrics.architecture_analyzer",
+                                                                   "metrics.market_analyzer",
+                                                                   "metrics.revenue_analyzer",
+                                                                   "metrics.risk_analyzer"
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Technical_Brain.py",
+                                          "relativo":  "modules\\Technical_Brain.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "os",
+                                                                   "pathlib"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\telemetry_receiver.py",
+                                          "relativo":  "modules\\telemetry_receiver.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\teste_voz.py",
+                                          "relativo":  "modules\\teste_voz.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\ThreeBrainsEngine.py",
+                                          "relativo":  "modules\\ThreeBrainsEngine.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\TRANSFORMATION_CORE_ENGINE.py",
+                                          "relativo":  "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "importlib.util",
+                                                                   "os"
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\vitals_analyzer.py",
+                                          "relativo":  "modules\\vitals_analyzer.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\__init__.py",
+                                          "relativo":  "modules\\__init__.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+
+                                                               ]
+                                      },
+                                      {
+                                          "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                                          "relativo":  "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                                          "imports_internos":  [
+
+                                                               ],
+                                          "imports_externos":  [
+                                                                   "datetime",
+                                                                   "os",
+                                                                   "pathlib",
+                                                                   "shutil"
+                                                               ]
+                                      }
+                                  ]
+}

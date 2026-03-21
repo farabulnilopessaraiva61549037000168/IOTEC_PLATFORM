@@ -1,0 +1,10 @@
+{
+    "painel": "executivo",
+    "gerado_em": "2026-02-18 12:07:44.303073",
+    "itens": [
+        {
+            "arquivo": "supervisor.log",
+            "local": "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\logs\\supervisor.log"
+        }
+    ]
+}

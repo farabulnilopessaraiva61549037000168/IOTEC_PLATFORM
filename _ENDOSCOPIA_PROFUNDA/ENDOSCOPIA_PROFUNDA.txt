@@ -1,0 +1,154 @@
+============================================================
+INVESTIGACAO PROFUNDA - ENDOSCOPIA DO SISTEMA INTERNO
+Projeto: C:\Users\Bruno Lopes\IOTEC_PLATFORM
+Data/Hora: 2026-03-11 22:19:19
+============================================================
+
+RESUMO EXECUTIVO
+- Pastas totais: 30
+- Arquivos totais: 199
+- Arquivos Python: 69
+- Arquivos com __main__: 37
+- Motores provaveis (score >= 20): 41
+- Motores ocultos sem __main__ (score >= 20): 6
+- Arquivos com importacao dinamica: 2
+- Arquivos com supervisao/daemon/monitor: 6
+- Arquivos com servico HTTP/web: 7
+- Arquivos com sinais de dados/DB: 5
+
+PASTAS RAIZ
+- backend
+- core
+- frontend
+- logs
+- marketplace
+- modules
+- modules_extra
+- nucleo
+- PAINEIS
+- scripts
+- state
+- _ATAS
+- _AUDITORIA
+- _AUTOPSIA_NUCLEO
+- _ENDOSCOPIA_PROFUNDA
+- _RANKING_MAIN
+- __pycache__
+
+TOP 20 MOTORES MAIS FORTES
+- modules\nucleo_perfis_coringa.py | score=106.68 | main=True | classes=5 | funcoes=13 | internos=0 | externos=5 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes,supervisao,servico_http
+- modules\INSTITUTIONAL__ECOSYSTEM_CORE.py | score=101.08 | main=True | classes=7 | funcoes=11 | internos=0 | externos=5 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes
+- modules\INSTITUTIONA_ECOSYSTEM_CORE.py | score=101.08 | main=True | classes=7 | funcoes=11 | internos=0 | externos=5 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes
+- modules\iotec_kernel_supercode.py | score=92.64 | main=True | classes=6 | funcoes=10 | internos=0 | externos=5 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes
+- modules\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py | score=90.88 | main=True | classes=4 | funcoes=17 | internos=0 | externos=3 | motivos=tem_main,muitas_classes,muitas_funcoes
+- modules\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py | score=90.88 | main=True | classes=4 | funcoes=17 | internos=0 | externos=3 | motivos=tem_main,muitas_classes,muitas_funcoes
+- modules\iotec_strategic_core.py | score=89.48 | main=True | classes=5 | funcoes=12 | internos=0 | externos=3 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes
+- modules\prev_integrada_avancada.py | score=76.24 | main=True | classes=3 | funcoes=9 | internos=0 | externos=5 | motivos=tem_main,muitas_classes,muitas_funcoes,supervisao,servico_http
+- modules\TRANSFORMATION_CORE_ENGINE.py | score=74.88 | main=True | classes=3 | funcoes=8 | internos=0 | externos=3 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes,importacao_dinamica
+- modules\KNOWLEDGE_ENGINE.py | score=73.32 | main=True | classes=3 | funcoes=10 | internos=0 | externos=3 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes
+- modules\NUCLEO_3_BRAINS_ENGINE.py | score=68.4 | main=True | classes=4 | funcoes=6 | internos=0 | externos=4 | motivos=tem_main,nome_de_motor,muitas_classes,muitas_funcoes
+- modules\Incorporacoes_Nucleo_V2.py | score=58.96 | main=True | classes=1 | funcoes=8 | internos=0 | externos=4 | motivos=tem_main,nome_de_motor,muitas_funcoes
+- modules_extra\NUCLEO_MASTER_CONSOLE.py | score=55.44 | main=True | classes=1 | funcoes=7 | internos=0 | externos=4 | motivos=tem_main,nome_de_motor,muitas_funcoes
+- modules\raban_engine.py | score=53.64 | main=True | classes=1 | funcoes=7 | internos=0 | externos=3 | motivos=tem_main,nome_de_motor,muitas_funcoes
+- modules\prevencao_integrada.py | score=53.2 | main=True | classes=2 | funcoes=7 | internos=0 | externos=2 | motivos=tem_main,muitas_funcoes,supervisao
+- modules\adaptive_gateway.py | score=52.16 | main=True | classes=1 | funcoes=3 | internos=1 | externos=3 | motivos=tem_main,nome_de_motor,servico_http
+- modules\module_voice_supervisor_continuo.py | score=50.44 | main=True | classes=0 | funcoes=4 | internos=0 | externos=6 | motivos=tem_main,nome_de_motor,supervisao
+- modules\institutional_gateway.py | score=50.28 | main=True | classes=1 | funcoes=4 | internos=0 | externos=3 | motivos=tem_main,nome_de_motor,servico_http
+- modules\IOBooster_Main.py | score=48.64 | main=True | classes=0 | funcoes=1 | internos=5 | externos=0 | motivos=tem_main,conecta_modulos_internos
+- modules\StrategicCore.py | score=48.04 | main=False | classes=1 | funcoes=2 | internos=4 | externos=0 | motivos=nome_de_motor,conecta_modulos_internos
+
+MOTORES OCULTOS SEM __main__
+- modules\StrategicCore.py | score=48.04 | classes=1 | funcoes=2 | motivos=nome_de_motor,conecta_modulos_internos
+- modules\meta_console.py | score=28.96 | classes=1 | funcoes=5 | motivos=nome_de_motor
+- modules\reparo_nucleo.py | score=23 | classes=0 | funcoes=1 | motivos=nome_de_motor
+- modules\Technical_Brain.py | score=22.56 | classes=1 | funcoes=1 | motivos=nome_de_motor
+- modules\database.py | score=20.36 | classes=0 | funcoes=2 | motivos=dados_db
+- modules\ThreeBrainsEngine.py | score=20.08 | classes=1 | funcoes=2 | motivos=nome_de_motor
+
+ARQUIVOS COM IMPORTACAO DINAMICA
+- modules\auto_library_loader.py
+- modules\TRANSFORMATION_CORE_ENGINE.py
+
+ARQUIVOS COM PERFIL DE SUPERVISAO
+- modules\core_daemon.py
+- modules\module_voice_supervisor.py
+- modules\module_voice_supervisor_continuo.py
+- modules\nucleo_perfis_coringa.py
+- modules\prevencao_integrada.py
+- modules\prev_integrada_avancada.py
+
+ARQUIVOS COM PERFIL HTTP/WEB
+- modules\adaptive_gateway.py
+- modules\bank_meeting_simulator.py
+- modules\institutional_gateway.py
+- modules\nucleo_perfis_coringa.py
+- modules\prev_integrada_avancada.py
+- modules\run.py
+- modules\scanner_nucleo_iotec.py
+
+ARQUIVOS COM PERFIL DADOS/DB
+- modules\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py
+- modules\bom_generator.py
+- modules\config.py
+- modules\database.py
+- modules\rfq_generator.py
+
+TOP IMPORTS INTERNOS
+- modules.nucleo | 1x
+- modules.wearable_designer | 1x
+- modules.product_variants | 1x
+- metrics.architecture_analyzer | 1x
+- metrics.risk_analyzer | 1x
+- metrics.revenue_analyzer | 1x
+- metrics.market_analyzer | 1x
+- modules.pricing | 1x
+- core.kernel | 1x
+- raban_engine | 1x
+- auto_library_loader | 1x
+- config | 1x
+- modules.documentation | 1x
+- modules.device_designer | 1x
+- core.event_bus | 1x
+
+TOP IMPORTS EXTERNOS
+- datetime | 27x
+- os | 19x
+- json | 16x
+- time | 11x
+- typing | 8x
+- random | 6x
+- subprocess | 5x
+- sys | 5x
+- dataclasses | 5x
+- http.server | 5x
+- pathlib | 4x
+- threading | 3x
+- math | 3x
+- uuid | 3x
+- pyttsx3 | 2x
+- fpdf | 2x
+- statistics | 2x
+- shutil | 2x
+- re | 1x
+- importlib.util | 1x
+- webbrowser | 1x
+- tkinter | 1x
+- enum | 1x
+- flask | 1x
+- pandas | 1x
+- engines.loader | 1x
+- socketserver | 1x
+- hashlib | 1x
+- importlib | 1x
+- devices.telemetry_receiver | 1x
+
+AVALIACAO FINAL
+1. Esta endoscopia mede visibilidade estrutural, motores aparentes, motores ocultos, dinamica de importacao e sinais de runtime.
+2. Ela e mais profunda do que a auditoria inicial, mas ainda depende do que esta salvo localmente no projeto.
+3. Se houver codigo retido fora da arvore local, ele nao aparecera aqui.
+4. O resultado principal deve ser lido em conjunto com os top motores, motores ocultos e sinais de supervisao/importacao dinamica.
+
+ARQUIVOS GERADOS
+- TXT: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_ENDOSCOPIA_PROFUNDA\ENDOSCOPIA_PROFUNDA.txt
+- JSON: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_ENDOSCOPIA_PROFUNDA\ENDOSCOPIA_PROFUNDA.json
+============================================================

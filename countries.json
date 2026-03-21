@@ -1,0 +1,10 @@
+[
+  {"name": "Brasil", "region": "América do Sul", "priority": "alta"},
+  {"name": "Estados Unidos", "region": "América do Norte", "priority": "alta"},
+  {"name": "China", "region": "Ásia", "priority": "alta"},
+  {"name": "França", "region": "Europa", "priority": "média"},
+  {"name": "Alemanha", "region": "Europa", "priority": "média"},
+  {"name": "Índia", "region": "Ásia", "priority": "alta"},
+  {"name": "Japão", "region": "Ásia", "priority": "média"},
+  {"name": "África do Sul", "region": "África", "priority": "média"}
+]

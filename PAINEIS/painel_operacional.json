@@ -1,0 +1,14 @@
+{
+    "painel": "operacional",
+    "gerado_em": "2026-02-18 12:07:44.308819",
+    "itens": [
+        {
+            "arquivo": "MAPA_NUCLEO.json",
+            "local": "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\MAPA_NUCLEO.json"
+        },
+        {
+            "arquivo": "last_state.json",
+            "local": "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\state\\last_state.json"
+        }
+    ]
+}

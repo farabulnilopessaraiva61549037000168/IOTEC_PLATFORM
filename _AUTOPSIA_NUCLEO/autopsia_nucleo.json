@@ -1,0 +1,2599 @@
+﻿{
+    "projeto":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM",
+    "data_hora":  "2026-03-11 21:51:08",
+    "total_python":  69,
+    "total_com_main":  37,
+    "total_sem_main":  32,
+    "candidatos_boot":  [
+                            "modules\\core_daemon.py",
+                            "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                            "modules\\Incorporacoes_Nucleo.py",
+                            "modules\\Incorporacoes_Nucleo_alfa.py",
+                            "modules\\Incorporacoes_Nucleo_V2.py",
+                            "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                            "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                            "modules\\IOBooster_Main.py",
+                            "modules\\iotec_boot.py",
+                            "modules\\iotec_kernel_supercode.py",
+                            "modules\\IOTEC_META_CONSOLE.py",
+                            "modules\\iotec_strategic_core.py",
+                            "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                            "modules\\nucleo_perfis_coringa.py",
+                            "modules\\run.py",
+                            "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                            "modules_extra\\NUCLEO_MASTER_CONSOLE.py"
+                        ],
+    "orfaos_provaveis":  [
+                             "modules\\.py",
+                             "modules\\AdaptacaoGerente.py",
+                             "modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                             "modules\\Auditoria_e_Sabatina_Inteligente.py",
+                             "modules\\auditoria_forense_iotec.py",
+                             "modules\\auditoria_total_iotec.py",
+                             "modules\\audit_logger.py",
+                             "modules\\BOOTSTRAP_PROFISSIONAL.py",
+                             "modules\\Commercial_Brain.py",
+                             "modules\\config.py",
+                             "modules\\database.py",
+                             "modules\\emergency_trigger.py",
+                             "modules\\event_bus.py",
+                             "modules\\EvolutionBrain.py",
+                             "modules\\Fluxo_central_nucleo_central.py",
+                             "modules\\full_spectrum.py",
+                             "modules\\Interface_Meta_Console.py",
+                             "modules\\main.py",
+                             "modules\\meta_console.py",
+                             "modules\\nucleo.py",
+                             "modules\\nucleo_auto.py",
+                             "modules\\Plataforma_IO_Booster.py",
+                             "modules\\reparo_completo_automatico.py",
+                             "modules\\reparo_nucleo.py",
+                             "modules\\scanner_nucleo_iotec.py",
+                             "modules\\StrategicCore.py",
+                             "modules\\Technical_Brain.py",
+                             "modules\\telemetry_receiver.py",
+                             "modules\\teste_voz.py",
+                             "modules\\ThreeBrainsEngine.py",
+                             "modules\\vitals_analyzer.py",
+                             "modules\\__init__.py"
+                         ],
+    "conflitos_nome_base":  [
+                                {
+                                    "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                                    "arquivos":  [
+                                                     "modules\\.py",
+                                                     "modules\\AdaptacaoGerente.py",
+                                                     "modules\\adaptive_gateway.py",
+                                                     "modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                                                     "modules\\Auditoria_e_Sabatina_Inteligente.py",
+                                                     "modules\\auditoria_forense_iotec.py",
+                                                     "modules\\auditoria_total_iotec.py",
+                                                     "modules\\audit_logger.py",
+                                                     "modules\\auto_library_loader.py",
+                                                     "modules\\bank_meeting_simulator.py",
+                                                     "modules\\bom_generator.py",
+                                                     "modules\\BOOTSTRAP_PROFISSIONAL.py",
+                                                     "modules\\Commercial_Brain.py",
+                                                     "modules\\config.py",
+                                                     "modules\\core_daemon.py",
+                                                     "modules\\database.py",
+                                                     "modules\\emergency_trigger.py",
+                                                     "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                                                     "modules\\event_bus.py",
+                                                     "modules\\EvolutionBrain.py",
+                                                     "modules\\Fluxo_central_nucleo_central.py",
+                                                     "modules\\full_spectrum.py",
+                                                     "modules\\Incorporacoes_Nucleo.py",
+                                                     "modules\\Incorporacoes_Nucleo_alfa.py",
+                                                     "modules\\Incorporacoes_Nucleo_V2.py",
+                                                     "modules\\institucional_brian.py",
+                                                     "modules\\institutional_environment.py",
+                                                     "modules\\institutional_gateway.py",
+                                                     "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                                                     "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                                                     "modules\\Interface_Meta_Console.py",
+                                                     "modules\\IOBooster_Main.py",
+                                                     "modules\\iotec_boot.py",
+                                                     "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                                                     "modules\\iotec_kernel_supercode.py",
+                                                     "modules\\IOTEC_META_CONSOLE.py",
+                                                     "modules\\iotec_strategic_core.py",
+                                                     "modules\\KNOWLEDGE_ENGINE.py",
+                                                     "modules\\main.py",
+                                                     "modules\\meta_console.py",
+                                                     "modules\\module_voice_supervisor.py",
+                                                     "modules\\module_voice_supervisor_continuo.py",
+                                                     "modules\\nucleo.py",
+                                                     "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                                                     "modules\\nucleo_auto.py",
+                                                     "modules\\nucleo_perfis_coringa.py",
+                                                     "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                                                     "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                                                     "modules\\Plataforma_IO_Booster.py",
+                                                     "modules\\prevencao_integrada.py",
+                                                     "modules\\prev_integrada_avancada.py",
+                                                     "modules\\raban_engine.py",
+                                                     "modules\\reparo_completo_automatico.py",
+                                                     "modules\\reparo_nucleo.py",
+                                                     "modules\\report_generator.py",
+                                                     "modules\\rfq_generator.py",
+                                                     "modules\\rum.py",
+                                                     "modules\\run.py",
+                                                     "modules\\scanner_nucleo_iotec.py",
+                                                     "modules\\sistema_de_inteligencia_interna.py",
+                                                     "modules\\StrategicCore.py",
+                                                     "modules\\Technical_Brain.py",
+                                                     "modules\\telemetry_receiver.py",
+                                                     "modules\\teste_voz.py",
+                                                     "modules\\ThreeBrainsEngine.py",
+                                                     "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                                                     "modules\\vitals_analyzer.py",
+                                                     "modules\\__init__.py",
+                                                     "modules_extra\\NUCLEO_MASTER_CONSOLE.py"
+                                                 ]
+                                }
+                            ],
+    "top_estruturados":  [
+                             {
+                                 "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                                 "score":  24,
+                                 "classes":  4,
+                                 "funcoes":  17,
+                                 "imports":  3
+                             },
+                             {
+                                 "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                                 "score":  24,
+                                 "classes":  4,
+                                 "funcoes":  17,
+                                 "imports":  3
+                             },
+                             {
+                                 "arquivo":  "modules\\nucleo_perfis_coringa.py",
+                                 "score":  23,
+                                 "classes":  5,
+                                 "funcoes":  13,
+                                 "imports":  5
+                             },
+                             {
+                                 "arquivo":  "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                                 "score":  23,
+                                 "classes":  7,
+                                 "funcoes":  11,
+                                 "imports":  5
+                             },
+                             {
+                                 "arquivo":  "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                                 "score":  23,
+                                 "classes":  7,
+                                 "funcoes":  11,
+                                 "imports":  5
+                             },
+                             {
+                                 "arquivo":  "modules\\iotec_kernel_supercode.py",
+                                 "score":  21,
+                                 "classes":  6,
+                                 "funcoes":  10,
+                                 "imports":  5
+                             },
+                             {
+                                 "arquivo":  "modules\\iotec_strategic_core.py",
+                                 "score":  20,
+                                 "classes":  5,
+                                 "funcoes":  12,
+                                 "imports":  3
+                             },
+                             {
+                                 "arquivo":  "modules\\prev_integrada_avancada.py",
+                                 "score":  17,
+                                 "classes":  3,
+                                 "funcoes":  9,
+                                 "imports":  5
+                             },
+                             {
+                                 "arquivo":  "modules\\KNOWLEDGE_ENGINE.py",
+                                 "score":  16,
+                                 "classes":  3,
+                                 "funcoes":  10,
+                                 "imports":  3
+                             },
+                             {
+                                 "arquivo":  "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                                 "score":  14,
+                                 "classes":  3,
+                                 "funcoes":  8,
+                                 "imports":  3
+                             },
+                             {
+                                 "arquivo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                                 "score":  14,
+                                 "classes":  4,
+                                 "funcoes":  6,
+                                 "imports":  4
+                             },
+                             {
+                                 "arquivo":  "modules\\Incorporacoes_Nucleo_V2.py",
+                                 "score":  13,
+                                 "classes":  1,
+                                 "funcoes":  8,
+                                 "imports":  4
+                             },
+                             {
+                                 "arquivo":  "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                                 "score":  12,
+                                 "classes":  1,
+                                 "funcoes":  7,
+                                 "imports":  4
+                             },
+                             {
+                                 "arquivo":  "modules\\prevencao_integrada.py",
+                                 "score":  11,
+                                 "classes":  2,
+                                 "funcoes":  7,
+                                 "imports":  2
+                             },
+                             {
+                                 "arquivo":  "modules\\raban_engine.py",
+                                 "score":  11,
+                                 "classes":  1,
+                                 "funcoes":  7,
+                                 "imports":  3
+                             },
+                             {
+                                 "arquivo":  "modules\\module_voice_supervisor_continuo.py",
+                                 "score":  10,
+                                 "classes":  0,
+                                 "funcoes":  4,
+                                 "imports":  6
+                             },
+                             {
+                                 "arquivo":  "modules\\bank_meeting_simulator.py",
+                                 "score":  10,
+                                 "classes":  0,
+                                 "funcoes":  5,
+                                 "imports":  5
+                             },
+                             {
+                                 "arquivo":  "modules\\sistema_de_inteligencia_interna.py",
+                                 "score":  10,
+                                 "classes":  1,
+                                 "funcoes":  6,
+                                 "imports":  3
+                             },
+                             {
+                                 "arquivo":  "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                                 "score":  9,
+                                 "classes":  0,
+                                 "funcoes":  5,
+                                 "imports":  4
+                             },
+                             {
+                                 "arquivo":  "modules\\Incorporacoes_Nucleo.py",
+                                 "score":  9,
+                                 "classes":  1,
+                                 "funcoes":  5,
+                                 "imports":  3
+                             }
+                         ],
+    "arquivos":  [
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\.py",
+                         "relativo":  "modules\\.py",
+                         "nome":  ".py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.15,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  1,
+                         "imports":  "time",
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "time"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\AdaptacaoGerente.py",
+                         "relativo":  "modules\\AdaptacaoGerente.py",
+                         "nome":  "AdaptacaoGerente.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.44,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  3,
+                         "classes":  [
+                                         "AdaptacaoGerente"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "avaliar_perfil",
+                                         "responder_pergunta"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\adaptive_gateway.py",
+                         "relativo":  "modules\\adaptive_gateway.py",
+                         "nome":  "adaptive_gateway.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  2.84,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  3,
+                         "classes":  [
+                                         "AdaptiveRequestHandler"
+                                     ],
+                         "funcoes":  [
+                                         "do_GET",
+                                         "log_message",
+                                         "start_adaptive_gateway"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "auto_library_loader",
+                                         "datetime",
+                                         "http.server",
+                                         "socketserver"
+                                     ],
+                         "imports_internos":  [
+                                                  "auto_library_loader"
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "http.server",
+                                                  "socketserver"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                         "relativo":  "modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                         "nome":  "ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.21,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Auditoria_e_Sabatina_Inteligente.py",
+                         "relativo":  "modules\\Auditoria_e_Sabatina_Inteligente.py",
+                         "nome":  "Auditoria_e_Sabatina_Inteligente.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.34,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  3,
+                         "classes":  [
+                                         "AuditoriaSabatina"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "responder",
+                                         "_aproximar_pergunta"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\auditoria_forense_iotec.py",
+                         "relativo":  "modules\\auditoria_forense_iotec.py",
+                         "nome":  "auditoria_forense_iotec.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.39,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "os"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "os"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\auditoria_total_iotec.py",
+                         "relativo":  "modules\\auditoria_total_iotec.py",
+                         "nome":  "auditoria_total_iotec.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  2.73,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "hashlib",
+                                         "json",
+                                         "os"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "hashlib",
+                                                  "json",
+                                                  "os"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\audit_logger.py",
+                         "relativo":  "modules\\audit_logger.py",
+                         "nome":  "audit_logger.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.19,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+                                         "AuditLogger"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "log"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\auto_library_loader.py",
+                         "relativo":  "modules\\auto_library_loader.py",
+                         "nome":  "auto_library_loader.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.95,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "install_and_import",
+                                         "load_libraries"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "importlib",
+                                         "subprocess",
+                                         "sys"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "importlib",
+                                                  "subprocess",
+                                                  "sys"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\bank_meeting_simulator.py",
+                         "relativo":  "modules\\bank_meeting_simulator.py",
+                         "nome":  "bank_meeting_simulator.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  3.85,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  5,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "carregar_relatorio",
+                                         "gerar_perguntas",
+                                         "iniciar_reuniao",
+                                         "resumo_reuniao",
+                                         "health"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "datetime",
+                                         "flask",
+                                         "json",
+                                         "os",
+                                         "raban_engine"
+                                     ],
+                         "imports_internos":  [
+                                                  "raban_engine"
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "flask",
+                                                  "json",
+                                                  "os"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\bom_generator.py",
+                         "relativo":  "modules\\bom_generator.py",
+                         "nome":  "bom_generator.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.31,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "generate_bom"
+                                     ],
+                         "qtd_imports":  2,
+                         "imports":  [
+                                         "json",
+                                         "pandas"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "json",
+                                                  "pandas"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\BOOTSTRAP_PROFISSIONAL.py",
+                         "relativo":  "modules\\BOOTSTRAP_PROFISSIONAL.py",
+                         "nome":  "BOOTSTRAP_PROFISSIONAL.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.35,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "core.kernel",
+                                         "engines.loader",
+                                         "licenses.manager"
+                                     ],
+                         "imports_internos":  [
+                                                  "core.kernel"
+                                              ],
+                         "imports_externos":  [
+                                                  "engines.loader",
+                                                  "licenses.manager"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Commercial_Brain.py",
+                         "relativo":  "modules\\Commercial_Brain.py",
+                         "nome":  "Commercial_Brain.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.67,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+                                         "CommercialBrain"
+                                     ],
+                         "funcoes":  [
+                                         "classify"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\config.py",
+                         "relativo":  "modules\\config.py",
+                         "nome":  "config.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.35,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\core_daemon.py",
+                         "relativo":  "modules\\core_daemon.py",
+                         "nome":  "core_daemon.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.98,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  3,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "log",
+                                         "iniciar_nucleo",
+                                         "daemon"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "os",
+                                         "subprocess",
+                                         "time"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "os",
+                                                  "subprocess",
+                                                  "time"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\database.py",
+                         "relativo":  "modules\\database.py",
+                         "nome":  "database.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.87,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "conectar",
+                                         "criar_tabelas"
+                                     ],
+                         "qtd_imports":  2,
+                         "imports":  [
+                                         "config",
+                                         "sqlite3"
+                                     ],
+                         "imports_internos":  [
+                                                  "config"
+                                              ],
+                         "imports_externos":  [
+                                                  "sqlite3"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\emergency_trigger.py",
+                         "relativo":  "modules\\emergency_trigger.py",
+                         "nome":  "emergency_trigger.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.27,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+                                         "EmergencyTrigger"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "trigger"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                         "relativo":  "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                         "nome":  "ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.47,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "start"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "compliance.audit_logger",
+                                         "core.event_bus",
+                                         "devices.telemetry_receiver",
+                                         "health.vitals_analyzer",
+                                         "security.emergency_trigger"
+                                     ],
+                         "imports_internos":  [
+                                                  "core.event_bus"
+                                              ],
+                         "imports_externos":  [
+                                                  "compliance.audit_logger",
+                                                  "devices.telemetry_receiver",
+                                                  "health.vitals_analyzer",
+                                                  "security.emergency_trigger"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\event_bus.py",
+                         "relativo":  "modules\\event_bus.py",
+                         "nome":  "event_bus.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.32,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  3,
+                         "classes":  [
+                                         "EventBus"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "subscribe",
+                                         "publish"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\EvolutionBrain.py",
+                         "relativo":  "modules\\EvolutionBrain.py",
+                         "nome":  "EvolutionBrain.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.44,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+                                         "EvolutionBrain"
+                                     ],
+                         "funcoes":  [
+                                         "define_identity"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Fluxo_central_nucleo_central.py",
+                         "relativo":  "modules\\Fluxo_central_nucleo_central.py",
+                         "nome":  "Fluxo_central_nucleo_central.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.21,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\full_spectrum.py",
+                         "relativo":  "modules\\full_spectrum.py",
+                         "nome":  "full_spectrum.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.14,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Incorporacoes_Nucleo.py",
+                         "relativo":  "modules\\Incorporacoes_Nucleo.py",
+                         "nome":  "Incorporacoes_Nucleo.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.23,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  5,
+                         "classes":  [
+                                         "IncorporacoesNucleo"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "calcular_risco",
+                                         "avaliar_oportunidade",
+                                         "obter_historico",
+                                         "atualizar_pesos"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "math",
+                                         "typing"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "math",
+                                                  "typing"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Incorporacoes_Nucleo_alfa.py",
+                         "relativo":  "modules\\Incorporacoes_Nucleo_alfa.py",
+                         "nome":  "Incorporacoes_Nucleo_alfa.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.23,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  5,
+                         "classes":  [
+                                         "IncorporacoesNucleo"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "calcular_risco",
+                                         "avaliar_oportunidade",
+                                         "obter_historico",
+                                         "atualizar_pesos"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "math",
+                                         "typing"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "math",
+                                                  "typing"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Incorporacoes_Nucleo_V2.py",
+                         "relativo":  "modules\\Incorporacoes_Nucleo_V2.py",
+                         "nome":  "Incorporacoes_Nucleo_V2.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  6.94,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  8,
+                         "classes":  [
+                                         "IncorporacoesNucleoV2"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "calcular_risco",
+                                         "avaliar_oportunidade",
+                                         "processar_documento",
+                                         "verificar_autoridade",
+                                         "buscar_conhecimento",
+                                         "obter_historico",
+                                         "atualizar_pesos"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "math",
+                                         "time",
+                                         "typing"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "math",
+                                                  "time",
+                                                  "typing"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\institucional_brian.py",
+                         "relativo":  "modules\\institucional_brian.py",
+                         "nome":  "institucional_brian.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  2.74,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  6,
+                         "classes":  [
+                                         "InstitutionalBrian"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "_load_economic_schools",
+                                         "_load_historical_cases",
+                                         "_load_multipolar_agents",
+                                         "institutional_analysis",
+                                         "institutional_language"
+                                     ],
+                         "qtd_imports":  1,
+                         "imports":  "datetime",
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\institutional_environment.py",
+                         "relativo":  "modules\\institutional_environment.py",
+                         "nome":  "institutional_environment.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.89,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  4,
+                         "classes":  [
+                                         "InstitutionalEnvironment"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "_load_profiles",
+                                         "prepare_environment",
+                                         "wildcard_library"
+                                     ],
+                         "qtd_imports":  1,
+                         "imports":  "datetime",
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\institutional_gateway.py",
+                         "relativo":  "modules\\institutional_gateway.py",
+                         "nome":  "institutional_gateway.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  3.95,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  4,
+                         "classes":  [
+                                         "InstitutionalHandler"
+                                     ],
+                         "funcoes":  [
+                                         "render_page",
+                                         "do_GET",
+                                         "respond",
+                                         "start_gateway"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "http.server",
+                                         "json"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "http.server",
+                                                  "json"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                         "relativo":  "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                         "nome":  "INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  5.8,
+                         "tem_main":  true,
+                         "qtd_classes":  7,
+                         "qtd_funcoes":  11,
+                         "classes":  [
+                                         "RegistryRecord",
+                                         "InstitutionalRegistry",
+                                         "InputIntegrityValidator",
+                                         "ConfidenceEngine",
+                                         "FalsePositiveGuard",
+                                         "DemandConstructionEngine",
+                                         "InstitutionalCore"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "register",
+                                         "audit_trail",
+                                         "validate",
+                                         "calculate",
+                                         "evaluate",
+                                         "__init__",
+                                         "generate_blueprint",
+                                         "__init__",
+                                         "process_request",
+                                         "_suspend"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "dataclasses",
+                                         "statistics",
+                                         "time",
+                                         "typing",
+                                         "uuid"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "dataclasses",
+                                                  "statistics",
+                                                  "time",
+                                                  "typing",
+                                                  "uuid"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                         "relativo":  "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                         "nome":  "INSTITUTIONA_ECOSYSTEM_CORE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  5.8,
+                         "tem_main":  true,
+                         "qtd_classes":  7,
+                         "qtd_funcoes":  11,
+                         "classes":  [
+                                         "RegistryRecord",
+                                         "InstitutionalRegistry",
+                                         "InputIntegrityValidator",
+                                         "ConfidenceEngine",
+                                         "FalsePositiveGuard",
+                                         "DemandConstructionEngine",
+                                         "InstitutionalCore"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "register",
+                                         "audit_trail",
+                                         "validate",
+                                         "calculate",
+                                         "evaluate",
+                                         "__init__",
+                                         "generate_blueprint",
+                                         "__init__",
+                                         "process_request",
+                                         "_suspend"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "dataclasses",
+                                         "statistics",
+                                         "time",
+                                         "typing",
+                                         "uuid"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "dataclasses",
+                                                  "statistics",
+                                                  "time",
+                                                  "typing",
+                                                  "uuid"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Interface_Meta_Console.py",
+                         "relativo":  "modules\\Interface_Meta_Console.py",
+                         "nome":  "Interface_Meta_Console.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.78,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "menu"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\IOBooster_Main.py",
+                         "relativo":  "modules\\IOBooster_Main.py",
+                         "nome":  "IOBooster_Main.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.15,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "main"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "modules.device_designer",
+                                         "modules.documentation",
+                                         "modules.pricing",
+                                         "modules.product_variants",
+                                         "modules.wearable_designer"
+                                     ],
+                         "imports_internos":  [
+                                                  "modules.device_designer",
+                                                  "modules.documentation",
+                                                  "modules.pricing",
+                                                  "modules.product_variants",
+                                                  "modules.wearable_designer"
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\iotec_boot.py",
+                         "relativo":  "modules\\iotec_boot.py",
+                         "nome":  "iotec_boot.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.4,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  3,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "iniciar_nucleo",
+                                         "iniciar_interface",
+                                         "boot"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "os",
+                                         "sys",
+                                         "tkinter"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "os",
+                                                  "sys",
+                                                  "tkinter"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                         "relativo":  "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                         "nome":  "IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.37,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  5,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "detectar_setor",
+                                         "gerar_descricao",
+                                         "gerar_treinamento",
+                                         "gerar_catalogo",
+                                         "processar_modulos"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "os",
+                                         "pathlib"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "os",
+                                                  "pathlib"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\iotec_kernel_supercode.py",
+                         "relativo":  "modules\\iotec_kernel_supercode.py",
+                         "nome":  "iotec_kernel_supercode.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  5.46,
+                         "tem_main":  true,
+                         "qtd_classes":  6,
+                         "qtd_funcoes":  10,
+                         "classes":  [
+                                         "OperatingMode",
+                                         "ProfileType",
+                                         "OperationalContext",
+                                         "Capability",
+                                         "CapabilityRegistry",
+                                         "IOTECKernel"
+                                     ],
+                         "funcoes":  [
+                                         "terminate",
+                                         "__init__",
+                                         "register",
+                                         "audit_all",
+                                         "__init__",
+                                         "create_context",
+                                         "terminate_context",
+                                         "_register_core_capabilities",
+                                         "audit_system",
+                                         "strategic_identity"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "dataclasses",
+                                         "enum",
+                                         "time",
+                                         "typing",
+                                         "uuid"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "dataclasses",
+                                                  "enum",
+                                                  "time",
+                                                  "typing",
+                                                  "uuid"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\IOTEC_META_CONSOLE.py",
+                         "relativo":  "modules\\IOTEC_META_CONSOLE.py",
+                         "nome":  "IOTEC_META_CONSOLE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.17,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  6,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "show_banner",
+                                         "client_diagnosis",
+                                         "build_demand",
+                                         "activate_transformation",
+                                         "commercial_view",
+                                         "main"
+                                     ],
+                         "qtd_imports":  2,
+                         "imports":  [
+                                         "datetime",
+                                         "subprocess"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "subprocess"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\iotec_strategic_core.py",
+                         "relativo":  "modules\\iotec_strategic_core.py",
+                         "nome":  "iotec_strategic_core.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  5.51,
+                         "tem_main":  true,
+                         "qtd_classes":  5,
+                         "qtd_funcoes":  12,
+                         "classes":  [
+                                         "QuadrilateralMetrics",
+                                         "EvidenceRecord",
+                                         "EvidenceRegistry",
+                                         "DiagnosticEngine",
+                                         "StrategicCore"
+                                     ],
+                         "funcoes":  [
+                                         "overall_score",
+                                         "__init__",
+                                         "add",
+                                         "list_all",
+                                         "__init__",
+                                         "register_check",
+                                         "run",
+                                         "__init__",
+                                         "_register_default_checks",
+                                         "update_metrics",
+                                         "structured_response",
+                                         "strategic_state"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "dataclasses",
+                                         "time",
+                                         "typing"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "dataclasses",
+                                                  "time",
+                                                  "typing"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\KNOWLEDGE_ENGINE.py",
+                         "relativo":  "modules\\KNOWLEDGE_ENGINE.py",
+                         "nome":  "KNOWLEDGE_ENGINE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  5.34,
+                         "tem_main":  true,
+                         "qtd_classes":  3,
+                         "qtd_funcoes":  10,
+                         "classes":  [
+                                         "KnowledgeConcept",
+                                         "KnowledgeEngine",
+                                         "InstitutionalReport"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "to_dict",
+                                         "save_library",
+                                         "load_library",
+                                         "__init__",
+                                         "search_concept",
+                                         "contextualize_ticket",
+                                         "__init__",
+                                         "generate_summary",
+                                         "bootstrap_knowledge_engine"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "os"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "os"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\main.py",
+                         "relativo":  "modules\\main.py",
+                         "nome":  "main.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.68,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "modules.nucleo",
+                                         "os",
+                                         "sys"
+                                     ],
+                         "imports_internos":  [
+                                                  "modules.nucleo"
+                                              ],
+                         "imports_externos":  [
+                                                  "os",
+                                                  "sys"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\meta_console.py",
+                         "relativo":  "modules\\meta_console.py",
+                         "nome":  "meta_console.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.24,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  5,
+                         "classes":  [
+                                         "MetaConsole"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "definir_setor",
+                                         "transformar",
+                                         "ativar_autonomia",
+                                         "status"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\module_voice_supervisor.py",
+                         "relativo":  "modules\\module_voice_supervisor.py",
+                         "nome":  "module_voice_supervisor.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  2.61,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  4,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "log",
+                                         "falar",
+                                         "carregar_json",
+                                         "verificar_modulos"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "os",
+                                         "pyttsx3"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "os",
+                                                  "pyttsx3"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\module_voice_supervisor_continuo.py",
+                         "relativo":  "modules\\module_voice_supervisor_continuo.py",
+                         "nome":  "module_voice_supervisor_continuo.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  2.9,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  4,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "log",
+                                         "falar",
+                                         "carregar_json",
+                                         "verificar_modulos"
+                                     ],
+                         "qtd_imports":  6,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "os",
+                                         "pyttsx3",
+                                         "threading",
+                                         "time"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "os",
+                                                  "pyttsx3",
+                                                  "threading",
+                                                  "time"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\nucleo.py",
+                         "relativo":  "modules\\nucleo.py",
+                         "nome":  "nucleo.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                         "relativo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                         "nome":  "NUCLEO_3_BRAINS_ENGINE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.94,
+                         "tem_main":  true,
+                         "qtd_classes":  4,
+                         "qtd_funcoes":  6,
+                         "classes":  [
+                                         "TechnicalBrain",
+                                         "CommercialBrain",
+                                         "EvolutionBrain",
+                                         "ThreeBrainsEngine"
+                                     ],
+                         "funcoes":  [
+                                         "scan_modules",
+                                         "classify",
+                                         "define_identity",
+                                         "__init__",
+                                         "run",
+                                         "menu"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "os",
+                                         "pathlib"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "os",
+                                                  "pathlib"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\nucleo_auto.py",
+                         "relativo":  "modules\\nucleo_auto.py",
+                         "nome":  "nucleo_auto.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.45,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  2,
+                         "imports":  [
+                                         "datetime",
+                                         "os"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "os"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\nucleo_perfis_coringa.py",
+                         "relativo":  "modules\\nucleo_perfis_coringa.py",
+                         "nome":  "nucleo_perfis_coringa.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.51,
+                         "tem_main":  true,
+                         "qtd_classes":  5,
+                         "qtd_funcoes":  13,
+                         "classes":  [
+                                         "BibliotecaCoringa",
+                                         "PerfilUsuario",
+                                         "ModuloCritico",
+                                         "Nucleo",
+                                         "RequestHandler"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "buscar_recurso",
+                                         "__init__",
+                                         "acessar_modulo",
+                                         "__init__",
+                                         "verificar",
+                                         "__init__",
+                                         "registrar_modulo",
+                                         "registrar_perfil",
+                                         "acionar_perfil",
+                                         "acessar_biblioteca",
+                                         "do_GET",
+                                         "iniciar_http"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "http.server",
+                                         "json",
+                                         "random",
+                                         "threading",
+                                         "time"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "http.server",
+                                                  "json",
+                                                  "random",
+                                                  "threading",
+                                                  "time"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                         "relativo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                         "nome":  "NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  6.48,
+                         "tem_main":  true,
+                         "qtd_classes":  4,
+                         "qtd_funcoes":  17,
+                         "classes":  [
+                                         "Auditoria",
+                                         "AdaptacaoInterlocutor",
+                                         "MotorPerguntas",
+                                         "NucleoUltra"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "adicionar_documento",
+                                         "registrar_log",
+                                         "responder",
+                                         "verificar_parametro",
+                                         "__init__",
+                                         "avaliar_perfil",
+                                         "responder_pergunta",
+                                         "__init__",
+                                         "adicionar_seed",
+                                         "gerar_resposta",
+                                         "__init__",
+                                         "adicionar_documento",
+                                         "adicionar_seed_pergunta",
+                                         "processar_pergunta",
+                                         "verificar_valores_criticos",
+                                         "registrar_log"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "random"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "random"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                         "relativo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                         "nome":  "NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  5.76,
+                         "tem_main":  true,
+                         "qtd_classes":  4,
+                         "qtd_funcoes":  17,
+                         "classes":  [
+                                         "Auditoria",
+                                         "AdaptacaoInterlocutor",
+                                         "MotorPerguntas",
+                                         "NucleoFinal"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "adicionar_documento",
+                                         "registrar_log",
+                                         "responder",
+                                         "verificar_parametro",
+                                         "__init__",
+                                         "avaliar_perfil",
+                                         "responder_pergunta",
+                                         "__init__",
+                                         "adicionar_seed",
+                                         "gerar_resposta",
+                                         "__init__",
+                                         "adicionar_documento",
+                                         "adicionar_seed_pergunta",
+                                         "processar_pergunta",
+                                         "verificar_valores_criticos",
+                                         "registrar_log"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "json",
+                                         "random"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "json",
+                                                  "random"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Plataforma_IO_Booster.py",
+                         "relativo":  "modules\\Plataforma_IO_Booster.py",
+                         "nome":  "Plataforma_IO_Booster.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.92,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\prevencao_integrada.py",
+                         "relativo":  "modules\\prevencao_integrada.py",
+                         "nome":  "prevencao_integrada.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  2.58,
+                         "tem_main":  true,
+                         "qtd_classes":  2,
+                         "qtd_funcoes":  7,
+                         "classes":  [
+                                         "ModuloCritico",
+                                         "Nucleo"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "enviar_dados",
+                                         "receber_dados",
+                                         "__init__",
+                                         "registrar_modulo",
+                                         "monitorar_comunicacao",
+                                         "simular_ambiente_hostil"
+                                     ],
+                         "qtd_imports":  2,
+                         "imports":  [
+                                         "random",
+                                         "time"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "random",
+                                                  "time"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\prev_integrada_avancada.py",
+                         "relativo":  "modules\\prev_integrada_avancada.py",
+                         "nome":  "prev_integrada_avancada.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  3.74,
+                         "tem_main":  true,
+                         "qtd_classes":  3,
+                         "qtd_funcoes":  9,
+                         "classes":  [
+                                         "ModuloCritico",
+                                         "Nucleo",
+                                         "RequestHandler"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "enviar_dados",
+                                         "receber_dados",
+                                         "__init__",
+                                         "registrar_modulo",
+                                         "monitorar_comunicacao",
+                                         "simular_ambiente_hostil",
+                                         "do_GET",
+                                         "iniciar_http"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "http.server",
+                                         "json",
+                                         "random",
+                                         "threading",
+                                         "time"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "http.server",
+                                                  "json",
+                                                  "random",
+                                                  "threading",
+                                                  "time"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\raban_engine.py",
+                         "relativo":  "modules\\raban_engine.py",
+                         "nome":  "raban_engine.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.38,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  7,
+                         "classes":  [
+                                         "ProdutoNucleo"
+                                     ],
+                         "funcoes":  [
+                                         "avaliar_posicionamento",
+                                         "calcular_escalabilidade",
+                                         "projecao_receita",
+                                         "calcular_ipn",
+                                         "perguntas_gerente",
+                                         "gerar_relatorio",
+                                         "salvar_relatorio"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "dataclasses",
+                                         "datetime",
+                                         "json"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "dataclasses",
+                                                  "datetime",
+                                                  "json"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\reparo_completo_automatico.py",
+                         "relativo":  "modules\\reparo_completo_automatico.py",
+                         "nome":  "reparo_completo_automatico.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\reparo_nucleo.py",
+                         "relativo":  "modules\\reparo_nucleo.py",
+                         "nome":  "reparo_nucleo.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  3.18,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "padronizar_nome_arquivo"
+                                     ],
+                         "qtd_imports":  5,
+                         "imports":  [
+                                         "os",
+                                         "re",
+                                         "shutil",
+                                         "subprocess",
+                                         "sys"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "os",
+                                                  "re",
+                                                  "shutil",
+                                                  "subprocess",
+                                                  "sys"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\report_generator.py",
+                         "relativo":  "modules\\report_generator.py",
+                         "nome":  "report_generator.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.65,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "generate_product_report"
+                                     ],
+                         "qtd_imports":  1,
+                         "imports":  "fpdf",
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "fpdf"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\rfq_generator.py",
+                         "relativo":  "modules\\rfq_generator.py",
+                         "nome":  "rfq_generator.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.51,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "generate_rfq"
+                                     ],
+                         "qtd_imports":  2,
+                         "imports":  [
+                                         "fpdf",
+                                         "json"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "fpdf",
+                                                  "json"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\rum.py",
+                         "relativo":  "modules\\rum.py",
+                         "nome":  "rum.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.39,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "start_gateway"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "os",
+                                         "subprocess",
+                                         "sys"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "os",
+                                                  "subprocess",
+                                                  "sys"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\run.py",
+                         "relativo":  "modules\\run.py",
+                         "nome":  "run.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.87,
+                         "tem_main":  true,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  3,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+                                         "iniciar_nucleo",
+                                         "abrir_interface",
+                                         "main"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "http.server",
+                                         "os",
+                                         "webbrowser"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "http.server",
+                                                  "os",
+                                                  "webbrowser"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\scanner_nucleo_iotec.py",
+                         "relativo":  "modules\\scanner_nucleo_iotec.py",
+                         "nome":  "scanner_nucleo_iotec.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.45,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  1,
+                         "imports":  "os",
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "os"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\sistema_de_inteligencia_interna.py",
+                         "relativo":  "modules\\sistema_de_inteligencia_interna.py",
+                         "nome":  "sistema_de_inteligencia_interna.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  5.17,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  6,
+                         "classes":  [
+                                         "AuditoriaAdaptativa"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "registrar_pergunta_resposta",
+                                         "gerar_resposta_adaptativa",
+                                         "criar_semente_qna",
+                                         "gerar_pergunta_variada",
+                                         "obter_historico"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "random",
+                                         "typing"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "random",
+                                                  "typing"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\StrategicCore.py",
+                         "relativo":  "modules\\StrategicCore.py",
+                         "nome":  "StrategicCore.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.03,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+                                         "StrategicCore"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "strategic_state"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "metrics.architecture_analyzer",
+                                         "metrics.market_analyzer",
+                                         "metrics.revenue_analyzer",
+                                         "metrics.risk_analyzer"
+                                     ],
+                         "imports_internos":  [
+                                                  "metrics.architecture_analyzer",
+                                                  "metrics.market_analyzer",
+                                                  "metrics.revenue_analyzer",
+                                                  "metrics.risk_analyzer"
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\Technical_Brain.py",
+                         "relativo":  "modules\\Technical_Brain.py",
+                         "nome":  "Technical_Brain.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.52,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  1,
+                         "classes":  [
+                                         "TechnicalBrain"
+                                     ],
+                         "funcoes":  [
+                                         "scan_modules"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "os",
+                                         "pathlib"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "os",
+                                                  "pathlib"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\telemetry_receiver.py",
+                         "relativo":  "modules\\telemetry_receiver.py",
+                         "nome":  "telemetry_receiver.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.31,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+                                         "TelemetryReceiver"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "listen"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\teste_voz.py",
+                         "relativo":  "modules\\teste_voz.py",
+                         "nome":  "teste_voz.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.04,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\ThreeBrainsEngine.py",
+                         "relativo":  "modules\\ThreeBrainsEngine.py",
+                         "nome":  "ThreeBrainsEngine.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  1.31,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+                                         "ThreeBrainsEngine"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "run"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\TRANSFORMATION_CORE_ENGINE.py",
+                         "relativo":  "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                         "nome":  "TRANSFORMATION_CORE_ENGINE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  4.46,
+                         "tem_main":  true,
+                         "qtd_classes":  3,
+                         "qtd_funcoes":  8,
+                         "classes":  [
+                                         "CapabilityRegistry",
+                                         "ModuleAnalyzer",
+                                         "TransformationEngine"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "register",
+                                         "summary",
+                                         "analyze",
+                                         "__init__",
+                                         "scan",
+                                         "transform",
+                                         "main"
+                                     ],
+                         "qtd_imports":  3,
+                         "imports":  [
+                                         "datetime",
+                                         "importlib.util",
+                                         "os"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "importlib.util",
+                                                  "os"
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\vitals_analyzer.py",
+                         "relativo":  "modules\\vitals_analyzer.py",
+                         "nome":  "vitals_analyzer.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0.29,
+                         "tem_main":  false,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  2,
+                         "classes":  [
+                                         "VitalsAnalyzer"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "process"
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\__init__.py",
+                         "relativo":  "modules\\__init__.py",
+                         "nome":  "__init__.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules",
+                         "tamanho_kb":  0,
+                         "tem_main":  false,
+                         "qtd_classes":  0,
+                         "qtd_funcoes":  0,
+                         "classes":  [
+
+                                     ],
+                         "funcoes":  [
+
+                                     ],
+                         "qtd_imports":  0,
+                         "imports":  {
+
+                                     },
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+
+                                              ]
+                     },
+                     {
+                         "arquivo":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                         "relativo":  "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                         "nome":  "NUCLEO_MASTER_CONSOLE.py",
+                         "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                         "diretorio":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules_extra",
+                         "tamanho_kb":  4.01,
+                         "tem_main":  true,
+                         "qtd_classes":  1,
+                         "qtd_funcoes":  7,
+                         "classes":  [
+                                         "CoreLogger"
+                                     ],
+                         "funcoes":  [
+                                         "__init__",
+                                         "write",
+                                         "prepare_environment",
+                                         "scan_modules",
+                                         "organize_modules",
+                                         "audit_core",
+                                         "console"
+                                     ],
+                         "qtd_imports":  4,
+                         "imports":  [
+                                         "datetime",
+                                         "os",
+                                         "pathlib",
+                                         "shutil"
+                                     ],
+                         "imports_internos":  [
+
+                                              ],
+                         "imports_externos":  [
+                                                  "datetime",
+                                                  "os",
+                                                  "pathlib",
+                                                  "shutil"
+                                              ]
+                     }
+                 ]
+}

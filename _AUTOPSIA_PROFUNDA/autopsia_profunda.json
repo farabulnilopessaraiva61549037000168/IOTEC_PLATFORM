@@ -1,0 +1,6907 @@
+{
+  "base_dir": "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM",
+  "total_python_files": 110,
+  "folders": {
+    ".": 42,
+    "modules": 67,
+    "modules_extra": 1
+  },
+  "categories_summary": {
+    "web_flask": 5,
+    "tkinter_ui": 25,
+    "database": 7,
+    "api": 4,
+    "payment": 6,
+    "auth": 17,
+    "automation": 71,
+    "reports": 25,
+    "public_sector": 32
+  },
+  "top_files": [
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "score": 104,
+      "categories": [
+        "web_flask",
+        "tkinter_ui",
+        "database",
+        "api",
+        "payment",
+        "auth",
+        "automation",
+        "reports",
+        "public_sector"
+      ],
+      "classes_count": 0,
+      "functions_count": 10,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 13.5
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "score": 70,
+      "categories": [
+        "web_flask",
+        "auth",
+        "automation",
+        "reports",
+        "public_sector"
+      ],
+      "classes_count": 0,
+      "functions_count": 17,
+      "has_main_guard": true,
+      "routes_count": 8,
+      "size_kb": 22.72
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "score": 55,
+      "categories": [
+        "web_flask",
+        "automation",
+        "reports"
+      ],
+      "classes_count": 0,
+      "functions_count": 5,
+      "has_main_guard": true,
+      "routes_count": 3,
+      "size_kb": 3.85
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "score": 54,
+      "categories": [
+        "tkinter_ui",
+        "database",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 11,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 75.04
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "score": 53,
+      "categories": [
+        "tkinter_ui",
+        "database",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 9,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 61.14
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "score": 52,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 6,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 29.67
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "score": 52,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 6,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 28.15
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "score": 52,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 6,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 37.14
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "score": 50,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 4,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 25.37
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "score": 49,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 7,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 30.54
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "score": 48,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 6,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 32.79
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "score": 48,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 6,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 32.79
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "score": 48,
+      "categories": [
+        "tkinter_ui",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 6,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 33.07
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "score": 46,
+      "categories": [
+        "tkinter_ui",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 8,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 54.5
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "score": 46,
+      "categories": [
+        "tkinter_ui",
+        "payment",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 4,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 41.16
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "score": 45,
+      "categories": [
+        "tkinter_ui",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 7,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 53.75
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "score": 44,
+      "categories": [
+        "web_flask",
+        "tkinter_ui",
+        "api",
+        "auth",
+        "automation",
+        "reports"
+      ],
+      "classes_count": 6,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 43.97
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "score": 41,
+      "categories": [
+        "tkinter_ui",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 3,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 29.86
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "score": 41,
+      "categories": [
+        "tkinter_ui",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 3,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 36.17
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "score": 41,
+      "categories": [
+        "tkinter_ui",
+        "auth",
+        "automation",
+        "public_sector"
+      ],
+      "classes_count": 3,
+      "functions_count": 25,
+      "has_main_guard": true,
+      "routes_count": 0,
+      "size_kb": 28.68
+    }
+  ],
+  "possible_entrypoints": [
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "score": 104,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "score": 70,
+      "reason": "main_guard"
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "score": 55,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "score": 54,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "score": 53,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "score": 52,
+      "reason": "main_guard"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "score": 52,
+      "reason": "main_guard"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "score": 52,
+      "reason": "main_guard"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "score": 50,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "score": 49,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "score": 48,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "score": 48,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "score": 48,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "score": 46,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "score": 46,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "score": 45,
+      "reason": "main_guard"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "score": 44,
+      "reason": "main_guard"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "score": 41,
+      "reason": "main_guard"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "score": 41,
+      "reason": "main_guard"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "score": 41,
+      "reason": "main_guard"
+    }
+  ],
+  "files_with_routes": [
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "routes": [
+        "\"/\"",
+        "\"/catalog\"",
+        "\"/module/<slug>\"",
+        "\"/cloud\"",
+        "\"/api/health\"",
+        "\"/api/catalog\"",
+        "\"/api/cloud\"",
+        "\"/api/readiness\""
+      ]
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "routes": [
+        "\"/api/meeting/start\", methods=[\"GET\"]",
+        "\"/api/meeting/summary\", methods=[\"GET\"]",
+        "\"/api/health\", methods=[\"GET\"]"
+      ]
+    }
+  ],
+  "files_with_db": [
+    "autopsia_profunda_iotec.py",
+    "interface_fullscreen.py",
+    "interface_lab_fullscreen.py",
+    "intracamaraty_fullscreen.py",
+    "IOTEC_COMMAND_CENTER_CLEAN.py",
+    "IOTEC_COMMAND_CENTER_V3.py",
+    "modules\\database.py"
+  ],
+  "files_with_ui": [
+    "autopsia_profunda_iotec.py",
+    "CIGM_IBICUITINGA_V1.py",
+    "CIGM_V4_PREFEITO_APRESENTACAO.py",
+    "IOTEC_COMMAND_CENTER_CLEAN.py",
+    "IOTEC_COMMAND_CENTER_V2.py",
+    "IOTEC_COMMAND_CENTER_V3.py",
+    "IOTEC_CONCIERGE_GOV_V1.py",
+    "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+    "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+    "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+    "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+    "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+    "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+    "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+    "MANDATO_360_FRANZE_V1.py",
+    "MANDATO_360_FRANZE_V2.py",
+    "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+    "SECRETARIA_EDUCACAO_V1.py",
+    "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+    "SIGE_EFN_PLATAFORMA.py",
+    "SIGE_EFN_PLATAFORMA_V2.py",
+    "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+    "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+    "modules\\iotec_boot.py",
+    "modules\\scanner_nucleo_iotec.py"
+  ],
+  "files_with_auth": [
+    "autopsia_profunda_iotec.py",
+    "CIGM_IBICUITINGA_V1.py",
+    "IOTEC_COMMAND_CENTER_CLEAN.py",
+    "IOTEC_COMMAND_CENTER_V2.py",
+    "IOTEC_COMMAND_CENTER_V3.py",
+    "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+    "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+    "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+    "IOTEC_PORTAL_WEBFLASK_V1.py",
+    "MANDATO_360_FRANZE_V1.py",
+    "MANDATO_360_FRANZE_V2.py",
+    "project_lab_engine.py",
+    "SECRETARIA_EDUCACAO_V1.py",
+    "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+    "SIGE_EFN_PLATAFORMA.py",
+    "SIGE_EFN_PLATAFORMA_V2.py",
+    "modules\\nucleo_perfis_coringa.py"
+  ],
+  "files_with_payment": [
+    "autopsia_profunda_iotec.py",
+    "diagnostico_empresa.py",
+    "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+    "platform_command_center_unified.py",
+    "platform_command_center_unified_01.py",
+    "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py"
+  ],
+  "files_with_api": [
+    "autopsia_profunda_iotec.py",
+    "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+    "modules\\auto_library_loader.py",
+    "modules\\scanner_nucleo_iotec.py"
+  ],
+  "files_with_public_sector_focus": [
+    "autopsia_profunda_iotec.py",
+    "CIGM_IBICUITINGA_V1.py",
+    "CIGM_V4_PREFEITO_APRESENTACAO.py",
+    "fullscreen_governor.py",
+    "gerador_projetos_publicos.py",
+    "interface_lab_fullscreen.py",
+    "IOTEC_COMMAND_CENTER_CLEAN.py",
+    "IOTEC_COMMAND_CENTER_V2.py",
+    "IOTEC_COMMAND_CENTER_V3.py",
+    "IOTEC_CONCIERGE_GOV_V1.py",
+    "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+    "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+    "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+    "IOTEC_PORTAL_WEBFLASK_V1.py",
+    "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+    "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+    "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+    "laboratorio.py",
+    "MANDATO_360_FRANZE_V1.py",
+    "MANDATO_360_FRANZE_V2.py",
+    "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+    "motor_g_especialistas.py",
+    "SECRETARIA_EDUCACAO_V1.py",
+    "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+    "SIGE_EFN_PLATAFORMA.py",
+    "SIGE_EFN_PLATAFORMA_V2.py",
+    "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+    "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+    "modules\\adaptive_gateway.py",
+    "modules\\institucional_brian.py",
+    "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+    "modules\\sistema_de_inteligencia_interna.py"
+  ],
+  "import_summary": {
+    "tkinter": 85,
+    "datetime": 57,
+    "typing": 48,
+    "PySide6": 44,
+    "sys": 29,
+    "os": 27,
+    "dataclasses": 26,
+    "pathlib": 25,
+    "json": 19,
+    "traceback": 16,
+    "subprocess": 10,
+    "random": 10,
+    "http": 9,
+    "time": 9,
+    "__future__": 7,
+    "flask": 7,
+    "textwrap": 6,
+    "modules": 6,
+    "docx": 5,
+    "importlib": 5,
+    "uuid": 4,
+    "metrics": 4,
+    "matplotlib": 3,
+    "sqlite3": 3,
+    "shutil": 3,
+    "numpy": 3,
+    "math": 3,
+    "re": 2,
+    "collections": 2,
+    "pyqtgraph": 2
+  },
+  "class_summary": [
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "class": "CIGMIbicuitingaV1"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "class": "PitchDeck"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "class": "PrefeitoV4"
+    },
+    {
+      "file": "diagnostico_empresa.py",
+      "class": "DiagnosticoEmpresa"
+    },
+    {
+      "file": "fullscreen_governor.py",
+      "class": "FullscreenGovernor"
+    },
+    {
+      "file": "gerador_projetos_publicos.py",
+      "class": "MotorProjetosPublicos"
+    },
+    {
+      "file": "interface_fullscreen.py",
+      "class": "Window"
+    },
+    {
+      "file": "interface_lab_fullscreen.py",
+      "class": "FullscreenLabWindow"
+    },
+    {
+      "file": "intracamaraty_engine.py",
+      "class": "IntracamaratyEngine"
+    },
+    {
+      "file": "intracamaraty_fullscreen.py",
+      "class": "IntracamaratyWindow"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "class": "LocalDatabase"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "class": "Metric"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "class": "AlertItem"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "class": "SpecialistOpinion"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "class": "SectorModule"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "class": "Metric"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "class": "AlertItem"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "class": "SpecialistOpinion"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "class": "SectorModule"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "class": "ScrollableFrame"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "class": "Metric"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "class": "AlertItem"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "class": "SpecialistOpinion"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "class": "SectorModule"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "class": "LocalDatabase"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "class": "ExecutiveCard"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "class": "ActionButton"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "class": "MetricCard"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "class": "ActionButton"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "class": "InfoPanel"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "class": "IOTECEcossistemaGestaoPublica"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "class": "Metric"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "class": "AlertItem"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "class": "SpecialistOpinion"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "class": "SectorModule"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "class": "ScrollableFrame"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "class": "EcossistemaDemo"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "class": "KpiCard"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "class": "PremiumCard"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "class": "ActionButton"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "class": "ExecutiveCard"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "class": "ActionButton"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "class": "ExecutiveCard"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "class": "ActionButton"
+    },
+    {
+      "file": "laboratorio.py",
+      "class": "LaboratorioProjetos"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "class": "Mandato360FranzeV1"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "class": "Mandato360FranzeV2"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "class": "PitchDeck"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "class": "DeputadoV4"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "class": "Evento"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "class": "Especialista"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "class": "Modulo"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "class": "FabricaEspecialistas"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "class": "MotorGEspecialistas"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "class": "SystemGap"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "class": "SolutionPath"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "class": "ExecutionPlan"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "class": "StrategicExecutionEngine"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "class": "SystemGap"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "class": "SolutionPath"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "class": "PaymentReadiness"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "class": "CommercialReadiness"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "class": "OperatingEconomics"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "class": "SecretariaEducacaoApp"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "class": "SecretariaSaudeApp"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA.py",
+      "class": "SIGEEFNDemo"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "class": "HoverCard"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "class": "SIGEEFNV3"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "class": "KpiCard"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "class": "ActionButton"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "class": "ScrollablePage"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "class": "KpiCard"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "class": "PanelBox"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "class": "ReadOnlyText"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "class": "ActionButton"
+    },
+    {
+      "file": "modules\\AdaptacaoGerente.py",
+      "class": "AdaptacaoGerente"
+    },
+    {
+      "file": "modules\\adaptive_gateway.py",
+      "class": "AdaptiveRequestHandler"
+    },
+    {
+      "file": "modules\\Auditoria_e_Sabatina_Inteligente.py",
+      "class": "AuditoriaSabatina"
+    },
+    {
+      "file": "modules\\audit_logger.py",
+      "class": "AuditLogger"
+    },
+    {
+      "file": "modules\\Commercial_Brain.py",
+      "class": "CommercialBrain"
+    },
+    {
+      "file": "modules\\emergency_trigger.py",
+      "class": "EmergencyTrigger"
+    },
+    {
+      "file": "modules\\event_bus.py",
+      "class": "EventBus"
+    },
+    {
+      "file": "modules\\EvolutionBrain.py",
+      "class": "EvolutionBrain"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo.py",
+      "class": "IncorporacoesNucleo"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_alfa.py",
+      "class": "IncorporacoesNucleo"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_V2.py",
+      "class": "IncorporacoesNucleoV2"
+    },
+    {
+      "file": "modules\\institucional_brian.py",
+      "class": "InstitutionalBrian"
+    },
+    {
+      "file": "modules\\institutional_environment.py",
+      "class": "InstitutionalEnvironment"
+    },
+    {
+      "file": "modules\\institutional_gateway.py",
+      "class": "InstitutionalHandler"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "class": "RegistryRecord"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "class": "InstitutionalRegistry"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "class": "InputIntegrityValidator"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "class": "ConfidenceEngine"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "class": "FalsePositiveGuard"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "class": "RegistryRecord"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "class": "InstitutionalRegistry"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "class": "InputIntegrityValidator"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "class": "ConfidenceEngine"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "class": "FalsePositiveGuard"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "class": "OperatingMode"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "class": "ProfileType"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "class": "OperationalContext"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "class": "Capability"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "class": "CapabilityRegistry"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "class": "QuadrilateralMetrics"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "class": "EvidenceRecord"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "class": "EvidenceRegistry"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "class": "DiagnosticEngine"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "class": "StrategicCore"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "class": "KnowledgeConcept"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "class": "KnowledgeEngine"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "class": "InstitutionalReport"
+    },
+    {
+      "file": "modules\\meta_console.py",
+      "class": "MetaConsole"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "class": "TechnicalBrain"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "class": "CommercialBrain"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "class": "EvolutionBrain"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "class": "ThreeBrainsEngine"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "class": "BibliotecaCoringa"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "class": "PerfilUsuario"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "class": "ModuloCritico"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "class": "Nucleo"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "class": "RequestHandler"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "class": "Auditoria"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "class": "AdaptacaoInterlocutor"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "class": "MotorPerguntas"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "class": "NucleoUltra"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "class": "Auditoria"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "class": "AdaptacaoInterlocutor"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "class": "MotorPerguntas"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "class": "NucleoFinal"
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "class": "ModuloCritico"
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "class": "Nucleo"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "class": "ModuloCritico"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "class": "Nucleo"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "class": "RequestHandler"
+    },
+    {
+      "file": "modules\\raban_engine.py",
+      "class": "ProdutoNucleo"
+    },
+    {
+      "file": "modules\\sistema_de_inteligencia_interna.py",
+      "class": "AuditoriaAdaptativa"
+    },
+    {
+      "file": "modules\\StrategicCore.py",
+      "class": "StrategicCore"
+    },
+    {
+      "file": "modules\\Technical_Brain.py",
+      "class": "TechnicalBrain"
+    },
+    {
+      "file": "modules\\telemetry_receiver.py",
+      "class": "TelemetryReceiver"
+    },
+    {
+      "file": "modules\\ThreeBrainsEngine.py",
+      "class": "ThreeBrainsEngine"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "class": "CapabilityRegistry"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "class": "ModuleAnalyzer"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "class": "TransformationEngine"
+    },
+    {
+      "file": "modules\\vitals_analyzer.py",
+      "class": "VitalsAnalyzer"
+    },
+    {
+      "file": "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+      "class": "CoreLogger"
+    }
+  ],
+  "function_summary": [
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "function": "safe_read_text"
+    },
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "function": "is_python_file"
+    },
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "function": "walk_python_files"
+    },
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "function": "extract_ast_info"
+    },
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "function": "score_file"
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "function": "__init__"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "function": "__init__"
+    },
+    {
+      "file": "diagnostico_empresa.py",
+      "function": "__init__"
+    },
+    {
+      "file": "diagnostico_empresa.py",
+      "function": "analisar"
+    },
+    {
+      "file": "diagnostico_empresa.py",
+      "function": "calcular_pontuacao"
+    },
+    {
+      "file": "diagnostico_empresa.py",
+      "function": "mostrar_resultado"
+    },
+    {
+      "file": "fullscreen_governor.py",
+      "function": "install_fullscreen_governor"
+    },
+    {
+      "file": "fullscreen_governor.py",
+      "function": "register_window"
+    },
+    {
+      "file": "fullscreen_governor.py",
+      "function": "exit_all_fullscreen"
+    },
+    {
+      "file": "fullscreen_governor.py",
+      "function": "toggle_window_fullscreen"
+    },
+    {
+      "file": "fullscreen_governor.py",
+      "function": "exit_window_fullscreen"
+    },
+    {
+      "file": "gerador_graficos.py",
+      "function": "gerar_grafico"
+    },
+    {
+      "file": "gerador_projetos_publicos.py",
+      "function": "__init__"
+    },
+    {
+      "file": "gerador_projetos_publicos.py",
+      "function": "adicionar_secao"
+    },
+    {
+      "file": "gerador_projetos_publicos.py",
+      "function": "gerar_documento"
+    },
+    {
+      "file": "interface_fullscreen.py",
+      "function": "ensure"
+    },
+    {
+      "file": "interface_fullscreen.py",
+      "function": "__init__"
+    },
+    {
+      "file": "interface_fullscreen.py",
+      "function": "report"
+    },
+    {
+      "file": "interface_lab_fullscreen.py",
+      "function": "ensure_package"
+    },
+    {
+      "file": "interface_lab_fullscreen.py",
+      "function": "make_card"
+    },
+    {
+      "file": "interface_lab_fullscreen.py",
+      "function": "make_metric_card"
+    },
+    {
+      "file": "interface_lab_fullscreen.py",
+      "function": "main"
+    },
+    {
+      "file": "interface_lab_fullscreen.py",
+      "function": "__init__"
+    },
+    {
+      "file": "intracamaraty_engine.py",
+      "function": "__init__"
+    },
+    {
+      "file": "intracamaraty_engine.py",
+      "function": "load_json"
+    },
+    {
+      "file": "intracamaraty_engine.py",
+      "function": "country_profiles"
+    },
+    {
+      "file": "intracamaraty_engine.py",
+      "function": "bilateral_matrix"
+    },
+    {
+      "file": "intracamaraty_engine.py",
+      "function": "generate_snapshot"
+    },
+    {
+      "file": "intracamaraty_fullscreen.py",
+      "function": "ensure_package"
+    },
+    {
+      "file": "intracamaraty_fullscreen.py",
+      "function": "make_card"
+    },
+    {
+      "file": "intracamaraty_fullscreen.py",
+      "function": "make_metric_card"
+    },
+    {
+      "file": "intracamaraty_fullscreen.py",
+      "function": "main"
+    },
+    {
+      "file": "intracamaraty_fullscreen.py",
+      "function": "__init__"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "function": "get_app_dir"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "function": "get_config_path"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "function": "get_db_path"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "function": "get_desktop_path"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "function": "create_desktop_launcher"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "function": "build_sector_catalog"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "function": "safe_wrap"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "function": "now_local_string"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "function": "calculate_overview"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "function": "generate_sales_pitch"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "function": "get_app_dir"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "function": "get_config_path"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "function": "get_db_path"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "function": "get_desktop_path"
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "function": "load_config"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "function": "main"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "function": "now_str"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "function": "safe_write_log"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "function": "read_json_file"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "function": "write_json_file"
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "function": "mask_secret"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "function": "main"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "function": "build_sector_catalog"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "function": "safe_wrap"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "function": "now_local_string"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "function": "calculate_overview"
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "function": "generate_sales_pitch"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "function": "main"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "function": "total_modulos"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "function": "total_especialistas"
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "function": "categorias"
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "function": "now_str"
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "function": "safe_run"
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "function": "file_size_kb"
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "function": "scan_project"
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "function": "detect_cloud_signals"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "function": "main"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "function": "main"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "function": "__init__"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "function": "main"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "function": "__init__"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "laboratorio.py",
+      "function": "__init__"
+    },
+    {
+      "file": "laboratorio.py",
+      "function": "gerar_projeto"
+    },
+    {
+      "file": "laboratorio_projetos_publicos.py",
+      "function": "criar_pastas"
+    },
+    {
+      "file": "laboratorio_projetos_publicos.py",
+      "function": "gerar_dados_modelagem"
+    },
+    {
+      "file": "laboratorio_projetos_publicos.py",
+      "function": "gerar_grafico"
+    },
+    {
+      "file": "laboratorio_projetos_publicos.py",
+      "function": "gerar_projeto"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "function": "__init__"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "function": "__init__"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "function": "main"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "function": "__init__"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "modelagem.py",
+      "function": "curva_impacto"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "function": "agora_iso"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "function": "novo_id"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "function": "registrar_evento"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "function": "responder"
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "function": "registrar_evento"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "function": "__init__"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "function": "add_gap"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "function": "generate_solutions"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "function": "compute_readiness"
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "function": "summary"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "function": "reload_ui"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "function": "resolve_gap"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "function": "add_manual_refund"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "function": "build_topbar"
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "function": "build_overview"
+    },
+    {
+      "file": "project_lab_engine.py",
+      "function": "analisar_pedido"
+    },
+    {
+      "file": "project_lab_engine.py",
+      "function": "classificar_nivel"
+    },
+    {
+      "file": "project_lab_engine.py",
+      "function": "adaptar_linguagem"
+    },
+    {
+      "file": "project_lab_engine.py",
+      "function": "gerar_dados_modelagem"
+    },
+    {
+      "file": "project_lab_engine.py",
+      "function": "gerar_grafico"
+    },
+    {
+      "file": "reports.py",
+      "function": "generate_report"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA.py",
+      "function": "_configurar_estilos"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA.py",
+      "function": "_dados_demo"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA.py",
+      "function": "_layout_principal"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA.py",
+      "function": "_montar_header"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "function": "main"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "function": "main"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "function": "__init__"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "function": "_on_inner_configure"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "function": "_on_canvas_configure"
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "function": "_on_mousewheel"
+    },
+    {
+      "file": "modules\\AdaptacaoGerente.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\AdaptacaoGerente.py",
+      "function": "avaliar_perfil"
+    },
+    {
+      "file": "modules\\AdaptacaoGerente.py",
+      "function": "responder_pergunta"
+    },
+    {
+      "file": "modules\\adaptive_gateway.py",
+      "function": "start_adaptive_gateway"
+    },
+    {
+      "file": "modules\\adaptive_gateway.py",
+      "function": "do_GET"
+    },
+    {
+      "file": "modules\\adaptive_gateway.py",
+      "function": "log_message"
+    },
+    {
+      "file": "modules\\Auditoria_e_Sabatina_Inteligente.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\Auditoria_e_Sabatina_Inteligente.py",
+      "function": "responder"
+    },
+    {
+      "file": "modules\\Auditoria_e_Sabatina_Inteligente.py",
+      "function": "_aproximar_pergunta"
+    },
+    {
+      "file": "modules\\audit_logger.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\audit_logger.py",
+      "function": "log"
+    },
+    {
+      "file": "modules\\auto_library_loader.py",
+      "function": "install_and_import"
+    },
+    {
+      "file": "modules\\auto_library_loader.py",
+      "function": "load_libraries"
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "function": "carregar_relatorio"
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "function": "gerar_perguntas"
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "function": "iniciar_reuniao"
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "function": "resumo_reuniao"
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "function": "health"
+    },
+    {
+      "file": "modules\\bom_generator.py",
+      "function": "generate_bom"
+    },
+    {
+      "file": "modules\\Commercial_Brain.py",
+      "function": "classify"
+    },
+    {
+      "file": "modules\\core_daemon.py",
+      "function": "log"
+    },
+    {
+      "file": "modules\\core_daemon.py",
+      "function": "iniciar_nucleo"
+    },
+    {
+      "file": "modules\\core_daemon.py",
+      "function": "daemon"
+    },
+    {
+      "file": "modules\\database.py",
+      "function": "conectar"
+    },
+    {
+      "file": "modules\\database.py",
+      "function": "criar_tabelas"
+    },
+    {
+      "file": "modules\\emergency_trigger.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\emergency_trigger.py",
+      "function": "trigger"
+    },
+    {
+      "file": "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+      "function": "start"
+    },
+    {
+      "file": "modules\\event_bus.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\event_bus.py",
+      "function": "subscribe"
+    },
+    {
+      "file": "modules\\event_bus.py",
+      "function": "publish"
+    },
+    {
+      "file": "modules\\EvolutionBrain.py",
+      "function": "define_identity"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo.py",
+      "function": "calcular_risco"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo.py",
+      "function": "avaliar_oportunidade"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo.py",
+      "function": "obter_historico"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo.py",
+      "function": "atualizar_pesos"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_alfa.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_alfa.py",
+      "function": "calcular_risco"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_alfa.py",
+      "function": "avaliar_oportunidade"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_alfa.py",
+      "function": "obter_historico"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_alfa.py",
+      "function": "atualizar_pesos"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_V2.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_V2.py",
+      "function": "calcular_risco"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_V2.py",
+      "function": "avaliar_oportunidade"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_V2.py",
+      "function": "processar_documento"
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_V2.py",
+      "function": "verificar_autoridade"
+    },
+    {
+      "file": "modules\\institucional_brian.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\institucional_brian.py",
+      "function": "_load_economic_schools"
+    },
+    {
+      "file": "modules\\institucional_brian.py",
+      "function": "_load_historical_cases"
+    },
+    {
+      "file": "modules\\institucional_brian.py",
+      "function": "_load_multipolar_agents"
+    },
+    {
+      "file": "modules\\institucional_brian.py",
+      "function": "institutional_analysis"
+    },
+    {
+      "file": "modules\\institutional_environment.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\institutional_environment.py",
+      "function": "_load_profiles"
+    },
+    {
+      "file": "modules\\institutional_environment.py",
+      "function": "prepare_environment"
+    },
+    {
+      "file": "modules\\institutional_environment.py",
+      "function": "wildcard_library"
+    },
+    {
+      "file": "modules\\institutional_gateway.py",
+      "function": "render_page"
+    },
+    {
+      "file": "modules\\institutional_gateway.py",
+      "function": "start_gateway"
+    },
+    {
+      "file": "modules\\institutional_gateway.py",
+      "function": "do_GET"
+    },
+    {
+      "file": "modules\\institutional_gateway.py",
+      "function": "respond"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "function": "register"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "function": "audit_trail"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "function": "validate"
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "function": "calculate"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "function": "register"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "function": "audit_trail"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "function": "validate"
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "function": "calculate"
+    },
+    {
+      "file": "modules\\Interface_Meta_Console.py",
+      "function": "menu"
+    },
+    {
+      "file": "modules\\IOBooster_Main.py",
+      "function": "main"
+    },
+    {
+      "file": "modules\\iotec_boot.py",
+      "function": "iniciar_nucleo"
+    },
+    {
+      "file": "modules\\iotec_boot.py",
+      "function": "iniciar_interface"
+    },
+    {
+      "file": "modules\\iotec_boot.py",
+      "function": "boot"
+    },
+    {
+      "file": "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+      "function": "detectar_setor"
+    },
+    {
+      "file": "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+      "function": "gerar_descricao"
+    },
+    {
+      "file": "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+      "function": "gerar_treinamento"
+    },
+    {
+      "file": "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+      "function": "gerar_catalogo"
+    },
+    {
+      "file": "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+      "function": "processar_modulos"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "function": "terminate"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "function": "register"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "function": "audit_all"
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\IOTEC_META_CONSOLE.py",
+      "function": "show_banner"
+    },
+    {
+      "file": "modules\\IOTEC_META_CONSOLE.py",
+      "function": "client_diagnosis"
+    },
+    {
+      "file": "modules\\IOTEC_META_CONSOLE.py",
+      "function": "build_demand"
+    },
+    {
+      "file": "modules\\IOTEC_META_CONSOLE.py",
+      "function": "activate_transformation"
+    },
+    {
+      "file": "modules\\IOTEC_META_CONSOLE.py",
+      "function": "commercial_view"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "function": "overall_score"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "function": "add"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "function": "list_all"
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "function": "save_library"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "function": "load_library"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "function": "bootstrap_knowledge_engine"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "function": "to_dict"
+    },
+    {
+      "file": "modules\\meta_console.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\meta_console.py",
+      "function": "definir_setor"
+    },
+    {
+      "file": "modules\\meta_console.py",
+      "function": "transformar"
+    },
+    {
+      "file": "modules\\meta_console.py",
+      "function": "ativar_autonomia"
+    },
+    {
+      "file": "modules\\meta_console.py",
+      "function": "status"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "function": "menu"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "function": "scan_modules"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "function": "classify"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "function": "define_identity"
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "function": "iniciar_http"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "function": "buscar_recurso"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "function": "acessar_modulo"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "function": "adicionar_documento"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "function": "registrar_log"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "function": "responder"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "function": "verificar_parametro"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "function": "adicionar_documento"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "function": "registrar_log"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "function": "responder"
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "function": "verificar_parametro"
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "function": "enviar_dados"
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "function": "receber_dados"
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "function": "registrar_modulo"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "function": "iniciar_http"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "function": "enviar_dados"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "function": "receber_dados"
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\raban_engine.py",
+      "function": "avaliar_posicionamento"
+    },
+    {
+      "file": "modules\\raban_engine.py",
+      "function": "calcular_escalabilidade"
+    },
+    {
+      "file": "modules\\raban_engine.py",
+      "function": "projecao_receita"
+    },
+    {
+      "file": "modules\\raban_engine.py",
+      "function": "calcular_ipn"
+    },
+    {
+      "file": "modules\\raban_engine.py",
+      "function": "perguntas_gerente"
+    },
+    {
+      "file": "modules\\reparo_nucleo.py",
+      "function": "padronizar_nome_arquivo"
+    },
+    {
+      "file": "modules\\report_generator.py",
+      "function": "generate_product_report"
+    },
+    {
+      "file": "modules\\rfq_generator.py",
+      "function": "generate_rfq"
+    },
+    {
+      "file": "modules\\rum.py",
+      "function": "start_gateway"
+    },
+    {
+      "file": "modules\\run.py",
+      "function": "iniciar_nucleo"
+    },
+    {
+      "file": "modules\\run.py",
+      "function": "abrir_interface"
+    },
+    {
+      "file": "modules\\run.py",
+      "function": "main"
+    },
+    {
+      "file": "modules\\sistema_de_inteligencia_interna.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\sistema_de_inteligencia_interna.py",
+      "function": "registrar_pergunta_resposta"
+    },
+    {
+      "file": "modules\\sistema_de_inteligencia_interna.py",
+      "function": "gerar_resposta_adaptativa"
+    },
+    {
+      "file": "modules\\sistema_de_inteligencia_interna.py",
+      "function": "criar_semente_qna"
+    },
+    {
+      "file": "modules\\sistema_de_inteligencia_interna.py",
+      "function": "gerar_pergunta_variada"
+    },
+    {
+      "file": "modules\\StrategicCore.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\StrategicCore.py",
+      "function": "strategic_state"
+    },
+    {
+      "file": "modules\\Technical_Brain.py",
+      "function": "scan_modules"
+    },
+    {
+      "file": "modules\\telemetry_receiver.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\telemetry_receiver.py",
+      "function": "listen"
+    },
+    {
+      "file": "modules\\ThreeBrainsEngine.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\ThreeBrainsEngine.py",
+      "function": "run"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "function": "main"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "function": "register"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "function": "summary"
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "function": "analyze"
+    },
+    {
+      "file": "modules\\vitals_analyzer.py",
+      "function": "__init__"
+    },
+    {
+      "file": "modules\\vitals_analyzer.py",
+      "function": "process"
+    },
+    {
+      "file": "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+      "function": "prepare_environment"
+    },
+    {
+      "file": "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+      "function": "scan_modules"
+    },
+    {
+      "file": "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+      "function": "organize_modules"
+    },
+    {
+      "file": "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+      "function": "audit_core"
+    },
+    {
+      "file": "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+      "function": "console"
+    }
+  ],
+  "file_reports": [
+    {
+      "file": "autopsia_profunda_iotec.py",
+      "score": 104,
+      "size_kb": 13.5,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "re",
+        "ast",
+        "json",
+        "pathlib.Path",
+        "collections.defaultdict",
+        "collections.Counter"
+      ],
+      "classes": [],
+      "functions": [
+        "safe_read_text",
+        "is_python_file",
+        "walk_python_files",
+        "extract_ast_info",
+        "score_file",
+        "detect_categories",
+        "extract_flask_routes",
+        "build_report",
+        "print_summary",
+        "save_outputs"
+      ],
+      "categories": {
+        "web_flask": [
+          "flask",
+          "Flask",
+          "@app.route",
+          "render_template",
+          "jsonify"
+        ],
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "database": [
+          "sqlite3",
+          "sqlalchemy",
+          "connect(",
+          "cursor(",
+          "CREATE TABLE",
+          "INSERT INTO"
+        ],
+        "api": [
+          "requests",
+          "httpx",
+          "fastapi",
+          "aiohttp",
+          "api_key",
+          "bearer",
+          "Authorization"
+        ],
+        "payment": [
+          "stripe",
+          "mercadopago",
+          "pagamento",
+          "payment",
+          "pix",
+          "checkout"
+        ],
+        "auth": [
+          "login",
+          "senha",
+          "password",
+          "usuario",
+          "user",
+          "token",
+          "session"
+        ],
+        "automation": [
+          "subprocess",
+          "schedule",
+          "threading",
+          "automation",
+          "bot",
+          "auto"
+        ],
+        "reports": [
+          "report",
+          "relatorio",
+          "pdf",
+          "docx",
+          "xlsx",
+          "export"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeito",
+          "mandato",
+          "gabinete",
+          "educacao",
+          "saude",
+          "municipio",
+          "prefeitura",
+          "licitacao",
+          "governo"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "banco_referencias.py",
+      "score": 0,
+      "size_kb": 0.88,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "CIGM_IBICUITINGA_V1.py",
+      "score": 37,
+      "size_kb": 32.06,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "HoverCard",
+        "CIGMIbicuitingaV1"
+      ],
+      "functions": [
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "_bind_hover",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados_demo",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_dashboard",
+        "_pagina_governanca",
+        "_pagina_financeiro",
+        "_pagina_educacao",
+        "_pagina_saude",
+        "_pagina_obras"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "auth": [
+          "senha"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeito",
+          "gabinete",
+          "educacao",
+          "saude",
+          "municipio",
+          "prefeitura",
+          "governo"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "CIGM_V4_PREFEITO_APRESENTACAO.py",
+      "score": 38,
+      "size_kb": 24.61,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "PitchDeck",
+        "HoverCard",
+        "PrefeitoV4"
+      ],
+      "functions": [
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "render",
+        "next_slide",
+        "prev_slide",
+        "__init__",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_inicio",
+        "_pagina_pitch",
+        "_pagina_visao_tecnica"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeito",
+          "municipio",
+          "prefeitura"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "diagnostico_empresa.py",
+      "score": 13,
+      "size_kb": 2.83,
+      "syntax_error": null,
+      "imports": [
+        "os"
+      ],
+      "classes": [
+        "DiagnosticoEmpresa"
+      ],
+      "functions": [
+        "__init__",
+        "analisar",
+        "calcular_pontuacao",
+        "mostrar_resultado"
+      ],
+      "categories": {
+        "payment": [
+          "pagamento",
+          "payment"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "reports": [
+          "relatorio"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "estrutura_projeto.py",
+      "score": 0,
+      "size_kb": 0.56,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "fullscreen_governor.py",
+      "score": 11,
+      "size_kb": 7.34,
+      "syntax_error": null,
+      "imports": [
+        "__future__.annotations",
+        "weakref",
+        "typing.Optional",
+        "PySide6.QtCore.QObject",
+        "PySide6.QtCore.QEvent",
+        "PySide6.QtCore.Qt",
+        "PySide6.QtWidgets.QApplication",
+        "PySide6.QtWidgets.QWidget"
+      ],
+      "classes": [
+        "FullscreenGovernor"
+      ],
+      "functions": [
+        "install_fullscreen_governor",
+        "register_window",
+        "exit_all_fullscreen",
+        "toggle_window_fullscreen",
+        "exit_window_fullscreen",
+        "__init__",
+        "install",
+        "instance",
+        "_bootstrap",
+        "_register_existing_windows",
+        "_patch_show_fullscreen",
+        "register_window",
+        "unregister_window",
+        "toggle_window_fullscreen",
+        "exit_window_fullscreen",
+        "exit_all_fullscreen",
+        "enter_all_fullscreen",
+        "eventFilter",
+        "patched_show_fullscreen"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "public_sector": [
+          "governo"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "gerador_graficos.py",
+      "score": 1,
+      "size_kb": 0.48,
+      "syntax_error": null,
+      "imports": [
+        "matplotlib.pyplot",
+        "modelagem.curva_impacto",
+        "os"
+      ],
+      "classes": [],
+      "functions": [
+        "gerar_grafico"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "gerador_projetos_publicos.py",
+      "score": 12,
+      "size_kb": 2.82,
+      "syntax_error": null,
+      "imports": [
+        "datetime.datetime",
+        "docx.Document",
+        "os"
+      ],
+      "classes": [
+        "MotorProjetosPublicos"
+      ],
+      "functions": [
+        "__init__",
+        "adicionar_secao",
+        "gerar_documento"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "docx"
+        ],
+        "public_sector": [
+          "saude"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "interface_fullscreen.py",
+      "score": 4,
+      "size_kb": 1.62,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "subprocess",
+        "importlib",
+        "PySide6.QtWidgets.*",
+        "PySide6.QtCore.Qt",
+        "intracamaraty_engine.IntracamaratyEngine",
+        "reports.generate_report"
+      ],
+      "classes": [
+        "Window"
+      ],
+      "functions": [
+        "ensure",
+        "__init__",
+        "report"
+      ],
+      "categories": {
+        "database": [
+          "connect("
+        ],
+        "automation": [
+          "subprocess"
+        ],
+        "reports": [
+          "report"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "interface_lab_fullscreen.py",
+      "score": 19,
+      "size_kb": 19.43,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "subprocess",
+        "importlib",
+        "traceback",
+        "datetime.datetime",
+        "random.randint",
+        "random.uniform",
+        "PySide6.QtCore.Qt",
+        "PySide6.QtCore.QTimer",
+        "PySide6.QtCore.QSize",
+        "PySide6.QtGui.QColor",
+        "PySide6.QtGui.QFont",
+        "PySide6.QtGui.QAction",
+        "PySide6.QtWidgets.QApplication",
+        "PySide6.QtWidgets.QMainWindow",
+        "PySide6.QtWidgets.QWidget",
+        "PySide6.QtWidgets.QLabel",
+        "PySide6.QtWidgets.QFrame",
+        "PySide6.QtWidgets.QTextEdit",
+        "PySide6.QtWidgets.QVBoxLayout",
+        "PySide6.QtWidgets.QHBoxLayout",
+        "PySide6.QtWidgets.QGridLayout",
+        "PySide6.QtWidgets.QPushButton",
+        "PySide6.QtWidgets.QProgressBar",
+        "PySide6.QtWidgets.QListWidget"
+      ],
+      "classes": [
+        "FullscreenLabWindow"
+      ],
+      "functions": [
+        "ensure_package",
+        "make_card",
+        "make_metric_card",
+        "main",
+        "__init__",
+        "_build_ui",
+        "_build_header",
+        "_build_pipeline_card",
+        "_build_chart_card",
+        "_build_projects_card",
+        "_build_actions_card",
+        "_build_logs_card",
+        "_build_status_card",
+        "_build_audit_card",
+        "_build_menu",
+        "_configure_timers",
+        "_populate_initial_data",
+        "_generate_curve",
+        "_now_text",
+        "_update_clock",
+        "_heartbeat",
+        "_log",
+        "_pipeline",
+        "_status",
+        "_simulate_project_generation"
+      ],
+      "categories": {
+        "database": [
+          "connect("
+        ],
+        "automation": [
+          "subprocess",
+          "bot",
+          "auto"
+        ],
+        "reports": [
+          "pdf",
+          "docx",
+          "export"
+        ],
+        "public_sector": [
+          "secretaria"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "intracamaraty_engine.py",
+      "score": 10,
+      "size_kb": 1.06,
+      "syntax_error": null,
+      "imports": [
+        "json",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "IntracamaratyEngine"
+      ],
+      "functions": [
+        "__init__",
+        "load_json",
+        "country_profiles",
+        "bilateral_matrix",
+        "generate_snapshot"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "intracamaraty_fullscreen.py",
+      "score": 19,
+      "size_kb": 14.8,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "subprocess",
+        "importlib",
+        "traceback",
+        "datetime.datetime",
+        "random.randint",
+        "PySide6.QtCore.Qt",
+        "PySide6.QtCore.QTimer",
+        "PySide6.QtGui.QColor",
+        "PySide6.QtGui.QAction",
+        "PySide6.QtWidgets.QApplication",
+        "PySide6.QtWidgets.QMainWindow",
+        "PySide6.QtWidgets.QWidget",
+        "PySide6.QtWidgets.QLabel",
+        "PySide6.QtWidgets.QFrame",
+        "PySide6.QtWidgets.QTextEdit",
+        "PySide6.QtWidgets.QVBoxLayout",
+        "PySide6.QtWidgets.QHBoxLayout",
+        "PySide6.QtWidgets.QGridLayout",
+        "PySide6.QtWidgets.QPushButton",
+        "PySide6.QtWidgets.QListWidget",
+        "PySide6.QtWidgets.QListWidgetItem",
+        "PySide6.QtWidgets.QProgressBar",
+        "pyqtgraph"
+      ],
+      "classes": [
+        "IntracamaratyWindow"
+      ],
+      "functions": [
+        "ensure_package",
+        "make_card",
+        "make_metric_card",
+        "main",
+        "__init__",
+        "_build_ui",
+        "_build_header",
+        "_build_countries_card",
+        "_build_network_card",
+        "_build_alerts_card",
+        "_build_blocks_card",
+        "_build_indicators_card",
+        "_build_relations_card",
+        "_build_logs_card",
+        "_build_pipeline_card",
+        "_build_reports_card",
+        "_build_menu",
+        "_configure_timers",
+        "_populate_initial_data",
+        "_heartbeat",
+        "_simulate_report",
+        "_simulate_scenario",
+        "_simulate_observer",
+        "_log",
+        "_pipeline"
+      ],
+      "categories": {
+        "database": [
+          "connect("
+        ],
+        "automation": [
+          "subprocess",
+          "bot"
+        ],
+        "reports": [
+          "report"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_CLEAN.py",
+      "score": 53,
+      "size_kb": 61.14,
+      "syntax_error": null,
+      "imports": [
+        "__future__.annotations",
+        "json",
+        "os",
+        "sqlite3",
+        "sys",
+        "textwrap",
+        "traceback",
+        "tkinter",
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "datetime.datetime",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "typing.Dict",
+        "typing.List",
+        "typing.Tuple"
+      ],
+      "classes": [
+        "LocalDatabase",
+        "Metric",
+        "AlertItem",
+        "SpecialistOpinion",
+        "SectorModule",
+        "ScrollableFrame",
+        "HoverFrame",
+        "Card",
+        "IOTECCommandCenter"
+      ],
+      "functions": [
+        "get_app_dir",
+        "get_config_path",
+        "get_db_path",
+        "get_desktop_path",
+        "create_desktop_launcher",
+        "load_config",
+        "save_config",
+        "build_sector_catalog",
+        "safe_wrap",
+        "now_local_string",
+        "calculate_overview",
+        "generate_sales_pitch",
+        "generate_specialist_consensus",
+        "mode_narrative",
+        "main",
+        "__init__",
+        "connect",
+        "init_db",
+        "log",
+        "save_context",
+        "latest_logs",
+        "__init__",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk."
+        ],
+        "database": [
+          "sqlite3",
+          "connect(",
+          "cursor(",
+          "CREATE TABLE",
+          "INSERT INTO"
+        ],
+        "auth": [
+          "senha",
+          "user"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeitura"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V2.py",
+      "score": 46,
+      "size_kb": 54.5,
+      "syntax_error": null,
+      "imports": [
+        "__future__.annotations",
+        "os",
+        "sys",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "datetime.datetime",
+        "typing.Dict",
+        "typing.List",
+        "typing.Tuple",
+        "textwrap",
+        "traceback"
+      ],
+      "classes": [
+        "Metric",
+        "AlertItem",
+        "SpecialistOpinion",
+        "SectorModule",
+        "ScrollableFrame",
+        "HoverFrame",
+        "Card",
+        "IOTECCommandCenterV2"
+      ],
+      "functions": [
+        "build_sector_catalog",
+        "safe_wrap",
+        "now_local_string",
+        "calculate_overview",
+        "generate_sales_pitch",
+        "generate_specialist_consensus",
+        "get_desktop_path",
+        "create_desktop_launcher",
+        "main",
+        "__init__",
+        "_resize_inner",
+        "_bind_mousewheel",
+        "__init__",
+        "on_enter",
+        "on_leave",
+        "__init__",
+        "set_text",
+        "__init__",
+        "_configure_styles",
+        "_build_layout",
+        "_build_sidebar",
+        "_build_topbar",
+        "_build_body",
+        "_build_presentation_tab",
+        "_build_cockpit_tab"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk."
+        ],
+        "auth": [
+          "senha",
+          "user"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeitura"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_COMMAND_CENTER_V3.py",
+      "score": 54,
+      "size_kb": 75.04,
+      "syntax_error": null,
+      "imports": [
+        "__future__.annotations",
+        "json",
+        "os",
+        "sqlite3",
+        "sys",
+        "textwrap",
+        "traceback",
+        "tkinter",
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "dataclasses.asdict",
+        "datetime.datetime",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "typing.Dict",
+        "typing.List",
+        "typing.Tuple"
+      ],
+      "classes": [
+        "Metric",
+        "AlertItem",
+        "SpecialistOpinion",
+        "SectorModule",
+        "LocalDatabase",
+        "ScrollableFrame",
+        "HoverFrame",
+        "Card",
+        "SplashScreen",
+        "LoginDialog",
+        "IOTECCommandCenterV3"
+      ],
+      "functions": [
+        "get_app_dir",
+        "get_config_path",
+        "get_db_path",
+        "get_desktop_path",
+        "load_config",
+        "save_config",
+        "build_sector_catalog",
+        "safe_wrap",
+        "now_local_string",
+        "calculate_overview",
+        "generate_sales_pitch",
+        "generate_specialist_consensus",
+        "create_desktop_launcher",
+        "main",
+        "__init__",
+        "connect",
+        "_init_db",
+        "log",
+        "save_context",
+        "get_context",
+        "register_login",
+        "latest_logs",
+        "__init__",
+        "_resize_inner",
+        "_bind_mousewheel"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk."
+        ],
+        "database": [
+          "sqlite3",
+          "connect(",
+          "cursor(",
+          "CREATE TABLE",
+          "INSERT INTO"
+        ],
+        "auth": [
+          "login",
+          "senha",
+          "password",
+          "user"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeitura"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_CONCIERGE_GOV_V1.py",
+      "score": 48,
+      "size_kb": 32.79,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "ExecutiveCard",
+        "PanelBox",
+        "ReadOnlyText",
+        "ActionButton",
+        "IOTECWarRoomV3"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_status_pill",
+        "_montar_statusbar",
+        "_sidebar_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "_titulo_pagina",
+        "_tree_dark",
+        "_pagina_war_room",
+        "_pagina_prefeito",
+        "_pagina_fiscal",
+        "_pagina_modulos"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "prefeito",
+          "gabinete",
+          "municipio",
+          "governo"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py",
+      "score": 44,
+      "size_kb": 43.97,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "json",
+        "base64",
+        "traceback",
+        "subprocess",
+        "pathlib.Path",
+        "datetime.datetime",
+        "urllib.request",
+        "urllib.error",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "MetricCard",
+        "PanelBox",
+        "ActionButton",
+        "ReadOnlyText",
+        "IOTECDeployCopilot"
+      ],
+      "functions": [
+        "now_str",
+        "safe_write_log",
+        "read_json_file",
+        "write_json_file",
+        "mask_secret",
+        "encode_secret",
+        "decode_secret",
+        "run_command",
+        "github_api_get",
+        "vercel_api_get",
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "set_value",
+        "__init__",
+        "__init__",
+        "__init__",
+        "set_text",
+        "append_text",
+        "__init__",
+        "_dados",
+        "_layout_principal"
+      ],
+      "categories": {
+        "web_flask": [
+          "flask",
+          "Flask"
+        ],
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "api": [
+          "bearer",
+          "Authorization"
+        ],
+        "auth": [
+          "login",
+          "user",
+          "token"
+        ],
+        "automation": [
+          "subprocess",
+          "bot",
+          "auto"
+        ],
+        "reports": [
+          "report"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py",
+      "score": 46,
+      "size_kb": 41.16,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "HoverCard",
+        "InfoPanel",
+        "IOTECEcossistemaGestaoPublica"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "__init__",
+        "_configurar_estilos",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_menu_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "criar_area_texto",
+        "_pagina_inicio",
+        "_pagina_visao_comercial",
+        "_pagina_painel_prefeito"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "payment": [
+          "pagamento"
+        ],
+        "auth": [
+          "senha"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeito",
+          "gabinete",
+          "municipio",
+          "prefeitura"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_ECOSYSTEM_COMMAND_CENTER.py",
+      "score": 45,
+      "size_kb": 53.75,
+      "syntax_error": null,
+      "imports": [
+        "__future__.annotations",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "datetime.datetime",
+        "typing.Dict",
+        "typing.List",
+        "typing.Tuple",
+        "textwrap",
+        "random",
+        "traceback"
+      ],
+      "classes": [
+        "Metric",
+        "AlertItem",
+        "SpecialistOpinion",
+        "SectorModule",
+        "ScrollableFrame",
+        "Card",
+        "IOTECCommandCenter"
+      ],
+      "functions": [
+        "build_sector_catalog",
+        "safe_wrap",
+        "now_local_string",
+        "calculate_overview",
+        "generate_sales_pitch",
+        "generate_specialist_consensus",
+        "main",
+        "__init__",
+        "_resize_inner",
+        "_bind_mousewheel",
+        "__init__",
+        "set_text",
+        "__init__",
+        "_configure_styles",
+        "_build_layout",
+        "_build_sidebar",
+        "_build_topbar",
+        "_build_body",
+        "_build_presentation_tab",
+        "_build_cockpit_tab",
+        "_build_specialists_tab",
+        "_build_modules_tab",
+        "_build_licensing_tab",
+        "_build_config_tab",
+        "_bind_events"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk."
+        ],
+        "auth": [
+          "senha"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeitura"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py",
+      "score": 49,
+      "size_kb": 30.54,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "EcossistemaDemo",
+        "ScrollablePage",
+        "KpiCard",
+        "PanelBox",
+        "ReadOnlyText",
+        "ActionButton",
+        "IOTECMotorGFullscreen"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "total_modulos",
+        "total_especialistas",
+        "categorias",
+        "total_conexoes",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "_layout_principal",
+        "_montar_header",
+        "_pill",
+        "_montar_status",
+        "_sidebar_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "_titulo_pagina",
+        "_tree_dark"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "gabinete"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_PORTAL_WEBFLASK_V1.py",
+      "score": 70,
+      "size_kb": 22.72,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "sys",
+        "json",
+        "socket",
+        "shutil",
+        "platform",
+        "subprocess",
+        "pathlib.Path",
+        "datetime.datetime",
+        "typing.Dict",
+        "typing.List",
+        "typing.Any",
+        "flask.Flask",
+        "flask.render_template_string",
+        "flask.jsonify",
+        "flask.abort",
+        "flask.url_for"
+      ],
+      "classes": [],
+      "functions": [
+        "now_str",
+        "safe_run",
+        "file_size_kb",
+        "scan_project",
+        "detect_cloud_signals",
+        "build_readiness_report",
+        "infer_category",
+        "build_catalog",
+        "home",
+        "catalog_page",
+        "module_page",
+        "cloud_page",
+        "api_health",
+        "api_catalog",
+        "api_cloud",
+        "api_readiness",
+        "main"
+      ],
+      "categories": {
+        "web_flask": [
+          "flask",
+          "Flask",
+          "@app.route",
+          "render_template",
+          "jsonify"
+        ],
+        "auth": [
+          "user"
+        ],
+        "automation": [
+          "subprocess",
+          "bot",
+          "auto"
+        ],
+        "reports": [
+          "report"
+        ],
+        "public_sector": [
+          "prefeito",
+          "mandato",
+          "saude"
+        ]
+      },
+      "routes": [
+        "\"/\"",
+        "\"/catalog\"",
+        "\"/module/<slug>\"",
+        "\"/cloud\"",
+        "\"/api/health\"",
+        "\"/api/catalog\"",
+        "\"/api/cloud\"",
+        "\"/api/readiness\""
+      ],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py",
+      "score": 52,
+      "size_kb": 29.67,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "PremiumCard",
+        "PanelBox",
+        "ReadOnlyText",
+        "ActionButton",
+        "IOTECShowroomComercial"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_pill",
+        "_montar_status",
+        "_sidebar_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "_titulo_pagina",
+        "_tree_dark",
+        "_pagina_showroom",
+        "_pagina_perfis",
+        "_pagina_vitrine",
+        "_pagina_conducao"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "prefeito",
+          "prefeitura"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py",
+      "score": 48,
+      "size_kb": 32.79,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "ExecutiveCard",
+        "PanelBox",
+        "ReadOnlyText",
+        "ActionButton",
+        "IOTECWarRoomV3"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_status_pill",
+        "_montar_statusbar",
+        "_sidebar_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "_titulo_pagina",
+        "_tree_dark",
+        "_pagina_war_room",
+        "_pagina_prefeito",
+        "_pagina_fiscal",
+        "_pagina_modulos"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "prefeito",
+          "gabinete",
+          "municipio",
+          "governo"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py",
+      "score": 48,
+      "size_kb": 33.07,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "ExecutiveCard",
+        "PanelBox",
+        "ReadOnlyText",
+        "ActionButton",
+        "IOTECWarRoomV4"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_status_pill",
+        "_montar_statusbar",
+        "_sidebar_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "_titulo_pagina",
+        "_tree_dark",
+        "_pagina_war_room",
+        "_pagina_prefeito",
+        "_pagina_fiscal",
+        "_pagina_modulos"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "prefeito",
+          "gabinete",
+          "municipio",
+          "governo"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "laboratorio.py",
+      "score": 11,
+      "size_kb": 1.46,
+      "syntax_error": null,
+      "imports": [
+        "docx.Document",
+        "estrutura_projeto.SECOES",
+        "banco_referencias.REFERENCIAS",
+        "gerador_graficos.gerar_grafico",
+        "datetime.datetime",
+        "os"
+      ],
+      "classes": [
+        "LaboratorioProjetos"
+      ],
+      "functions": [
+        "__init__",
+        "gerar_projeto"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "docx"
+        ],
+        "public_sector": [
+          "saude"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "laboratorio_projetos_publicos.py",
+      "score": 12,
+      "size_kb": 5.78,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "datetime.datetime",
+        "numpy",
+        "matplotlib.pyplot",
+        "docx.Document"
+      ],
+      "classes": [],
+      "functions": [
+        "criar_pastas",
+        "gerar_dados_modelagem",
+        "gerar_grafico",
+        "gerar_projeto"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "docx"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V1.py",
+      "score": 41,
+      "size_kb": 29.86,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "HoverCard",
+        "Mandato360FranzeV1"
+      ],
+      "functions": [
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "_bind_hover",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados_demo",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_dashboard",
+        "_pagina_territorio",
+        "_pagina_demandas",
+        "_pagina_agenda",
+        "_pagina_liderancas",
+        "_pagina_frentes"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "auth": [
+          "senha"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "mandato",
+          "gabinete"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "MANDATO_360_FRANZE_V2.py",
+      "score": 41,
+      "size_kb": 36.17,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "HoverCard",
+        "Mandato360FranzeV2"
+      ],
+      "functions": [
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados_demo",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_dashboard",
+        "_pagina_territorio",
+        "_pagina_demandas",
+        "_pagina_agenda",
+        "_pagina_liderancas",
+        "_pagina_frentes",
+        "_pagina_documentos"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "auth": [
+          "senha"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "mandato",
+          "gabinete"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "MANDATO_360_V4_DEPUTADO_APRESENTACAO.py",
+      "score": 50,
+      "size_kb": 25.37,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "PitchDeck",
+        "HoverCard",
+        "DeputadoV4"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "render",
+        "next_slide",
+        "prev_slide",
+        "__init__",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_inicio",
+        "_pagina_pitch"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "mandato"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modelagem.py",
+      "score": 1,
+      "size_kb": 0.18,
+      "syntax_error": null,
+      "imports": [
+        "numpy"
+      ],
+      "classes": [],
+      "functions": [
+        "curva_impacto"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "motor_g_especialistas.py",
+      "score": 23,
+      "size_kb": 15.9,
+      "syntax_error": null,
+      "imports": [
+        "__future__.annotations",
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "datetime.datetime",
+        "typing.Dict",
+        "typing.List",
+        "typing.Optional",
+        "typing.Any",
+        "uuid"
+      ],
+      "classes": [
+        "Evento",
+        "Especialista",
+        "Modulo",
+        "FabricaEspecialistas",
+        "MotorGEspecialistas"
+      ],
+      "functions": [
+        "agora_iso",
+        "novo_id",
+        "registrar_evento",
+        "responder",
+        "registrar_evento",
+        "criar_especialista_base",
+        "__init__",
+        "registrar_modulo",
+        "criar_especialista",
+        "conectar_especialistas",
+        "consultar_especialista",
+        "dialogo_entre_especialistas",
+        "resumo_modulo",
+        "resumo_ecossistema",
+        "trilha_global",
+        "_registrar_global",
+        "_obter_modulo",
+        "_obter_especialista_global"
+      ],
+      "categories": {
+        "public_sector": [
+          "prefeito",
+          "gabinete",
+          "prefeitura",
+          "licitacao"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "platform_command_center_unified.py",
+      "score": 21,
+      "size_kb": 4.92,
+      "syntax_error": null,
+      "imports": [
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "typing.List",
+        "typing.Dict",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "SystemGap",
+        "SolutionPath",
+        "ExecutionPlan",
+        "StrategicExecutionEngine"
+      ],
+      "functions": [
+        "__init__",
+        "add_gap",
+        "generate_solutions",
+        "compute_readiness",
+        "summary"
+      ],
+      "categories": {
+        "payment": [
+          "payment"
+        ],
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "platform_command_center_unified_01.py",
+      "score": 24,
+      "size_kb": 31.26,
+      "syntax_error": null,
+      "imports": [
+        "__future__.annotations",
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "dataclasses.asdict",
+        "datetime.datetime",
+        "datetime.timedelta",
+        "pathlib.Path",
+        "typing.List",
+        "typing.Dict",
+        "typing.Optional",
+        "typing.Any",
+        "hashlib",
+        "json",
+        "nicegui.ui"
+      ],
+      "classes": [
+        "SystemGap",
+        "SolutionPath",
+        "PaymentReadiness",
+        "CommercialReadiness",
+        "OperatingEconomics",
+        "ModuleRevenueRecord",
+        "RevenueScenario",
+        "CustomerProfile",
+        "DeliveryRecord",
+        "RefundDecision",
+        "RefundPolicyConfig",
+        "StructuralMetrics",
+        "CommandCenterState",
+        "PlatformCommandCenterUnified"
+      ],
+      "functions": [
+        "reload_ui",
+        "resolve_gap",
+        "add_manual_refund",
+        "build_topbar",
+        "build_overview",
+        "build_growth_panel",
+        "build_gaps_panel",
+        "build_solutions_panel",
+        "build_financial_panel",
+        "build_scenarios_panel",
+        "build_modules_panel",
+        "build_delivery_panel",
+        "build_refund_panel",
+        "build_notes_panel",
+        "home",
+        "__init__",
+        "_seed_demo_data",
+        "_make_module",
+        "recalculate_all",
+        "_score_flags",
+        "_generate_solutions",
+        "_compute_readiness",
+        "_generate_scenarios",
+        "_compute_financials",
+        "_margin_score"
+      ],
+      "categories": {
+        "payment": [
+          "pagamento",
+          "payment",
+          "checkout"
+        ],
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "report"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "project_lab_engine.py",
+      "score": 20,
+      "size_kb": 5.64,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "datetime.datetime",
+        "numpy",
+        "matplotlib.pyplot",
+        "docx.Document"
+      ],
+      "classes": [],
+      "functions": [
+        "analisar_pedido",
+        "classificar_nivel",
+        "adaptar_linguagem",
+        "gerar_dados_modelagem",
+        "gerar_grafico",
+        "gerar_secoes",
+        "gerar_documento",
+        "executar_laboratorio"
+      ],
+      "categories": {
+        "auth": [
+          "usuario",
+          "user"
+        ],
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "report",
+          "docx"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "reports.py",
+      "score": 1,
+      "size_kb": 0.66,
+      "syntax_error": null,
+      "imports": [
+        "docx.Document",
+        "datetime.datetime"
+      ],
+      "classes": [],
+      "functions": [
+        "generate_report"
+      ],
+      "categories": {
+        "reports": [
+          "report",
+          "docx"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "SECRETARIA_EDUCACAO_V1.py",
+      "score": 41,
+      "size_kb": 28.68,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "HoverCard",
+        "SecretariaEducacaoApp"
+      ],
+      "functions": [
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados_demo",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_dashboard",
+        "_pagina_rede_escolas",
+        "_pagina_governanca_modulos",
+        "_pagina_inclusao_rede",
+        "_pagina_transporte_rede",
+        "_pagina_documentos",
+        "_pagina_arquivo_rede"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "auth": [
+          "usuario"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "educacao"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "SECRETARIA_SAUDE_IBICUITINGA_V1.py",
+      "score": 41,
+      "size_kb": 35.21,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "HoverCard",
+        "SecretariaSaudeApp"
+      ],
+      "functions": [
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados_demo",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_dashboard",
+        "_pagina_unidades",
+        "_pagina_farmacia",
+        "_pagina_regulacao",
+        "_pagina_transporte",
+        "_pagina_vigilancia",
+        "_pagina_conselheiro"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "auth": [
+          "usuario"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "saude"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA.py",
+      "score": 39,
+      "size_kb": 45.62,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "sys",
+        "textwrap",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "SIGEEFNDemo"
+      ],
+      "functions": [
+        "__init__",
+        "_configurar_estilos",
+        "_dados_demo",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "card",
+        "criar_tree",
+        "caixa_texto",
+        "_pagina_dashboard",
+        "_pagina_matricula",
+        "_limpar_matricula",
+        "_salvar_demo_matricula",
+        "_pagina_prontuario",
+        "_pagina_secretaria",
+        "_buscar_demo",
+        "_pagina_inclusao",
+        "_pagina_coordenacao",
+        "_pagina_transporte",
+        "_pagina_financeiro",
+        "_pagina_merenda",
+        "_pagina_infraestrutura"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "auth": [
+          "usuario"
+        ],
+        "automation": [
+          "bot"
+        ],
+        "reports": [
+          "pdf"
+        ],
+        "public_sector": [
+          "secretaria"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "SIGE_EFN_PLATAFORMA_V2.py",
+      "score": 41,
+      "size_kb": 46.37,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "textwrap",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "HoverCard",
+        "SIGEEFNV3"
+      ],
+      "functions": [
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "_bind_hover",
+        "_on_enter",
+        "_on_leave",
+        "__init__",
+        "_configurar_estilos",
+        "_dados_demo",
+        "_layout_principal",
+        "_montar_header",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "titulo_pagina",
+        "bloco_branco",
+        "criar_tree",
+        "_pagina_dashboard",
+        "_pagina_matricula",
+        "_pagina_prontuario",
+        "_pagina_secretaria",
+        "_pagina_inclusao",
+        "_pagina_coordenacao"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "auth": [
+          "usuario"
+        ],
+        "automation": [
+          "bot"
+        ],
+        "reports": [
+          "pdf"
+        ],
+        "public_sector": [
+          "secretaria"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py",
+      "score": 52,
+      "size_kb": 28.15,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "KpiCard",
+        "PanelBox",
+        "ReadOnlyText",
+        "ActionButton",
+        "SUSCoremModuloLaboratorio"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_pill",
+        "_montar_status",
+        "_sidebar_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "_titulo_pagina",
+        "_tree_dark",
+        "_pagina_centro",
+        "_pagina_ciclo",
+        "_pagina_tipos",
+        "_pagina_prioridade"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot",
+          "auto"
+        ],
+        "public_sector": [
+          "secretaria",
+          "municipio"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py",
+      "score": 52,
+      "size_kb": 37.14,
+      "syntax_error": null,
+      "imports": [
+        "sys",
+        "traceback",
+        "pathlib.Path",
+        "datetime.datetime",
+        "tkinter",
+        "tkinter.ttk",
+        "tkinter.messagebox",
+        "tkinter.scrolledtext.ScrolledText"
+      ],
+      "classes": [
+        "ScrollablePage",
+        "KpiCard",
+        "PanelBox",
+        "ReadOnlyText",
+        "ActionButton",
+        "SUSCoremSaudeIntegral"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "_on_inner_configure",
+        "_on_canvas_configure",
+        "_on_mousewheel",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "__init__",
+        "_dados",
+        "_layout_principal",
+        "_montar_header",
+        "_pill",
+        "_montar_status",
+        "_sidebar_button",
+        "_montar_sidebar",
+        "_criar_paginas",
+        "mostrar_pagina",
+        "_titulo_pagina",
+        "_tree_dark",
+        "_pagina_centro",
+        "_pagina_secretaria",
+        "_pagina_regulacao",
+        "_pagina_sensiveis"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "ttk",
+          "Tk(",
+          "ttk.",
+          "ScrolledText"
+        ],
+        "automation": [
+          "bot"
+        ],
+        "public_sector": [
+          "secretaria",
+          "saude",
+          "municipio"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\AdaptacaoGerente.py",
+      "score": 4,
+      "size_kb": 1.44,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "AdaptacaoGerente"
+      ],
+      "functions": [
+        "__init__",
+        "avaliar_perfil",
+        "responder_pergunta"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\adaptive_gateway.py",
+      "score": 12,
+      "size_kb": 2.84,
+      "syntax_error": null,
+      "imports": [
+        "http.server",
+        "socketserver",
+        "datetime.datetime",
+        "auto_library_loader.load_libraries"
+      ],
+      "classes": [
+        "AdaptiveRequestHandler"
+      ],
+      "functions": [
+        "start_adaptive_gateway",
+        "do_GET",
+        "log_message"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "public_sector": [
+          "prefeito"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+      "score": 0,
+      "size_kb": 1.21,
+      "syntax_error": "invalid character '│' (U+2502) (<unknown>, line 2)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\Auditoria_e_Sabatina_Inteligente.py",
+      "score": 4,
+      "size_kb": 1.34,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "AuditoriaSabatina"
+      ],
+      "functions": [
+        "__init__",
+        "responder",
+        "_aproximar_pergunta"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\auditoria_forense_iotec.py",
+      "score": 0,
+      "size_kb": 1.39,
+      "syntax_error": "invalid non-printable character U+FEFF (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {
+        "reports": [
+          "relatorio"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\auditoria_total_iotec.py",
+      "score": 0,
+      "size_kb": 2.73,
+      "syntax_error": "invalid non-printable character U+FEFF (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "relatorio"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\audit_logger.py",
+      "score": 3,
+      "size_kb": 0.19,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "AuditLogger"
+      ],
+      "functions": [
+        "__init__",
+        "log"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\auto_library_loader.py",
+      "score": 10,
+      "size_kb": 1.95,
+      "syntax_error": null,
+      "imports": [
+        "subprocess",
+        "sys",
+        "importlib",
+        "datetime.datetime"
+      ],
+      "classes": [],
+      "functions": [
+        "install_and_import",
+        "load_libraries"
+      ],
+      "categories": {
+        "api": [
+          "requests"
+        ],
+        "automation": [
+          "subprocess",
+          "auto"
+        ],
+        "reports": [
+          "pdf",
+          "docx"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\bank_meeting_simulator.py",
+      "score": 55,
+      "size_kb": 3.85,
+      "syntax_error": null,
+      "imports": [
+        "flask.Flask",
+        "flask.jsonify",
+        "datetime.datetime",
+        "json",
+        "os",
+        "raban_engine.gerar_relatorio",
+        "raban_engine.ProdutoNucleo"
+      ],
+      "classes": [],
+      "functions": [
+        "carregar_relatorio",
+        "gerar_perguntas",
+        "iniciar_reuniao",
+        "resumo_reuniao",
+        "health"
+      ],
+      "categories": {
+        "web_flask": [
+          "flask",
+          "Flask",
+          "@app.route",
+          "jsonify"
+        ],
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "relatorio"
+        ]
+      },
+      "routes": [
+        "\"/api/meeting/start\", methods=[\"GET\"]",
+        "\"/api/meeting/summary\", methods=[\"GET\"]",
+        "\"/api/health\", methods=[\"GET\"]"
+      ],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\bom_generator.py",
+      "score": 9,
+      "size_kb": 0.31,
+      "syntax_error": null,
+      "imports": [
+        "json",
+        "pandas"
+      ],
+      "classes": [],
+      "functions": [
+        "generate_bom"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\BOOTSTRAP_PROFISSIONAL.py",
+      "score": 0,
+      "size_kb": 0.35,
+      "syntax_error": null,
+      "imports": [
+        "core.kernel.Kernel",
+        "engines.loader.carregar_engines",
+        "licenses.manager.validar_licenca"
+      ],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\Commercial_Brain.py",
+      "score": 2,
+      "size_kb": 0.67,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "CommercialBrain"
+      ],
+      "functions": [
+        "classify"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\config.py",
+      "score": 0,
+      "size_kb": 0.35,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\core_daemon.py",
+      "score": 15,
+      "size_kb": 0.98,
+      "syntax_error": null,
+      "imports": [
+        "subprocess",
+        "time",
+        "os",
+        "datetime.datetime"
+      ],
+      "classes": [],
+      "functions": [
+        "log",
+        "iniciar_nucleo",
+        "daemon"
+      ],
+      "categories": {
+        "automation": [
+          "subprocess",
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\database.py",
+      "score": 8,
+      "size_kb": 0.87,
+      "syntax_error": null,
+      "imports": [
+        "sqlite3",
+        "config.DB_PATH"
+      ],
+      "classes": [],
+      "functions": [
+        "conectar",
+        "criar_tabelas"
+      ],
+      "categories": {
+        "database": [
+          "sqlite3",
+          "connect(",
+          "cursor(",
+          "CREATE TABLE"
+        ],
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\emergency_trigger.py",
+      "score": 3,
+      "size_kb": 0.27,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "EmergencyTrigger"
+      ],
+      "functions": [
+        "__init__",
+        "trigger"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+      "score": 13,
+      "size_kb": 0.47,
+      "syntax_error": null,
+      "imports": [
+        "core.event_bus.EventBus",
+        "devices.telemetry_receiver.TelemetryReceiver",
+        "health.vitals_analyzer.VitalsAnalyzer",
+        "security.emergency_trigger.EmergencyTrigger",
+        "compliance.audit_logger.AuditLogger"
+      ],
+      "classes": [],
+      "functions": [
+        "start"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\event_bus.py",
+      "score": 4,
+      "size_kb": 0.32,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "EventBus"
+      ],
+      "functions": [
+        "__init__",
+        "subscribe",
+        "publish"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\EvolutionBrain.py",
+      "score": 2,
+      "size_kb": 0.44,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "EvolutionBrain"
+      ],
+      "functions": [
+        "define_identity"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\Fluxo_central_nucleo_central.py",
+      "score": 0,
+      "size_kb": 0.21,
+      "syntax_error": "invalid character '→' (U+2192) (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\full_spectrum.py",
+      "score": 0,
+      "size_kb": 0.14,
+      "syntax_error": "invalid syntax (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo.py",
+      "score": 14,
+      "size_kb": 4.23,
+      "syntax_error": null,
+      "imports": [
+        "typing.Dict",
+        "typing.Any",
+        "math",
+        "datetime"
+      ],
+      "classes": [
+        "IncorporacoesNucleo"
+      ],
+      "functions": [
+        "__init__",
+        "calcular_risco",
+        "avaliar_oportunidade",
+        "obter_historico",
+        "atualizar_pesos"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_alfa.py",
+      "score": 14,
+      "size_kb": 4.23,
+      "syntax_error": null,
+      "imports": [
+        "typing.Dict",
+        "typing.Any",
+        "math",
+        "datetime"
+      ],
+      "classes": [
+        "IncorporacoesNucleo"
+      ],
+      "functions": [
+        "__init__",
+        "calcular_risco",
+        "avaliar_oportunidade",
+        "obter_historico",
+        "atualizar_pesos"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\Incorporacoes_Nucleo_V2.py",
+      "score": 17,
+      "size_kb": 6.94,
+      "syntax_error": null,
+      "imports": [
+        "typing.Dict",
+        "typing.Any",
+        "typing.List",
+        "datetime",
+        "math",
+        "time"
+      ],
+      "classes": [
+        "IncorporacoesNucleoV2"
+      ],
+      "functions": [
+        "__init__",
+        "calcular_risco",
+        "avaliar_oportunidade",
+        "processar_documento",
+        "verificar_autoridade",
+        "buscar_conhecimento",
+        "obter_historico",
+        "atualizar_pesos"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\institucional_brian.py",
+      "score": 15,
+      "size_kb": 2.74,
+      "syntax_error": null,
+      "imports": [
+        "datetime.datetime"
+      ],
+      "classes": [
+        "InstitutionalBrian"
+      ],
+      "functions": [
+        "__init__",
+        "_load_economic_schools",
+        "_load_historical_cases",
+        "_load_multipolar_agents",
+        "institutional_analysis",
+        "institutional_language"
+      ],
+      "categories": {
+        "public_sector": [
+          "governo"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\institutional_environment.py",
+      "score": 13,
+      "size_kb": 1.89,
+      "syntax_error": null,
+      "imports": [
+        "datetime.datetime"
+      ],
+      "classes": [
+        "InstitutionalEnvironment"
+      ],
+      "functions": [
+        "__init__",
+        "_load_profiles",
+        "prepare_environment",
+        "wildcard_library"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\institutional_gateway.py",
+      "score": 13,
+      "size_kb": 3.95,
+      "syntax_error": null,
+      "imports": [
+        "http.server.HTTPServer",
+        "http.server.BaseHTTPRequestHandler",
+        "datetime.datetime",
+        "json"
+      ],
+      "classes": [
+        "InstitutionalHandler"
+      ],
+      "functions": [
+        "render_page",
+        "start_gateway",
+        "do_GET",
+        "respond"
+      ],
+      "categories": {
+        "automation": [
+          "bot",
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+      "score": 29,
+      "size_kb": 5.8,
+      "syntax_error": null,
+      "imports": [
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "typing.Dict",
+        "typing.Any",
+        "typing.List",
+        "uuid",
+        "time",
+        "statistics"
+      ],
+      "classes": [
+        "RegistryRecord",
+        "InstitutionalRegistry",
+        "InputIntegrityValidator",
+        "ConfidenceEngine",
+        "FalsePositiveGuard",
+        "DemandConstructionEngine",
+        "InstitutionalCore"
+      ],
+      "functions": [
+        "__init__",
+        "register",
+        "audit_trail",
+        "validate",
+        "calculate",
+        "evaluate",
+        "__init__",
+        "generate_blueprint",
+        "__init__",
+        "process_request",
+        "_suspend"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+      "score": 29,
+      "size_kb": 5.8,
+      "syntax_error": null,
+      "imports": [
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "typing.Dict",
+        "typing.Any",
+        "typing.List",
+        "uuid",
+        "time",
+        "statistics"
+      ],
+      "classes": [
+        "RegistryRecord",
+        "InstitutionalRegistry",
+        "InputIntegrityValidator",
+        "ConfidenceEngine",
+        "FalsePositiveGuard",
+        "DemandConstructionEngine",
+        "InstitutionalCore"
+      ],
+      "functions": [
+        "__init__",
+        "register",
+        "audit_trail",
+        "validate",
+        "calculate",
+        "evaluate",
+        "__init__",
+        "generate_blueprint",
+        "__init__",
+        "process_request",
+        "_suspend"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\Interface_Meta_Console.py",
+      "score": 1,
+      "size_kb": 0.78,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [],
+      "functions": [
+        "menu"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\IOBooster_Main.py",
+      "score": 13,
+      "size_kb": 1.15,
+      "syntax_error": null,
+      "imports": [
+        "modules.device_designer.DeviceDesigner",
+        "modules.wearable_designer.WearableDesigner",
+        "modules.product_variants.ProductFactory",
+        "modules.pricing.PriceCalculator",
+        "modules.documentation.DocumentationBuilder"
+      ],
+      "classes": [],
+      "functions": [
+        "main"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\iotec_boot.py",
+      "score": 35,
+      "size_kb": 1.4,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "sys",
+        "tkinter"
+      ],
+      "classes": [],
+      "functions": [
+        "iniciar_nucleo",
+        "iniciar_interface",
+        "boot"
+      ],
+      "categories": {
+        "tkinter_ui": [
+          "tkinter",
+          "Tk("
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+      "score": 13,
+      "size_kb": 4.37,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "json",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [],
+      "functions": [
+        "detectar_setor",
+        "gerar_descricao",
+        "gerar_treinamento",
+        "gerar_catalogo",
+        "processar_modulos"
+      ],
+      "categories": {
+        "payment": [
+          "payment"
+        ],
+        "automation": [
+          "automation",
+          "auto"
+        ],
+        "public_sector": [
+          "educacao",
+          "saude"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\iotec_kernel_supercode.py",
+      "score": 24,
+      "size_kb": 5.46,
+      "syntax_error": null,
+      "imports": [
+        "enum.Enum",
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "typing.Dict",
+        "typing.List",
+        "typing.Callable",
+        "typing.Any",
+        "uuid",
+        "time"
+      ],
+      "classes": [
+        "OperatingMode",
+        "ProfileType",
+        "OperationalContext",
+        "Capability",
+        "CapabilityRegistry",
+        "IOTECKernel"
+      ],
+      "functions": [
+        "terminate",
+        "__init__",
+        "register",
+        "audit_all",
+        "__init__",
+        "create_context",
+        "terminate_context",
+        "_register_core_capabilities",
+        "audit_system",
+        "strategic_identity"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\IOTEC_META_CONSOLE.py",
+      "score": 14,
+      "size_kb": 4.17,
+      "syntax_error": null,
+      "imports": [
+        "subprocess",
+        "datetime.datetime"
+      ],
+      "classes": [],
+      "functions": [
+        "show_banner",
+        "client_diagnosis",
+        "build_demand",
+        "activate_transformation",
+        "commercial_view",
+        "main"
+      ],
+      "categories": {
+        "automation": [
+          "subprocess",
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\iotec_strategic_core.py",
+      "score": 27,
+      "size_kb": 5.51,
+      "syntax_error": null,
+      "imports": [
+        "dataclasses.dataclass",
+        "dataclasses.field",
+        "typing.Dict",
+        "typing.Callable",
+        "time"
+      ],
+      "classes": [
+        "QuadrilateralMetrics",
+        "EvidenceRecord",
+        "EvidenceRegistry",
+        "DiagnosticEngine",
+        "StrategicCore"
+      ],
+      "functions": [
+        "overall_score",
+        "__init__",
+        "add",
+        "list_all",
+        "__init__",
+        "register_check",
+        "run",
+        "__init__",
+        "_register_default_checks",
+        "update_metrics",
+        "structured_response",
+        "strategic_state"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\KNOWLEDGE_ENGINE.py",
+      "score": 25,
+      "size_kb": 5.34,
+      "syntax_error": null,
+      "imports": [
+        "datetime.datetime",
+        "json",
+        "os"
+      ],
+      "classes": [
+        "KnowledgeConcept",
+        "KnowledgeEngine",
+        "InstitutionalReport"
+      ],
+      "functions": [
+        "save_library",
+        "load_library",
+        "bootstrap_knowledge_engine",
+        "__init__",
+        "to_dict",
+        "__init__",
+        "search_concept",
+        "contextualize_ticket",
+        "__init__",
+        "generate_summary"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "report"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\main.py",
+      "score": 4,
+      "size_kb": 0.68,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "sys",
+        "modules.nucleo"
+      ],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\meta_console.py",
+      "score": 6,
+      "size_kb": 1.24,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "MetaConsole"
+      ],
+      "functions": [
+        "__init__",
+        "definir_setor",
+        "transformar",
+        "ativar_autonomia",
+        "status"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\module_voice_supervisor.py",
+      "score": 8,
+      "size_kb": 2.61,
+      "syntax_error": "invalid non-printable character U+FEFF (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\module_voice_supervisor_continuo.py",
+      "score": 8,
+      "size_kb": 2.9,
+      "syntax_error": "invalid non-printable character U+FEFF (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {
+        "automation": [
+          "threading"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\nucleo.py",
+      "score": 0,
+      "size_kb": 0.0,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+      "score": 22,
+      "size_kb": 4.94,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "json",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "TechnicalBrain",
+        "CommercialBrain",
+        "EvolutionBrain",
+        "ThreeBrainsEngine"
+      ],
+      "functions": [
+        "menu",
+        "scan_modules",
+        "classify",
+        "define_identity",
+        "__init__",
+        "run"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\nucleo_auto.py",
+      "score": 0,
+      "size_kb": 0.45,
+      "syntax_error": "invalid syntax (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\nucleo_perfis_coringa.py",
+      "score": 23,
+      "size_kb": 4.51,
+      "syntax_error": null,
+      "imports": [
+        "time",
+        "random",
+        "threading",
+        "json",
+        "http.server.HTTPServer",
+        "http.server.BaseHTTPRequestHandler"
+      ],
+      "classes": [
+        "BibliotecaCoringa",
+        "PerfilUsuario",
+        "ModuloCritico",
+        "Nucleo",
+        "RequestHandler"
+      ],
+      "functions": [
+        "iniciar_http",
+        "__init__",
+        "buscar_recurso",
+        "__init__",
+        "acessar_modulo",
+        "__init__",
+        "verificar",
+        "__init__",
+        "registrar_modulo",
+        "registrar_perfil",
+        "acionar_perfil",
+        "acessar_biblioteca",
+        "do_GET"
+      ],
+      "categories": {
+        "auth": [
+          "usuario"
+        ],
+        "automation": [
+          "threading",
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+      "score": 22,
+      "size_kb": 6.48,
+      "syntax_error": null,
+      "imports": [
+        "datetime",
+        "json",
+        "random"
+      ],
+      "classes": [
+        "Auditoria",
+        "AdaptacaoInterlocutor",
+        "MotorPerguntas",
+        "NucleoUltra"
+      ],
+      "functions": [
+        "__init__",
+        "adicionar_documento",
+        "registrar_log",
+        "responder",
+        "verificar_parametro",
+        "__init__",
+        "avaliar_perfil",
+        "responder_pergunta",
+        "__init__",
+        "adicionar_seed",
+        "gerar_resposta",
+        "__init__",
+        "adicionar_documento",
+        "adicionar_seed_pergunta",
+        "processar_pergunta",
+        "verificar_valores_criticos",
+        "registrar_log"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+      "score": 22,
+      "size_kb": 5.76,
+      "syntax_error": null,
+      "imports": [
+        "datetime",
+        "json",
+        "random"
+      ],
+      "classes": [
+        "Auditoria",
+        "AdaptacaoInterlocutor",
+        "MotorPerguntas",
+        "NucleoFinal"
+      ],
+      "functions": [
+        "__init__",
+        "adicionar_documento",
+        "registrar_log",
+        "responder",
+        "verificar_parametro",
+        "__init__",
+        "avaliar_perfil",
+        "responder_pergunta",
+        "__init__",
+        "adicionar_seed",
+        "gerar_resposta",
+        "__init__",
+        "adicionar_documento",
+        "adicionar_seed_pergunta",
+        "processar_pergunta",
+        "verificar_valores_criticos",
+        "registrar_log"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\Plataforma_IO_Booster.py",
+      "score": 4,
+      "size_kb": 0.92,
+      "syntax_error": "invalid character '│' (U+2502) (<unknown>, line 2)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\prevencao_integrada.py",
+      "score": 17,
+      "size_kb": 2.58,
+      "syntax_error": null,
+      "imports": [
+        "time",
+        "random"
+      ],
+      "classes": [
+        "ModuloCritico",
+        "Nucleo"
+      ],
+      "functions": [
+        "__init__",
+        "enviar_dados",
+        "receber_dados",
+        "__init__",
+        "registrar_modulo",
+        "monitorar_comunicacao",
+        "simular_ambiente_hostil"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\prev_integrada_avancada.py",
+      "score": 20,
+      "size_kb": 3.74,
+      "syntax_error": null,
+      "imports": [
+        "time",
+        "random",
+        "http.server.HTTPServer",
+        "http.server.BaseHTTPRequestHandler",
+        "threading",
+        "json"
+      ],
+      "classes": [
+        "ModuloCritico",
+        "Nucleo",
+        "RequestHandler"
+      ],
+      "functions": [
+        "iniciar_http",
+        "__init__",
+        "enviar_dados",
+        "receber_dados",
+        "__init__",
+        "registrar_modulo",
+        "monitorar_comunicacao",
+        "simular_ambiente_hostil",
+        "do_GET"
+      ],
+      "categories": {
+        "automation": [
+          "threading",
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\raban_engine.py",
+      "score": 20,
+      "size_kb": 4.38,
+      "syntax_error": null,
+      "imports": [
+        "dataclasses.dataclass",
+        "dataclasses.asdict",
+        "datetime.datetime",
+        "json"
+      ],
+      "classes": [
+        "ProdutoNucleo"
+      ],
+      "functions": [
+        "avaliar_posicionamento",
+        "calcular_escalabilidade",
+        "projecao_receita",
+        "calcular_ipn",
+        "perguntas_gerente",
+        "gerar_relatorio",
+        "salvar_relatorio"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "reports": [
+          "relatorio",
+          "export"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\reparo_completo_automatico.py",
+      "score": 0,
+      "size_kb": 0.0,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\reparo_nucleo.py",
+      "score": 1,
+      "size_kb": 3.18,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "sys",
+        "subprocess",
+        "shutil",
+        "re"
+      ],
+      "classes": [],
+      "functions": [
+        "padronizar_nome_arquivo"
+      ],
+      "categories": {
+        "automation": [
+          "subprocess",
+          "auto"
+        ],
+        "reports": [
+          "relatorio"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\report_generator.py",
+      "score": 9,
+      "size_kb": 0.65,
+      "syntax_error": null,
+      "imports": [
+        "fpdf.FPDF"
+      ],
+      "classes": [],
+      "functions": [
+        "generate_product_report"
+      ],
+      "categories": {
+        "reports": [
+          "report",
+          "pdf"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\rfq_generator.py",
+      "score": 9,
+      "size_kb": 0.51,
+      "syntax_error": null,
+      "imports": [
+        "json",
+        "fpdf.FPDF"
+      ],
+      "classes": [],
+      "functions": [
+        "generate_rfq"
+      ],
+      "categories": {
+        "reports": [
+          "pdf"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\rum.py",
+      "score": 9,
+      "size_kb": 1.39,
+      "syntax_error": null,
+      "imports": [
+        "subprocess",
+        "sys",
+        "os"
+      ],
+      "classes": [],
+      "functions": [
+        "start_gateway"
+      ],
+      "categories": {
+        "automation": [
+          "subprocess",
+          "bot",
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\run.py",
+      "score": 11,
+      "size_kb": 0.87,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "webbrowser",
+        "http.server.HTTPServer",
+        "http.server.SimpleHTTPRequestHandler",
+        "datetime.datetime"
+      ],
+      "classes": [],
+      "functions": [
+        "iniciar_nucleo",
+        "abrir_interface",
+        "main"
+      ],
+      "categories": {
+        "automation": [
+          "bot"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\scanner_nucleo_iotec.py",
+      "score": 0,
+      "size_kb": 1.45,
+      "syntax_error": null,
+      "imports": [
+        "os"
+      ],
+      "classes": [],
+      "functions": [],
+      "categories": {
+        "web_flask": [
+          "flask",
+          "Flask"
+        ],
+        "tkinter_ui": [
+          "tkinter"
+        ],
+        "api": [
+          "fastapi"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\sistema_de_inteligencia_interna.py",
+      "score": 15,
+      "size_kb": 5.17,
+      "syntax_error": null,
+      "imports": [
+        "typing.Dict",
+        "typing.List",
+        "typing.Any",
+        "datetime",
+        "random"
+      ],
+      "classes": [
+        "AuditoriaAdaptativa"
+      ],
+      "functions": [
+        "__init__",
+        "registrar_pergunta_resposta",
+        "gerar_resposta_adaptativa",
+        "criar_semente_qna",
+        "gerar_pergunta_variada",
+        "obter_historico"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ],
+        "public_sector": [
+          "licitacao"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\StrategicCore.py",
+      "score": 7,
+      "size_kb": 1.03,
+      "syntax_error": null,
+      "imports": [
+        "metrics.architecture_analyzer.ArchitectureAnalyzer",
+        "metrics.market_analyzer.MarketAnalyzer",
+        "metrics.revenue_analyzer.RevenueAnalyzer",
+        "metrics.risk_analyzer.RiskAnalyzer"
+      ],
+      "classes": [
+        "StrategicCore"
+      ],
+      "functions": [
+        "__init__",
+        "strategic_state"
+      ],
+      "categories": {
+        "reports": [
+          "report"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\Technical_Brain.py",
+      "score": 2,
+      "size_kb": 0.52,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "TechnicalBrain"
+      ],
+      "functions": [
+        "scan_modules"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\telemetry_receiver.py",
+      "score": 3,
+      "size_kb": 0.31,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "TelemetryReceiver"
+      ],
+      "functions": [
+        "__init__",
+        "listen"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\teste_voz.py",
+      "score": 0,
+      "size_kb": 0.04,
+      "syntax_error": "invalid non-printable character U+FEFF (<unknown>, line 1)",
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\ThreeBrainsEngine.py",
+      "score": 7,
+      "size_kb": 1.31,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "ThreeBrainsEngine"
+      ],
+      "functions": [
+        "__init__",
+        "run"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\TRANSFORMATION_CORE_ENGINE.py",
+      "score": 27,
+      "size_kb": 4.46,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "importlib.util",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "CapabilityRegistry",
+        "ModuleAnalyzer",
+        "TransformationEngine"
+      ],
+      "functions": [
+        "main",
+        "__init__",
+        "register",
+        "summary",
+        "analyze",
+        "__init__",
+        "scan",
+        "transform"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": true
+    },
+    {
+      "file": "modules\\vitals_analyzer.py",
+      "score": 3,
+      "size_kb": 0.29,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [
+        "VitalsAnalyzer"
+      ],
+      "functions": [
+        "__init__",
+        "process"
+      ],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules\\__init__.py",
+      "score": 0,
+      "size_kb": 0.0,
+      "syntax_error": null,
+      "imports": [],
+      "classes": [],
+      "functions": [],
+      "categories": {},
+      "routes": [],
+      "has_main_guard": false
+    },
+    {
+      "file": "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+      "score": 16,
+      "size_kb": 4.01,
+      "syntax_error": null,
+      "imports": [
+        "os",
+        "shutil",
+        "pathlib.Path",
+        "datetime.datetime"
+      ],
+      "classes": [
+        "CoreLogger"
+      ],
+      "functions": [
+        "prepare_environment",
+        "scan_modules",
+        "organize_modules",
+        "audit_core",
+        "console",
+        "__init__",
+        "write"
+      ],
+      "categories": {
+        "automation": [
+          "auto"
+        ]
+      },
+      "routes": [],
+      "has_main_guard": true
+    }
+  ]
+}

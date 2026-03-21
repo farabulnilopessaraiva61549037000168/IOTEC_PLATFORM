@@ -1,0 +1,12 @@
+[
+  {
+    "component": "SoC",
+    "model": "Qualcomm Snapdragon 8 Gen 3",
+    "supplier": "Qualcomm"
+  },
+  {
+    "component": "Display",
+    "model": "AMOLED 6.7 inch",
+    "supplier": "Samsung Display"
+  }
+]

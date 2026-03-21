@@ -1,0 +1,81 @@
+AUTÓPSIA PROFUNDA DO SISTEMA
+Projeto: C:\Users\Bruno Lopes\IOTEC_PLATFORM
+Arquivos Python: 110
+
+ARQUIVOS MAIS IMPORTANTES
+- autopsia_profunda_iotec.py | score=104 | cats=['web_flask', 'tkinter_ui', 'database', 'api', 'payment', 'auth', 'automation', 'reports', 'public_sector'] | main=True | routes=0
+- IOTEC_PORTAL_WEBFLASK_V1.py | score=70 | cats=['web_flask', 'auth', 'automation', 'reports', 'public_sector'] | main=True | routes=8
+- modules\bank_meeting_simulator.py | score=55 | cats=['web_flask', 'automation', 'reports'] | main=True | routes=3
+- IOTEC_COMMAND_CENTER_V3.py | score=54 | cats=['tkinter_ui', 'database', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_COMMAND_CENTER_CLEAN.py | score=53 | cats=['tkinter_ui', 'database', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py | score=52 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py | score=52 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py | score=52 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- MANDATO_360_V4_DEPUTADO_APRESENTACAO.py | score=50 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py | score=49 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_CONCIERGE_GOV_V1.py | score=48 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py | score=48 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py | score=48 | cats=['tkinter_ui', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_COMMAND_CENTER_V2.py | score=46 | cats=['tkinter_ui', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py | score=46 | cats=['tkinter_ui', 'payment', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_ECOSYSTEM_COMMAND_CENTER.py | score=45 | cats=['tkinter_ui', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+- IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py | score=44 | cats=['web_flask', 'tkinter_ui', 'api', 'auth', 'automation', 'reports'] | main=True | routes=0
+- MANDATO_360_FRANZE_V1.py | score=41 | cats=['tkinter_ui', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+- MANDATO_360_FRANZE_V2.py | score=41 | cats=['tkinter_ui', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+- SECRETARIA_EDUCACAO_V1.py | score=41 | cats=['tkinter_ui', 'auth', 'automation', 'public_sector'] | main=True | routes=0
+
+POSSÍVEIS PONTOS DE ENTRADA
+- autopsia_profunda_iotec.py | score=104 | motivo=main_guard
+- IOTEC_PORTAL_WEBFLASK_V1.py | score=70 | motivo=main_guard
+- modules\bank_meeting_simulator.py | score=55 | motivo=main_guard
+- IOTEC_COMMAND_CENTER_V3.py | score=54 | motivo=main_guard
+- IOTEC_COMMAND_CENTER_CLEAN.py | score=53 | motivo=main_guard
+- IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py | score=52 | motivo=main_guard
+- SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py | score=52 | motivo=main_guard
+- SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py | score=52 | motivo=main_guard
+- MANDATO_360_V4_DEPUTADO_APRESENTACAO.py | score=50 | motivo=main_guard
+- IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py | score=49 | motivo=main_guard
+- IOTEC_CONCIERGE_GOV_V1.py | score=48 | motivo=main_guard
+- IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py | score=48 | motivo=main_guard
+- IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py | score=48 | motivo=main_guard
+- IOTEC_COMMAND_CENTER_V2.py | score=46 | motivo=main_guard
+- IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py | score=46 | motivo=main_guard
+- IOTEC_ECOSYSTEM_COMMAND_CENTER.py | score=45 | motivo=main_guard
+- IOTEC_DEPLOY_COPILOT_FULLSCREEN_V1.py | score=44 | motivo=main_guard
+- MANDATO_360_FRANZE_V1.py | score=41 | motivo=main_guard
+- MANDATO_360_FRANZE_V2.py | score=41 | motivo=main_guard
+- SECRETARIA_EDUCACAO_V1.py | score=41 | motivo=main_guard
+
+ARQUIVOS COM FOCO EM GESTÃO PÚBLICA
+- autopsia_profunda_iotec.py
+- CIGM_IBICUITINGA_V1.py
+- CIGM_V4_PREFEITO_APRESENTACAO.py
+- fullscreen_governor.py
+- gerador_projetos_publicos.py
+- interface_lab_fullscreen.py
+- IOTEC_COMMAND_CENTER_CLEAN.py
+- IOTEC_COMMAND_CENTER_V2.py
+- IOTEC_COMMAND_CENTER_V3.py
+- IOTEC_CONCIERGE_GOV_V1.py
+- IOTEC_ECOSSISTEMA_GESTAO_PUBLICA_V1.py
+- IOTEC_ECOSYSTEM_COMMAND_CENTER.py
+- IOTEC_MOTOR_G_ESPECIALISTAS_FULLSCREEN_V1.py
+- IOTEC_PORTAL_WEBFLASK_V1.py
+- IOTEC_SHOWROOM_COMERCIAL_AUTOMATICO_FULLSCREEN_V1.py
+- IOTEC_WAR_ROOM_CONCIERGE_GOV_V3.py
+- IOTEC_WAR_ROOM_CONCIERGE_GOV_V4.py
+- laboratorio.py
+- MANDATO_360_FRANZE_V1.py
+- MANDATO_360_FRANZE_V2.py
+- MANDATO_360_V4_DEPUTADO_APRESENTACAO.py
+- motor_g_especialistas.py
+- SECRETARIA_EDUCACAO_V1.py
+- SECRETARIA_SAUDE_IBICUITINGA_V1.py
+- SIGE_EFN_PLATAFORMA.py
+- SIGE_EFN_PLATAFORMA_V2.py
+- SUS_COREM_MODULO_LABORATORIO_FULLSCREEN_V1.py
+- SUS_COREM_SAUDE_INTEGRAL_FULLSCREEN_V1.py
+- modules\adaptive_gateway.py
+- modules\institucional_brian.py
+- modules\IOTEC_COMMERCIAL_INTELLIGENCE.py
+- modules\sistema_de_inteligencia_interna.py

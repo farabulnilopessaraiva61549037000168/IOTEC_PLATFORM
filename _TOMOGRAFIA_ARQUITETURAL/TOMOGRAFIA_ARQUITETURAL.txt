@@ -1,0 +1,147 @@
+============================================================
+TOMOGRAFIA ARQUITETURAL DO IOTEC
+Projeto: C:\Users\Bruno Lopes\IOTEC_PLATFORM
+Data/Hora: 2026-03-11 22:37:49
+============================================================
+
+RESUMO EXECUTIVO
+- Arquivos Python analisados: 69
+- Arquivos com __main__: 37
+- Relacoes internas detectadas: 15
+- Arquivos isolados: 58
+
+TOP 20 NODOS MAIS CENTRAIS
+- modules\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py | centralidade=52 | entradas=0 | saidas=0 | main=True | classes=4 | funcoes=17
+- modules\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py | centralidade=52 | entradas=0 | saidas=0 | main=True | classes=4 | funcoes=17
+- modules\INSTITUTIONAL__ECOSYSTEM_CORE.py | centralidade=49 | entradas=0 | saidas=0 | main=True | classes=7 | funcoes=11
+- modules\INSTITUTIONA_ECOSYSTEM_CORE.py | centralidade=49 | entradas=0 | saidas=0 | main=True | classes=7 | funcoes=11
+- modules\nucleo_perfis_coringa.py | centralidade=47 | entradas=0 | saidas=0 | main=True | classes=5 | funcoes=13
+- modules\iotec_strategic_core.py | centralidade=45 | entradas=0 | saidas=0 | main=True | classes=5 | funcoes=12
+- modules\iotec_kernel_supercode.py | centralidade=44 | entradas=0 | saidas=0 | main=True | classes=6 | funcoes=10
+- modules\KNOWLEDGE_ENGINE.py | centralidade=35 | entradas=0 | saidas=0 | main=True | classes=3 | funcoes=10
+- modules\prev_integrada_avancada.py | centralidade=33 | entradas=0 | saidas=0 | main=True | classes=3 | funcoes=9
+- modules\raban_engine.py | centralidade=31 | entradas=1 | saidas=0 | main=True | classes=1 | funcoes=7
+- modules\TRANSFORMATION_CORE_ENGINE.py | centralidade=31 | entradas=0 | saidas=0 | main=True | classes=3 | funcoes=8
+- modules\NUCLEO_3_BRAINS_ENGINE.py | centralidade=30 | entradas=0 | saidas=0 | main=True | classes=4 | funcoes=6
+- modules\IOBooster_Main.py | centralidade=28 | entradas=0 | saidas=5 | main=True | classes=0 | funcoes=1
+- modules\prevencao_integrada.py | centralidade=26 | entradas=0 | saidas=0 | main=True | classes=2 | funcoes=7
+- modules\Incorporacoes_Nucleo_V2.py | centralidade=25 | entradas=0 | saidas=0 | main=True | classes=1 | funcoes=8
+- modules_extra\NUCLEO_MASTER_CONSOLE.py | centralidade=23 | entradas=0 | saidas=0 | main=True | classes=1 | funcoes=7
+- modules\StrategicCore.py | centralidade=23 | entradas=0 | saidas=4 | main=False | classes=1 | funcoes=2
+- modules\institucional_brian.py | centralidade=21 | entradas=0 | saidas=0 | main=True | classes=1 | funcoes=6
+- modules\sistema_de_inteligencia_interna.py | centralidade=21 | entradas=0 | saidas=0 | main=True | classes=1 | funcoes=6
+- modules\bank_meeting_simulator.py | centralidade=20 | entradas=0 | saidas=1 | main=True | classes=0 | funcoes=5
+
+TOP 20 ARQUIVOS MAIS DEPENDIDOS POR OUTROS
+- modules\raban_engine.py | entradas=1 | centralidade=31
+- modules\config.py | entradas=1 | centralidade=8
+- modules\auto_library_loader.py | entradas=1 | centralidade=18
+- modules\nucleo_perfis_coringa.py | entradas=0 | centralidade=47
+- modules\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py | entradas=0 | centralidade=52
+- modules\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py | entradas=0 | centralidade=52
+- modules\prev_integrada_avancada.py | entradas=0 | centralidade=33
+- modules\iotec_strategic_core.py | entradas=0 | centralidade=45
+- modules\Plataforma_IO_Booster.py | entradas=0 | centralidade=0
+- modules\prevencao_integrada.py | entradas=0 | centralidade=26
+- modules\module_voice_supervisor.py | entradas=0 | centralidade=14
+- modules\module_voice_supervisor_continuo.py | entradas=0 | centralidade=14
+- modules\main.py | entradas=0 | centralidade=4
+- modules\meta_console.py | entradas=0 | centralidade=13
+- modules\KNOWLEDGE_ENGINE.py | entradas=0 | centralidade=35
+- modules\nucleo_auto.py | entradas=0 | centralidade=0
+- modules\nucleo.py | entradas=0 | centralidade=0
+- modules\NUCLEO_3_BRAINS_ENGINE.py | entradas=0 | centralidade=30
+- modules\reparo_completo_automatico.py | entradas=0 | centralidade=0
+- modules\teste_voz.py | entradas=0 | centralidade=0
+
+TOP 20 ARQUIVOS QUE MAIS CHAMAM OUTROS
+- modules\IOBooster_Main.py | saidas=5 | centralidade=28
+- modules\StrategicCore.py | saidas=4 | centralidade=23
+- modules\bank_meeting_simulator.py | saidas=1 | centralidade=20
+- modules\BOOTSTRAP_PROFISSIONAL.py | saidas=1 | centralidade=4
+- modules\main.py | saidas=1 | centralidade=4
+- modules\database.py | saidas=1 | centralidade=8
+- modules\ESQUELETO_PYTHON_DO_NÚCLEO_main.py | saidas=1 | centralidade=12
+- modules\adaptive_gateway.py | saidas=1 | centralidade=19
+- modules_extra\NUCLEO_MASTER_CONSOLE.py | saidas=0 | centralidade=23
+- modules\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py | saidas=0 | centralidade=52
+- modules\raban_engine.py | saidas=0 | centralidade=31
+- modules\prev_integrada_avancada.py | saidas=0 | centralidade=33
+- modules\prevencao_integrada.py | saidas=0 | centralidade=26
+- modules\Plataforma_IO_Booster.py | saidas=0 | centralidade=0
+- modules\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py | saidas=0 | centralidade=52
+- modules\module_voice_supervisor_continuo.py | saidas=0 | centralidade=14
+- modules\NUCLEO_3_BRAINS_ENGINE.py | saidas=0 | centralidade=30
+- modules\nucleo.py | saidas=0 | centralidade=0
+- modules\module_voice_supervisor.py | saidas=0 | centralidade=14
+- modules\nucleo_perfis_coringa.py | saidas=0 | centralidade=47
+
+ARQUIVOS ISOLADOS
+- modules\.py
+- modules\__init__.py
+- modules\AdaptacaoGerente.py
+- modules\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py
+- modules\audit_logger.py
+- modules\Auditoria_e_Sabatina_Inteligente.py
+- modules\auditoria_forense_iotec.py
+- modules\auditoria_total_iotec.py
+- modules\bom_generator.py
+- modules\Commercial_Brain.py
+- modules\core_daemon.py
+- modules\emergency_trigger.py
+- modules\event_bus.py
+- modules\EvolutionBrain.py
+- modules\Fluxo_central_nucleo_central.py
+- modules\full_spectrum.py
+- modules\Incorporacoes_Nucleo.py
+- modules\Incorporacoes_Nucleo_alfa.py
+- modules\Incorporacoes_Nucleo_V2.py
+- modules\institucional_brian.py
+- modules\INSTITUTIONA_ECOSYSTEM_CORE.py
+- modules\INSTITUTIONAL__ECOSYSTEM_CORE.py
+- modules\institutional_environment.py
+- modules\institutional_gateway.py
+- modules\Interface_Meta_Console.py
+- modules\iotec_boot.py
+- modules\IOTEC_COMMERCIAL_INTELLIGENCE.py
+- modules\iotec_kernel_supercode.py
+- modules\IOTEC_META_CONSOLE.py
+- modules\iotec_strategic_core.py
+- modules\KNOWLEDGE_ENGINE.py
+- modules\meta_console.py
+- modules\module_voice_supervisor.py
+- modules\module_voice_supervisor_continuo.py
+- modules\nucleo.py
+- modules\NUCLEO_3_BRAINS_ENGINE.py
+- modules\nucleo_auto.py
+- modules\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py
+- modules\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py
+- modules\nucleo_perfis_coringa.py
+
+AMOSTRA DE RELACOES INTERNAS
+- modules\adaptive_gateway.py -> auto_library_loader
+- modules\bank_meeting_simulator.py -> raban_engine
+- modules\BOOTSTRAP_PROFISSIONAL.py -> core.kernel
+- modules\database.py -> config
+- modules\ESQUELETO_PYTHON_DO_NÚCLEO_main.py -> core.event_bus
+- modules\IOBooster_Main.py -> modules.device_designer
+- modules\IOBooster_Main.py -> modules.documentation
+- modules\IOBooster_Main.py -> modules.pricing
+- modules\IOBooster_Main.py -> modules.product_variants
+- modules\IOBooster_Main.py -> modules.wearable_designer
+- modules\main.py -> modules.nucleo
+- modules\StrategicCore.py -> metrics.architecture_analyzer
+- modules\StrategicCore.py -> metrics.market_analyzer
+- modules\StrategicCore.py -> metrics.revenue_analyzer
+- modules\StrategicCore.py -> metrics.risk_analyzer
+
+LEITURA TECNICA
+1. Entradas altas sugerem modulos centrais ou bibliotecas-base.
+2. Saidas altas sugerem orquestradores, gateways ou agregadores.
+3. Arquivos isolados sugerem codigo morto, motores soltos ou modulos ainda nao integrados.
+4. A combinacao entre entradas, saidas, classes, funcoes e __main__ indica o centro de gravidade real da arquitetura.
+
+ARQUIVOS GERADOS
+- TXT: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_TOMOGRAFIA_ARQUITETURAL\TOMOGRAFIA_ARQUITETURAL.txt
+- JSON: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_TOMOGRAFIA_ARQUITETURAL\TOMOGRAFIA_ARQUITETURAL.json
+============================================================

@@ -1,0 +1,2121 @@
+﻿{
+    "projeto":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM",
+    "data_hora":  "2026-03-11 22:37:51",
+    "total_python":  69,
+    "total_main":  37,
+    "total_relacoes":  15,
+    "total_isolados":  58,
+    "top_centrais":  [
+                         {
+                             "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                             "tem_main":  true,
+                             "classes":  4,
+                             "funcoes":  17,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  52
+                         },
+                         {
+                             "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                             "tem_main":  true,
+                             "classes":  4,
+                             "funcoes":  17,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  52
+                         },
+                         {
+                             "arquivo":  "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                             "tem_main":  true,
+                             "classes":  7,
+                             "funcoes":  11,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  49
+                         },
+                         {
+                             "arquivo":  "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                             "tem_main":  true,
+                             "classes":  7,
+                             "funcoes":  11,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  49
+                         },
+                         {
+                             "arquivo":  "modules\\nucleo_perfis_coringa.py",
+                             "tem_main":  true,
+                             "classes":  5,
+                             "funcoes":  13,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  47
+                         },
+                         {
+                             "arquivo":  "modules\\iotec_strategic_core.py",
+                             "tem_main":  true,
+                             "classes":  5,
+                             "funcoes":  12,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  45
+                         },
+                         {
+                             "arquivo":  "modules\\iotec_kernel_supercode.py",
+                             "tem_main":  true,
+                             "classes":  6,
+                             "funcoes":  10,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  44
+                         },
+                         {
+                             "arquivo":  "modules\\KNOWLEDGE_ENGINE.py",
+                             "tem_main":  true,
+                             "classes":  3,
+                             "funcoes":  10,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  35
+                         },
+                         {
+                             "arquivo":  "modules\\prev_integrada_avancada.py",
+                             "tem_main":  true,
+                             "classes":  3,
+                             "funcoes":  9,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  33
+                         },
+                         {
+                             "arquivo":  "modules\\raban_engine.py",
+                             "tem_main":  true,
+                             "classes":  1,
+                             "funcoes":  7,
+                             "entradas":  1,
+                             "saidas":  0,
+                             "score_centralidade":  31
+                         },
+                         {
+                             "arquivo":  "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                             "tem_main":  true,
+                             "classes":  3,
+                             "funcoes":  8,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  31
+                         },
+                         {
+                             "arquivo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                             "tem_main":  true,
+                             "classes":  4,
+                             "funcoes":  6,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  30
+                         },
+                         {
+                             "arquivo":  "modules\\IOBooster_Main.py",
+                             "tem_main":  true,
+                             "classes":  0,
+                             "funcoes":  1,
+                             "entradas":  0,
+                             "saidas":  5,
+                             "score_centralidade":  28
+                         },
+                         {
+                             "arquivo":  "modules\\prevencao_integrada.py",
+                             "tem_main":  true,
+                             "classes":  2,
+                             "funcoes":  7,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  26
+                         },
+                         {
+                             "arquivo":  "modules\\Incorporacoes_Nucleo_V2.py",
+                             "tem_main":  true,
+                             "classes":  1,
+                             "funcoes":  8,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  25
+                         },
+                         {
+                             "arquivo":  "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                             "tem_main":  true,
+                             "classes":  1,
+                             "funcoes":  7,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  23
+                         },
+                         {
+                             "arquivo":  "modules\\StrategicCore.py",
+                             "tem_main":  false,
+                             "classes":  1,
+                             "funcoes":  2,
+                             "entradas":  0,
+                             "saidas":  4,
+                             "score_centralidade":  23
+                         },
+                         {
+                             "arquivo":  "modules\\institucional_brian.py",
+                             "tem_main":  true,
+                             "classes":  1,
+                             "funcoes":  6,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  21
+                         },
+                         {
+                             "arquivo":  "modules\\sistema_de_inteligencia_interna.py",
+                             "tem_main":  true,
+                             "classes":  1,
+                             "funcoes":  6,
+                             "entradas":  0,
+                             "saidas":  0,
+                             "score_centralidade":  21
+                         },
+                         {
+                             "arquivo":  "modules\\bank_meeting_simulator.py",
+                             "tem_main":  true,
+                             "classes":  0,
+                             "funcoes":  5,
+                             "entradas":  0,
+                             "saidas":  1,
+                             "score_centralidade":  20
+                         }
+                     ],
+    "mais_dependidos":  [
+                            {
+                                "arquivo":  "modules\\raban_engine.py",
+                                "tem_main":  true,
+                                "classes":  1,
+                                "funcoes":  7,
+                                "entradas":  1,
+                                "saidas":  0,
+                                "score_centralidade":  31
+                            },
+                            {
+                                "arquivo":  "modules\\config.py",
+                                "tem_main":  false,
+                                "classes":  0,
+                                "funcoes":  0,
+                                "entradas":  1,
+                                "saidas":  0,
+                                "score_centralidade":  8
+                            },
+                            {
+                                "arquivo":  "modules\\auto_library_loader.py",
+                                "tem_main":  true,
+                                "classes":  0,
+                                "funcoes":  2,
+                                "entradas":  1,
+                                "saidas":  0,
+                                "score_centralidade":  18
+                            },
+                            {
+                                "arquivo":  "modules\\nucleo_perfis_coringa.py",
+                                "tem_main":  true,
+                                "classes":  5,
+                                "funcoes":  13,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  47
+                            },
+                            {
+                                "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                                "tem_main":  true,
+                                "classes":  4,
+                                "funcoes":  17,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  52
+                            },
+                            {
+                                "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                                "tem_main":  true,
+                                "classes":  4,
+                                "funcoes":  17,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  52
+                            },
+                            {
+                                "arquivo":  "modules\\prev_integrada_avancada.py",
+                                "tem_main":  true,
+                                "classes":  3,
+                                "funcoes":  9,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  33
+                            },
+                            {
+                                "arquivo":  "modules\\iotec_strategic_core.py",
+                                "tem_main":  true,
+                                "classes":  5,
+                                "funcoes":  12,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  45
+                            },
+                            {
+                                "arquivo":  "modules\\Plataforma_IO_Booster.py",
+                                "tem_main":  false,
+                                "classes":  0,
+                                "funcoes":  0,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  0
+                            },
+                            {
+                                "arquivo":  "modules\\prevencao_integrada.py",
+                                "tem_main":  true,
+                                "classes":  2,
+                                "funcoes":  7,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  26
+                            },
+                            {
+                                "arquivo":  "modules\\module_voice_supervisor.py",
+                                "tem_main":  true,
+                                "classes":  0,
+                                "funcoes":  4,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  14
+                            },
+                            {
+                                "arquivo":  "modules\\module_voice_supervisor_continuo.py",
+                                "tem_main":  true,
+                                "classes":  0,
+                                "funcoes":  4,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  14
+                            },
+                            {
+                                "arquivo":  "modules\\main.py",
+                                "tem_main":  false,
+                                "classes":  0,
+                                "funcoes":  0,
+                                "entradas":  0,
+                                "saidas":  1,
+                                "score_centralidade":  4
+                            },
+                            {
+                                "arquivo":  "modules\\meta_console.py",
+                                "tem_main":  false,
+                                "classes":  1,
+                                "funcoes":  5,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  13
+                            },
+                            {
+                                "arquivo":  "modules\\KNOWLEDGE_ENGINE.py",
+                                "tem_main":  true,
+                                "classes":  3,
+                                "funcoes":  10,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  35
+                            },
+                            {
+                                "arquivo":  "modules\\nucleo_auto.py",
+                                "tem_main":  false,
+                                "classes":  0,
+                                "funcoes":  0,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  0
+                            },
+                            {
+                                "arquivo":  "modules\\nucleo.py",
+                                "tem_main":  false,
+                                "classes":  0,
+                                "funcoes":  0,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  0
+                            },
+                            {
+                                "arquivo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                                "tem_main":  true,
+                                "classes":  4,
+                                "funcoes":  6,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  30
+                            },
+                            {
+                                "arquivo":  "modules\\reparo_completo_automatico.py",
+                                "tem_main":  false,
+                                "classes":  0,
+                                "funcoes":  0,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  0
+                            },
+                            {
+                                "arquivo":  "modules\\teste_voz.py",
+                                "tem_main":  false,
+                                "classes":  0,
+                                "funcoes":  0,
+                                "entradas":  0,
+                                "saidas":  0,
+                                "score_centralidade":  0
+                            }
+                        ],
+    "mais_chamam":  [
+                        {
+                            "arquivo":  "modules\\IOBooster_Main.py",
+                            "tem_main":  true,
+                            "classes":  0,
+                            "funcoes":  1,
+                            "entradas":  0,
+                            "saidas":  5,
+                            "score_centralidade":  28
+                        },
+                        {
+                            "arquivo":  "modules\\StrategicCore.py",
+                            "tem_main":  false,
+                            "classes":  1,
+                            "funcoes":  2,
+                            "entradas":  0,
+                            "saidas":  4,
+                            "score_centralidade":  23
+                        },
+                        {
+                            "arquivo":  "modules\\bank_meeting_simulator.py",
+                            "tem_main":  true,
+                            "classes":  0,
+                            "funcoes":  5,
+                            "entradas":  0,
+                            "saidas":  1,
+                            "score_centralidade":  20
+                        },
+                        {
+                            "arquivo":  "modules\\BOOTSTRAP_PROFISSIONAL.py",
+                            "tem_main":  false,
+                            "classes":  0,
+                            "funcoes":  0,
+                            "entradas":  0,
+                            "saidas":  1,
+                            "score_centralidade":  4
+                        },
+                        {
+                            "arquivo":  "modules\\main.py",
+                            "tem_main":  false,
+                            "classes":  0,
+                            "funcoes":  0,
+                            "entradas":  0,
+                            "saidas":  1,
+                            "score_centralidade":  4
+                        },
+                        {
+                            "arquivo":  "modules\\database.py",
+                            "tem_main":  false,
+                            "classes":  0,
+                            "funcoes":  2,
+                            "entradas":  0,
+                            "saidas":  1,
+                            "score_centralidade":  8
+                        },
+                        {
+                            "arquivo":  "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                            "tem_main":  true,
+                            "classes":  0,
+                            "funcoes":  1,
+                            "entradas":  0,
+                            "saidas":  1,
+                            "score_centralidade":  12
+                        },
+                        {
+                            "arquivo":  "modules\\adaptive_gateway.py",
+                            "tem_main":  true,
+                            "classes":  1,
+                            "funcoes":  3,
+                            "entradas":  0,
+                            "saidas":  1,
+                            "score_centralidade":  19
+                        },
+                        {
+                            "arquivo":  "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                            "tem_main":  true,
+                            "classes":  1,
+                            "funcoes":  7,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  23
+                        },
+                        {
+                            "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                            "tem_main":  true,
+                            "classes":  4,
+                            "funcoes":  17,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  52
+                        },
+                        {
+                            "arquivo":  "modules\\raban_engine.py",
+                            "tem_main":  true,
+                            "classes":  1,
+                            "funcoes":  7,
+                            "entradas":  1,
+                            "saidas":  0,
+                            "score_centralidade":  31
+                        },
+                        {
+                            "arquivo":  "modules\\prev_integrada_avancada.py",
+                            "tem_main":  true,
+                            "classes":  3,
+                            "funcoes":  9,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  33
+                        },
+                        {
+                            "arquivo":  "modules\\prevencao_integrada.py",
+                            "tem_main":  true,
+                            "classes":  2,
+                            "funcoes":  7,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  26
+                        },
+                        {
+                            "arquivo":  "modules\\Plataforma_IO_Booster.py",
+                            "tem_main":  false,
+                            "classes":  0,
+                            "funcoes":  0,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  0
+                        },
+                        {
+                            "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                            "tem_main":  true,
+                            "classes":  4,
+                            "funcoes":  17,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  52
+                        },
+                        {
+                            "arquivo":  "modules\\module_voice_supervisor_continuo.py",
+                            "tem_main":  true,
+                            "classes":  0,
+                            "funcoes":  4,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  14
+                        },
+                        {
+                            "arquivo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                            "tem_main":  true,
+                            "classes":  4,
+                            "funcoes":  6,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  30
+                        },
+                        {
+                            "arquivo":  "modules\\nucleo.py",
+                            "tem_main":  false,
+                            "classes":  0,
+                            "funcoes":  0,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  0
+                        },
+                        {
+                            "arquivo":  "modules\\module_voice_supervisor.py",
+                            "tem_main":  true,
+                            "classes":  0,
+                            "funcoes":  4,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  14
+                        },
+                        {
+                            "arquivo":  "modules\\nucleo_perfis_coringa.py",
+                            "tem_main":  true,
+                            "classes":  5,
+                            "funcoes":  13,
+                            "entradas":  0,
+                            "saidas":  0,
+                            "score_centralidade":  47
+                        }
+                    ],
+    "isolados":  [
+                     {
+                         "arquivo":  "modules\\.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\__init__.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\AdaptacaoGerente.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  3,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  9
+                     },
+                     {
+                         "arquivo":  "modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\audit_logger.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  2,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  7
+                     },
+                     {
+                         "arquivo":  "modules\\Auditoria_e_Sabatina_Inteligente.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  3,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  9
+                     },
+                     {
+                         "arquivo":  "modules\\auditoria_forense_iotec.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\auditoria_total_iotec.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\bom_generator.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  8
+                     },
+                     {
+                         "arquivo":  "modules\\Commercial_Brain.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  5
+                     },
+                     {
+                         "arquivo":  "modules\\core_daemon.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  3,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  12
+                     },
+                     {
+                         "arquivo":  "modules\\emergency_trigger.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  2,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  7
+                     },
+                     {
+                         "arquivo":  "modules\\event_bus.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  3,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  9
+                     },
+                     {
+                         "arquivo":  "modules\\EvolutionBrain.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  5
+                     },
+                     {
+                         "arquivo":  "modules\\Fluxo_central_nucleo_central.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\full_spectrum.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\Incorporacoes_Nucleo.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  5,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  19
+                     },
+                     {
+                         "arquivo":  "modules\\Incorporacoes_Nucleo_alfa.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  5,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  19
+                     },
+                     {
+                         "arquivo":  "modules\\Incorporacoes_Nucleo_V2.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  8,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  25
+                     },
+                     {
+                         "arquivo":  "modules\\institucional_brian.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  6,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  21
+                     },
+                     {
+                         "arquivo":  "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                         "tem_main":  true,
+                         "classes":  7,
+                         "funcoes":  11,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  49
+                     },
+                     {
+                         "arquivo":  "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                         "tem_main":  true,
+                         "classes":  7,
+                         "funcoes":  11,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  49
+                     },
+                     {
+                         "arquivo":  "modules\\institutional_environment.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  4,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  17
+                     },
+                     {
+                         "arquivo":  "modules\\institutional_gateway.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  4,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  17
+                     },
+                     {
+                         "arquivo":  "modules\\Interface_Meta_Console.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  2
+                     },
+                     {
+                         "arquivo":  "modules\\iotec_boot.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  3,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  12
+                     },
+                     {
+                         "arquivo":  "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  5,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  16
+                     },
+                     {
+                         "arquivo":  "modules\\iotec_kernel_supercode.py",
+                         "tem_main":  true,
+                         "classes":  6,
+                         "funcoes":  10,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  44
+                     },
+                     {
+                         "arquivo":  "modules\\IOTEC_META_CONSOLE.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  6,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  18
+                     },
+                     {
+                         "arquivo":  "modules\\iotec_strategic_core.py",
+                         "tem_main":  true,
+                         "classes":  5,
+                         "funcoes":  12,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  45
+                     },
+                     {
+                         "arquivo":  "modules\\KNOWLEDGE_ENGINE.py",
+                         "tem_main":  true,
+                         "classes":  3,
+                         "funcoes":  10,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  35
+                     },
+                     {
+                         "arquivo":  "modules\\meta_console.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  5,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  13
+                     },
+                     {
+                         "arquivo":  "modules\\module_voice_supervisor.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  4,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  14
+                     },
+                     {
+                         "arquivo":  "modules\\module_voice_supervisor_continuo.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  4,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  14
+                     },
+                     {
+                         "arquivo":  "modules\\nucleo.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                         "tem_main":  true,
+                         "classes":  4,
+                         "funcoes":  6,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  30
+                     },
+                     {
+                         "arquivo":  "modules\\nucleo_auto.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                         "tem_main":  true,
+                         "classes":  4,
+                         "funcoes":  17,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  52
+                     },
+                     {
+                         "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                         "tem_main":  true,
+                         "classes":  4,
+                         "funcoes":  17,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  52
+                     },
+                     {
+                         "arquivo":  "modules\\nucleo_perfis_coringa.py",
+                         "tem_main":  true,
+                         "classes":  5,
+                         "funcoes":  13,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  47
+                     },
+                     {
+                         "arquivo":  "modules\\Plataforma_IO_Booster.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\prev_integrada_avancada.py",
+                         "tem_main":  true,
+                         "classes":  3,
+                         "funcoes":  9,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  33
+                     },
+                     {
+                         "arquivo":  "modules\\prevencao_integrada.py",
+                         "tem_main":  true,
+                         "classes":  2,
+                         "funcoes":  7,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  26
+                     },
+                     {
+                         "arquivo":  "modules\\reparo_completo_automatico.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\reparo_nucleo.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  2
+                     },
+                     {
+                         "arquivo":  "modules\\report_generator.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  8
+                     },
+                     {
+                         "arquivo":  "modules\\rfq_generator.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  8
+                     },
+                     {
+                         "arquivo":  "modules\\rum.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  8
+                     },
+                     {
+                         "arquivo":  "modules\\run.py",
+                         "tem_main":  true,
+                         "classes":  0,
+                         "funcoes":  3,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  12
+                     },
+                     {
+                         "arquivo":  "modules\\scanner_nucleo_iotec.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\sistema_de_inteligencia_interna.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  6,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  21
+                     },
+                     {
+                         "arquivo":  "modules\\Technical_Brain.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  1,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  5
+                     },
+                     {
+                         "arquivo":  "modules\\telemetry_receiver.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  2,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  7
+                     },
+                     {
+                         "arquivo":  "modules\\teste_voz.py",
+                         "tem_main":  false,
+                         "classes":  0,
+                         "funcoes":  0,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  0
+                     },
+                     {
+                         "arquivo":  "modules\\ThreeBrainsEngine.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  2,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  7
+                     },
+                     {
+                         "arquivo":  "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                         "tem_main":  true,
+                         "classes":  3,
+                         "funcoes":  8,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  31
+                     },
+                     {
+                         "arquivo":  "modules\\vitals_analyzer.py",
+                         "tem_main":  false,
+                         "classes":  1,
+                         "funcoes":  2,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  7
+                     },
+                     {
+                         "arquivo":  "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                         "tem_main":  true,
+                         "classes":  1,
+                         "funcoes":  7,
+                         "entradas":  0,
+                         "saidas":  0,
+                         "score_centralidade":  23
+                     }
+                 ],
+    "relacoes":  [
+                     {
+                         "origem":  "modules\\adaptive_gateway.py",
+                         "destino":  "auto_library_loader"
+                     },
+                     {
+                         "origem":  "modules\\bank_meeting_simulator.py",
+                         "destino":  "raban_engine"
+                     },
+                     {
+                         "origem":  "modules\\BOOTSTRAP_PROFISSIONAL.py",
+                         "destino":  "core.kernel"
+                     },
+                     {
+                         "origem":  "modules\\database.py",
+                         "destino":  "config"
+                     },
+                     {
+                         "origem":  "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                         "destino":  "core.event_bus"
+                     },
+                     {
+                         "origem":  "modules\\IOBooster_Main.py",
+                         "destino":  "modules.device_designer"
+                     },
+                     {
+                         "origem":  "modules\\IOBooster_Main.py",
+                         "destino":  "modules.documentation"
+                     },
+                     {
+                         "origem":  "modules\\IOBooster_Main.py",
+                         "destino":  "modules.pricing"
+                     },
+                     {
+                         "origem":  "modules\\IOBooster_Main.py",
+                         "destino":  "modules.product_variants"
+                     },
+                     {
+                         "origem":  "modules\\IOBooster_Main.py",
+                         "destino":  "modules.wearable_designer"
+                     },
+                     {
+                         "origem":  "modules\\main.py",
+                         "destino":  "modules.nucleo"
+                     },
+                     {
+                         "origem":  "modules\\StrategicCore.py",
+                         "destino":  "metrics.architecture_analyzer"
+                     },
+                     {
+                         "origem":  "modules\\StrategicCore.py",
+                         "destino":  "metrics.market_analyzer"
+                     },
+                     {
+                         "origem":  "modules\\StrategicCore.py",
+                         "destino":  "metrics.revenue_analyzer"
+                     },
+                     {
+                         "origem":  "modules\\StrategicCore.py",
+                         "destino":  "metrics.risk_analyzer"
+                     }
+                 ],
+    "analise_completa":  [
+                             {
+                                 "arquivo":  "modules\\.py",
+                                 "nome_base":  "",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  "time"
+                             },
+                             {
+                                 "arquivo":  "modules\\AdaptacaoGerente.py",
+                                 "nome_base":  "AdaptacaoGerente",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  3,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\adaptive_gateway.py",
+                                 "nome_base":  "adaptive_gateway",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  3,
+                                 "dependencias_internas":  "auto_library_loader",
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "http.server",
+                                                               "socketserver"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC.py",
+                                 "nome_base":  "ARQUITETURA_CORPORATIVA_DEFINITIVA_IOTEC",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\Auditoria_e_Sabatina_Inteligente.py",
+                                 "nome_base":  "Auditoria_e_Sabatina_Inteligente",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  3,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\auditoria_forense_iotec.py",
+                                 "nome_base":  "auditoria_forense_iotec",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "os"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\auditoria_total_iotec.py",
+                                 "nome_base":  "auditoria_total_iotec",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "hashlib",
+                                                               "json",
+                                                               "os"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\audit_logger.py",
+                                 "nome_base":  "audit_logger",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\auto_library_loader.py",
+                                 "nome_base":  "auto_library_loader",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "importlib",
+                                                               "subprocess",
+                                                               "sys"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\bank_meeting_simulator.py",
+                                 "nome_base":  "bank_meeting_simulator",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  5,
+                                 "dependencias_internas":  "raban_engine",
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "flask",
+                                                               "json",
+                                                               "os"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\bom_generator.py",
+                                 "nome_base":  "bom_generator",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "json",
+                                                               "pandas"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\BOOTSTRAP_PROFISSIONAL.py",
+                                 "nome_base":  "BOOTSTRAP_PROFISSIONAL",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  "core.kernel",
+                                 "dependencias_externas":  [
+                                                               "engines.loader",
+                                                               "licenses.manager"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\Commercial_Brain.py",
+                                 "nome_base":  "Commercial_Brain",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\config.py",
+                                 "nome_base":  "config",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\core_daemon.py",
+                                 "nome_base":  "core_daemon",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  3,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "os",
+                                                               "subprocess",
+                                                               "time"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\database.py",
+                                 "nome_base":  "database",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  "config",
+                                 "dependencias_externas":  "sqlite3"
+                             },
+                             {
+                                 "arquivo":  "modules\\emergency_trigger.py",
+                                 "nome_base":  "emergency_trigger",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+                                 "nome_base":  "ESQUELETO_PYTHON_DO_NÚCLEO_main",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  "core.event_bus",
+                                 "dependencias_externas":  [
+                                                               "compliance.audit_logger",
+                                                               "devices.telemetry_receiver",
+                                                               "health.vitals_analyzer",
+                                                               "security.emergency_trigger"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\event_bus.py",
+                                 "nome_base":  "event_bus",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  3,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\EvolutionBrain.py",
+                                 "nome_base":  "EvolutionBrain",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\Fluxo_central_nucleo_central.py",
+                                 "nome_base":  "Fluxo_central_nucleo_central",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\full_spectrum.py",
+                                 "nome_base":  "full_spectrum",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\Incorporacoes_Nucleo.py",
+                                 "nome_base":  "Incorporacoes_Nucleo",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  5,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "math",
+                                                               "typing"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\Incorporacoes_Nucleo_alfa.py",
+                                 "nome_base":  "Incorporacoes_Nucleo_alfa",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  5,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "math",
+                                                               "typing"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\Incorporacoes_Nucleo_V2.py",
+                                 "nome_base":  "Incorporacoes_Nucleo_V2",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  8,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "math",
+                                                               "time",
+                                                               "typing"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\institucional_brian.py",
+                                 "nome_base":  "institucional_brian",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  6,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  "datetime"
+                             },
+                             {
+                                 "arquivo":  "modules\\institutional_environment.py",
+                                 "nome_base":  "institutional_environment",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  4,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  "datetime"
+                             },
+                             {
+                                 "arquivo":  "modules\\institutional_gateway.py",
+                                 "nome_base":  "institutional_gateway",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  4,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "http.server",
+                                                               "json"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\INSTITUTIONAL__ECOSYSTEM_CORE.py",
+                                 "nome_base":  "INSTITUTIONAL__ECOSYSTEM_CORE",
+                                 "tem_main":  true,
+                                 "classes":  7,
+                                 "funcoes":  11,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "dataclasses",
+                                                               "statistics",
+                                                               "time",
+                                                               "typing",
+                                                               "uuid"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\INSTITUTIONA_ECOSYSTEM_CORE.py",
+                                 "nome_base":  "INSTITUTIONA_ECOSYSTEM_CORE",
+                                 "tem_main":  true,
+                                 "classes":  7,
+                                 "funcoes":  11,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "dataclasses",
+                                                               "statistics",
+                                                               "time",
+                                                               "typing",
+                                                               "uuid"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\Interface_Meta_Console.py",
+                                 "nome_base":  "Interface_Meta_Console",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\IOBooster_Main.py",
+                                 "nome_base":  "IOBooster_Main",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  [
+                                                               "modules.device_designer",
+                                                               "modules.documentation",
+                                                               "modules.pricing",
+                                                               "modules.product_variants",
+                                                               "modules.wearable_designer"
+                                                           ],
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\iotec_boot.py",
+                                 "nome_base":  "iotec_boot",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  3,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "os",
+                                                               "sys",
+                                                               "tkinter"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\IOTEC_COMMERCIAL_INTELLIGENCE.py",
+                                 "nome_base":  "IOTEC_COMMERCIAL_INTELLIGENCE",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  5,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "os",
+                                                               "pathlib"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\iotec_kernel_supercode.py",
+                                 "nome_base":  "iotec_kernel_supercode",
+                                 "tem_main":  true,
+                                 "classes":  6,
+                                 "funcoes":  10,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "dataclasses",
+                                                               "enum",
+                                                               "time",
+                                                               "typing",
+                                                               "uuid"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\IOTEC_META_CONSOLE.py",
+                                 "nome_base":  "IOTEC_META_CONSOLE",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  6,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "subprocess"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\iotec_strategic_core.py",
+                                 "nome_base":  "iotec_strategic_core",
+                                 "tem_main":  true,
+                                 "classes":  5,
+                                 "funcoes":  12,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "dataclasses",
+                                                               "time",
+                                                               "typing"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\KNOWLEDGE_ENGINE.py",
+                                 "nome_base":  "KNOWLEDGE_ENGINE",
+                                 "tem_main":  true,
+                                 "classes":  3,
+                                 "funcoes":  10,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "os"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\main.py",
+                                 "nome_base":  "main",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  "modules.nucleo",
+                                 "dependencias_externas":  [
+                                                               "os",
+                                                               "sys"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\meta_console.py",
+                                 "nome_base":  "meta_console",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  5,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\module_voice_supervisor.py",
+                                 "nome_base":  "module_voice_supervisor",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  4,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "os",
+                                                               "pyttsx3"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\module_voice_supervisor_continuo.py",
+                                 "nome_base":  "module_voice_supervisor_continuo",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  4,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "os",
+                                                               "pyttsx3",
+                                                               "threading",
+                                                               "time"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\nucleo.py",
+                                 "nome_base":  "nucleo",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\NUCLEO_3_BRAINS_ENGINE.py",
+                                 "nome_base":  "NUCLEO_3_BRAINS_ENGINE",
+                                 "tem_main":  true,
+                                 "classes":  4,
+                                 "funcoes":  6,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "os",
+                                                               "pathlib"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\nucleo_auto.py",
+                                 "nome_base":  "nucleo_auto",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "os"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\nucleo_perfis_coringa.py",
+                                 "nome_base":  "nucleo_perfis_coringa",
+                                 "tem_main":  true,
+                                 "classes":  5,
+                                 "funcoes":  13,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "http.server",
+                                                               "json",
+                                                               "random",
+                                                               "threading",
+                                                               "time"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py",
+                                 "nome_base":  "NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER",
+                                 "tem_main":  true,
+                                 "classes":  4,
+                                 "funcoes":  17,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "random"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py",
+                                 "nome_base":  "NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA",
+                                 "tem_main":  true,
+                                 "classes":  4,
+                                 "funcoes":  17,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "json",
+                                                               "random"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\Plataforma_IO_Booster.py",
+                                 "nome_base":  "Plataforma_IO_Booster",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\prevencao_integrada.py",
+                                 "nome_base":  "prevencao_integrada",
+                                 "tem_main":  true,
+                                 "classes":  2,
+                                 "funcoes":  7,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "random",
+                                                               "time"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\prev_integrada_avancada.py",
+                                 "nome_base":  "prev_integrada_avancada",
+                                 "tem_main":  true,
+                                 "classes":  3,
+                                 "funcoes":  9,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "http.server",
+                                                               "json",
+                                                               "random",
+                                                               "threading",
+                                                               "time"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\raban_engine.py",
+                                 "nome_base":  "raban_engine",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  7,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "dataclasses",
+                                                               "datetime",
+                                                               "json"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\reparo_completo_automatico.py",
+                                 "nome_base":  "reparo_completo_automatico",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\reparo_nucleo.py",
+                                 "nome_base":  "reparo_nucleo",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "os",
+                                                               "re",
+                                                               "shutil",
+                                                               "subprocess",
+                                                               "sys"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\report_generator.py",
+                                 "nome_base":  "report_generator",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  "fpdf"
+                             },
+                             {
+                                 "arquivo":  "modules\\rfq_generator.py",
+                                 "nome_base":  "rfq_generator",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "fpdf",
+                                                               "json"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\rum.py",
+                                 "nome_base":  "rum",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "os",
+                                                               "subprocess",
+                                                               "sys"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\run.py",
+                                 "nome_base":  "run",
+                                 "tem_main":  true,
+                                 "classes":  0,
+                                 "funcoes":  3,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "http.server",
+                                                               "os",
+                                                               "webbrowser"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\scanner_nucleo_iotec.py",
+                                 "nome_base":  "scanner_nucleo_iotec",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  "os"
+                             },
+                             {
+                                 "arquivo":  "modules\\sistema_de_inteligencia_interna.py",
+                                 "nome_base":  "sistema_de_inteligencia_interna",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  6,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "random",
+                                                               "typing"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\StrategicCore.py",
+                                 "nome_base":  "StrategicCore",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  [
+                                                               "metrics.architecture_analyzer",
+                                                               "metrics.market_analyzer",
+                                                               "metrics.revenue_analyzer",
+                                                               "metrics.risk_analyzer"
+                                                           ],
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\Technical_Brain.py",
+                                 "nome_base":  "Technical_Brain",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  1,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "os",
+                                                               "pathlib"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\telemetry_receiver.py",
+                                 "nome_base":  "telemetry_receiver",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\teste_voz.py",
+                                 "nome_base":  "teste_voz",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\ThreeBrainsEngine.py",
+                                 "nome_base":  "ThreeBrainsEngine",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\TRANSFORMATION_CORE_ENGINE.py",
+                                 "nome_base":  "TRANSFORMATION_CORE_ENGINE",
+                                 "tem_main":  true,
+                                 "classes":  3,
+                                 "funcoes":  8,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "importlib.util",
+                                                               "os"
+                                                           ]
+                             },
+                             {
+                                 "arquivo":  "modules\\vitals_analyzer.py",
+                                 "nome_base":  "vitals_analyzer",
+                                 "tem_main":  false,
+                                 "classes":  1,
+                                 "funcoes":  2,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules\\__init__.py",
+                                 "nome_base":  "__init__",
+                                 "tem_main":  false,
+                                 "classes":  0,
+                                 "funcoes":  0,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  {
+
+                                                           }
+                             },
+                             {
+                                 "arquivo":  "modules_extra\\NUCLEO_MASTER_CONSOLE.py",
+                                 "nome_base":  "NUCLEO_MASTER_CONSOLE",
+                                 "tem_main":  true,
+                                 "classes":  1,
+                                 "funcoes":  7,
+                                 "dependencias_internas":  {
+
+                                                           },
+                                 "dependencias_externas":  [
+                                                               "datetime",
+                                                               "os",
+                                                               "pathlib",
+                                                               "shutil"
+                                                           ]
+                             }
+                         ]
+}

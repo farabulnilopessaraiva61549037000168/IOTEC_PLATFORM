@@ -1,0 +1,38 @@
+============================================================
+RANKING DE PREDOMINANCIA DOS MAIN - IOTEC_PLATFORM
+Data/Hora: 2026-03-11 21:20:23
+Projeto: C:\Users\Bruno Lopes\IOTEC_PLATFORM
+============================================================
+
+TOTAL DE ARQUIVOS COM __main__: 37
+
+MAIN DOMINANTE PROVAVEL
+- Arquivo: modules\iotec_kernel_supercode.py
+- Score: 97.8
+- Linhas de codigo: 116
+- Classes: 6
+- Funcoes: 10
+- Imports internos: 0
+- Imports externos: 5
+- Bonus de nome: 22
+
+TOP 10 MAIN MAIS AVANCADOS
+- modules\iotec_kernel_supercode.py | score=97.8 | codigo=116 | classes=6 | funcoes=10 | internos=0 | externos=5 | bonus=22
+- modules\iotec_strategic_core.py | score=96.6 | codigo=112 | classes=5 | funcoes=12 | internos=0 | externos=3 | bonus=24
+- modules\INSTITUTIONA_ECOSYSTEM_CORE.py | score=94.35 | codigo=127 | classes=7 | funcoes=11 | internos=0 | externos=5 | bonus=10
+- modules\INSTITUTIONAL__ECOSYSTEM_CORE.py | score=94.35 | codigo=127 | classes=7 | funcoes=11 | internos=0 | externos=5 | bonus=10
+- modules\nucleo_perfis_coringa.py | score=88.6 | codigo=92 | classes=5 | funcoes=13 | internos=0 | externos=5 | bonus=10
+- modules\NÚCLEO_DE_AUDITORIA__VERSÃO_FINAL_DEFINITIVA.py | score=81.85 | codigo=97 | classes=4 | funcoes=17 | internos=0 | externos=3 | bonus=0
+- modules\NÚCLEO_DE_AUDITORIA_AVANÇADO_VERSÃO_ULTRA_SUPER.py | score=81.85 | codigo=97 | classes=4 | funcoes=17 | internos=0 | externos=3 | bonus=0
+- modules\NUCLEO_3_BRAINS_ENGINE.py | score=67.5 | codigo=110 | classes=4 | funcoes=6 | internos=0 | externos=4 | bonus=16
+- modules\TRANSFORMATION_CORE_ENGINE.py | score=65.85 | codigo=97 | classes=3 | funcoes=8 | internos=0 | externos=3 | bonus=16
+- modules\KNOWLEDGE_ENGINE.py | score=62.4 | codigo=108 | classes=3 | funcoes=10 | internos=0 | externos=3 | bonus=6
+
+CRITERIO USADO
+score = linhas_codigo*0.05 + classes*5 + funcoes*3 + imports_internos*6 + imports_externos*2 + bonus_nome
+bonus_nome favorece termos como boot, kernel, core, daemon, console, run, main, nucleo, iotec, engine
+
+ARQUIVOS GERADOS
+- TXT: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_RANKING_MAIN\ranking_main.txt
+- JSON: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_RANKING_MAIN\ranking_main.json
+============================================================

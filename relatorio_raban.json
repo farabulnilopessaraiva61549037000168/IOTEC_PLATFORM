@@ -1,0 +1,23 @@
+{
+    "data": "2026-02-19T19:00:01.592755",
+    "produto": {
+        "nome": "Núcleo Estratégico IOTEC",
+        "categoria": "Plataforma Analítica Institucional",
+        "ticket_medio_usd": 15000,
+        "clientes_estimados": 25,
+        "recorrencia_mensal": true
+    },
+    "benchmark_global": "Enterprise_AI",
+    "escala_operacional": "Escalável",
+    "projecoes": {
+        "receita_mensal_usd": 375000,
+        "receita_anual_usd": 4500000
+    },
+    "indice_previsibilidade_negocio": 0.82,
+    "avaliacao_bancaria_simulada": [
+        "Modelo economicamente relevante",
+        "Receita previsível",
+        "Posicionamento enterprise",
+        "Estrutura analisável institucionalmente"
+    ]
+}

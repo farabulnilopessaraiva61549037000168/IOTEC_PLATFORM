@@ -1,0 +1,113 @@
+=======================================================
+AUDITORIA INTERNA DO PROJETO: IOTEC_PLATFORM
+Data/Hora: 2026-03-11 16:16:35
+Projeto: C:\Users\Bruno Lopes\IOTEC_PLATFORM
+=======================================================
+
+RESUMO GERAL
+Pastas encontradas: 26
+Arquivos encontrados: 193
+Arquivos Python: 70
+Arquivos JS/TS: 0
+Arquivos de configuração/documentação: 0
+
+PASTAS DE PRIMEIRO NIVEL
+- backend | subpastas: 1 | arquivos: 0
+- core | subpastas: 1 | arquivos: 1
+- frontend | subpastas: 1 | arquivos: 0
+- logs | subpastas: 0 | arquivos: 30
+- marketplace | subpastas: 0 | arquivos: 0
+- modules | subpastas: 1 | arquivos: 117
+- modules_extra | subpastas: 0 | arquivos: 2
+- nucleo | subpastas: 9 | arquivos: 1
+- PAINEIS | subpastas: 0 | arquivos: 5
+- scripts | subpastas: 0 | arquivos: 0
+- state | subpastas: 0 | arquivos: 1
+- _AUDITORIA | subpastas: 0 | arquivos: 1
+- __pycache__ | subpastas: 0 | arquivos: 3
+
+VERIFICACAO DE ARQUIVOS CRITICOS
+[PENDENTE] README.md nao encontrado
+[PENDENTE] .gitignore nao encontrado
+[PENDENTE] .env nao encontrado
+[PENDENTE] .env.example nao encontrado
+[PENDENTE] requirements.txt nao encontrado
+[PENDENTE] pyproject.toml nao encontrado
+[PENDENTE] setup.py nao encontrado
+[PENDENTE] package.json nao encontrado
+[PENDENTE] docker-compose.yml nao encontrado
+[PENDENTE] Dockerfile nao encontrado
+
+POSSIVEIS PENDENCIAS E RISCOS
+[INFO] Pasta encontrada: C:\Users\Bruno Lopes\IOTEC_PLATFORM\__pycache__
+[INFO] Pasta encontrada: C:\Users\Bruno Lopes\IOTEC_PLATFORM\core\__pycache__
+[INFO] Pasta encontrada: C:\Users\Bruno Lopes\IOTEC_PLATFORM\modules\__pycache__
+[ATENCAO] Arquivos temporarios/log/backups encontrados: 8
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\.log
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\logs\auditoria_forense_iotec.py.log
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\logs\auditoria_total_iotec.py.log
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\logs\auto_library_loader.py.log
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\logs\daemon.log
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\logs\NUCLEO_MASTER_CONSOLE.py.log
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\logs\supervisor.log
+  - C:\Users\Bruno Lopes\IOTEC_PLATFORM\logs\voice_supervisor.log
+[ATENCAO] Possiveis arquivos duplicados por nome: 4
+  - __init__.cpython-311.pyc aparece 2x
+  - __init__.py aparece 2x
+  - auto_library_loader.cpython-311.pyc aparece 2x
+  - raban_engine.cpython-311.pyc aparece 2x
+
+ARQUIVOS GRANDES (> 5 MB)
+[OK] Nenhum arquivo grande acima de 5MB
+
+MODULOS PYTHON
+- C:\Users\Bruno Lopes\IOTEC_PLATFORM\modules | arquivos .py: 68
+- C:\Users\Bruno Lopes\IOTEC_PLATFORM\modules\__pycache__ | arquivos .py: 1
+- C:\Users\Bruno Lopes\IOTEC_PLATFORM\modules_extra | arquivos .py: 1
+
+MAPEAMENTO BASICO DE IMPORTS PYTHON
+- datetime | 27x
+- os | 19x
+- json | 16x
+- time | 11x
+- typing | 8x
+- random | 6x
+- sys | 5x
+- http.server | 5x
+- subprocess | 5x
+- dataclasses | 5x
+- pathlib | 4x
+- uuid | 3x
+- threading | 3x
+- math | 3x
+- statistics | 2x
+- pyttsx3 | 2x
+- shutil | 2x
+- fpdf | 2x
+- importlib.util | 1x
+- metrics.revenue_analyzer | 1x
+- metrics.risk_analyzer | 1x
+- modules.pricing | 1x
+- modules.product_variants | 1x
+- modules.documentation | 1x
+- metrics.architecture_analyzer | 1x
+- webbrowser | 1x
+- re | 1x
+- modules.nucleo | 1x
+- tkinter | 1x
+- metrics.market_analyzer | 1x
+
+AVALIACAO ESTRUTURAL
+[OK] Estrutura backend presente
+[OK] Estrutura frontend presente
+[OK] Estrutura core presente
+[PENDENTE] README.md ausente na raiz
+[PENDENTE] .gitignore ausente na raiz
+[ATENCAO] Nenhum manifesto claro de dependencias encontrado (nem requirements.txt nem package.json)
+
+=======================================================
+AUDITORIA CONCLUIDA
+Relatorio TXT: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_AUDITORIA\relatorio_auditoria.txt
+Relatorio JSON: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_AUDITORIA\relatorio_auditoria.json
+=======================================================
+Relatorio TXT: C:\Users\Bruno Lopes\IOTEC_PLATFORM\_AUDITORIA\relatorio_auditoria.txt

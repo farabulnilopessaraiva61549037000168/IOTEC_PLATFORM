@@ -1,0 +1,159 @@
+{
+    "certificacao": "IOTEC INTERNAL AUDIT CERTIFIED",
+    "data": "2026-03-01 18:49:49",
+    "estrutura": {
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM": [
+            ".log",
+            "components.json",
+            "core_map.json",
+            "designs.json",
+            "MAPA_NUCLEO.json",
+            "NUCLEO_MASTER_CONSOLE.py",
+            "relatorio_raban.json",
+            "suppliers.json"
+        ],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\backend": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\backend\\python": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\core": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\frontend": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\frontend\\electron": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\logs": [
+            "auditoria_forense_iotec.py.log",
+            "auditoria_total_iotec.py.log",
+            "auto_library_loader.py.log",
+            "daemon.log",
+            "log_20260218_145730.txt",
+            "log_20260221_183943.txt",
+            "log_20260221_184617.txt",
+            "log_20260221_203724.txt",
+            "log_20260221_204304.txt",
+            "log_20260222_000350.txt",
+            "log_20260222_000648.txt",
+            "log_20260222_000745.txt",
+            "log_20260223_003509.txt",
+            "log_20260224_214141.txt",
+            "log_20260227_211726.txt",
+            "log_20260301_175109.txt",
+            "log_20260301_180704.txt",
+            "log_20260301_182925.txt",
+            "log_20260301_183300.txt",
+            "log_20260301_184347.txt",
+            "log_20260301_184814.txt",
+            "NUCLEO_MASTER_CONSOLE.py.log",
+            "RELATORIO_AUDITORIA_IOTEC.json",
+            "RELATORIO_FORENSE_IOTEC.json",
+            "supervisor.log"
+        ],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\marketplace": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules": [
+            "adaptive_gateway.py",
+            "auditoria_forense_iotec.py",
+            "auditoria_total_iotec.py",
+            "audit_logger.py",
+            "auto_library_loader.py",
+            "bank_meeting_simulator.py",
+            "bom_generator.py",
+            "Commercial_Brain.py",
+            "config.py",
+            "core_daemon.py",
+            "database.py",
+            "emergency_trigger.py",
+            "ESQUELETO_PYTHON_DO_NÚCLEO_main.py",
+            "event_bus.py",
+            "EvolutionBrain.py",
+            "Fluxo_central_nucleo_central.py",
+            "institucional_brian.py",
+            "institutional_environment.py",
+            "institutional_gateway.py",
+            "Interface_Meta_Console.py",
+            "IOBooster_Main.py",
+            "IOTEC_COMMERCIAL_INTELLIGENCE.py",
+            "IOTEC_META_CONSOLE.py",
+            "KNOWLEDGE_ENGINE.py",
+            "meta_console.py",
+            "nucleo.py",
+            "NUCLEO_3_BRAINS_ENGINE.py",
+            "nucleo_auto.py",
+            "nucleo_perfis_coringa.py",
+            "Plataforma_IO_Booster.py",
+            "prevenção_integrada.py",
+            "prev_integrada_avancada.py",
+            "raban_engine.py",
+            "report_generator.py",
+            "rfq_generator.py",
+            "rum.py",
+            "run.py",
+            "Technical_Brain.py",
+            "telemetry_receiver.py",
+            "ThreeBrainsEngine.py",
+            "TRANSFORMATION_CORE_ENGINE.py",
+            "vitals_analyzer.py"
+        ],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\modules\\__pycache__": [
+            "auto_library_loader.cpython-311.pyc",
+            "raban_engine.cpython-311.pyc"
+        ],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\almoxarifado": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\almoxarifado\\auditoria": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\almoxarifado\\financeiro": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\gavetas": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\gavetas\\inteligencia": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\gavetas\\operacoes": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\knowledge_core": [
+            "economic_knowledge.json"
+        ],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\mesa": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\nucleo\\mesa\\diretoria": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\PAINEIS": [
+            "painel_auditoria.json",
+            "painel_engenharia.json",
+            "painel_executivo.json",
+            "painel_financeiro.json",
+            "painel_operacional.json"
+        ],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\scripts": [],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\state": [
+            "last_state.json"
+        ],
+        "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM\\__pycache__": [
+            "auto_library_loader.cpython-311.pyc",
+            "config.cpython-311.pyc",
+            "raban_engine.cpython-311.pyc"
+        ]
+    },
+    "ativos_tecnologicos": {
+        "total_arquivos": 87,
+        "tamanho_bytes": 181662,
+        "tamanho_mb": 0.17
+    },
+    "capacidade_operacional": {
+        "ecossistemas": [
+            "digital",
+            "rede",
+            "atmosfera (dados)",
+            "subsolo (infraestrutura)",
+            "maritimo (expansivel)",
+            "espacial (conceitual)"
+        ],
+        "equivalencia_frota": {
+            "micro_servicos": 87,
+            "nucleos_operacionais": 19
+        }
+    },
+    "avaliacao_financeira": {
+        "metodo": "Engenharia reversa + esforço humano equivalente",
+        "valor_unitario_codigo": 2500,
+        "indice_complexidade": 1.8,
+        "ativo_bruto_estimado_BRL": 391500.0
+    },
+    "selos_tecnicos": [
+        "AUDITORIA INTERNA VALIDADA",
+        "PADRAO ANALISE FORENSE DIGITAL",
+        "SIMULACAO TCU",
+        "SIMULACAO RECEITA FEDERAL",
+        "SIMULACAO COAF",
+        "INTEGRIDADE ESTRUTURAL APROVADA",
+        "5bd3cacfd65016d92c26f4381fe47aca643ed51f4e5e30f808de9e941de19df6"
+    ]
+}

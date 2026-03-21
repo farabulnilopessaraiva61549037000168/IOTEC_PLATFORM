@@ -1,0 +1,246 @@
+{
+    "last_update": "2026-02-21T18:13:25.191490",
+    "identity": "Automação Empresarial Inteligente",
+    "modules": [
+        {
+            "name": "adaptive_gateway",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:44:22.272973",
+            "sector": "Geral"
+        },
+        {
+            "name": "audit_logger",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:26:22.016231",
+            "sector": "Governança"
+        },
+        {
+            "name": "auto_library_loader",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:42:51.814821",
+            "sector": "Automação"
+        },
+        {
+            "name": "bank_meeting_simulator",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:01:22.209895",
+            "sector": "Geral"
+        },
+        {
+            "name": "bom_generator",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:01:01.137591",
+            "sector": "Geral"
+        },
+        {
+            "name": "Commercial_Brain",
+            "type": "python_module",
+            "last_update": "2026-02-18T18:37:39.179953",
+            "sector": "Inteligência Artificial"
+        },
+        {
+            "name": "config",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:29:16.123136",
+            "sector": "Geral"
+        },
+        {
+            "name": "core_daemon",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:07:48.673403",
+            "sector": "Infraestrutura"
+        },
+        {
+            "name": "database",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:50:02.065218",
+            "sector": "Geral"
+        },
+        {
+            "name": "emergency_trigger",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:25:25.415206",
+            "sector": "Geral"
+        },
+        {
+            "name": "ESQUELETO_PYTHON_DO_NÚCLEO_main",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:20:59.638751",
+            "sector": "Inteligência Artificial"
+        },
+        {
+            "name": "event_bus",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:22:05.846359",
+            "sector": "Geral"
+        },
+        {
+            "name": "EvolutionBrain",
+            "type": "python_module",
+            "last_update": "2026-02-18T18:38:24.953071",
+            "sector": "Inteligência Artificial"
+        },
+        {
+            "name": "Fluxo_central_nucleo_central",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:53:05.377129",
+            "sector": "Geral"
+        },
+        {
+            "name": "institucional_brian",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:03:23.136746",
+            "sector": "Geral"
+        },
+        {
+            "name": "institutional_environment",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:04:46.545545",
+            "sector": "Geral"
+        },
+        {
+            "name": "institutional_gateway",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:39:20.638910",
+            "sector": "Geral"
+        },
+        {
+            "name": "Interface_Meta_Console",
+            "type": "python_module",
+            "last_update": "2026-02-18T18:41:10.531641",
+            "sector": "Geral"
+        },
+        {
+            "name": "IOBooster_Main",
+            "type": "python_module",
+            "last_update": "2026-02-19T13:51:41.030568",
+            "sector": "Inteligência Artificial"
+        },
+        {
+            "name": "IOTEC_COMMERCIAL_INTELLIGENCE",
+            "type": "python_module",
+            "last_update": "2026-02-18T14:59:02.471280",
+            "sector": "Geral"
+        },
+        {
+            "name": "IOTEC_META_CONSOLE",
+            "type": "python_module",
+            "last_update": "2026-02-18T15:10:35.227561",
+            "sector": "Geral"
+        },
+        {
+            "name": "KNOWLEDGE_ENGINE",
+            "type": "python_module",
+            "last_update": "2026-02-19T15:22:37.970085",
+            "sector": "Geral"
+        },
+        {
+            "name": "meta_console",
+            "type": "python_module",
+            "last_update": "2026-02-18T15:26:56.755047",
+            "sector": "Geral"
+        },
+        {
+            "name": "nucleo",
+            "type": "python_module",
+            "last_update": "2026-02-18T12:58:37.710581",
+            "sector": "Geral"
+        },
+        {
+            "name": "nucleo_auto",
+            "type": "python_module",
+            "last_update": "2026-02-18T15:28:49.798489",
+            "sector": "Automação"
+        },
+        {
+            "name": "NUCLEO_MASTER_CONSOLE",
+            "type": "python_module",
+            "last_update": "2026-02-18T14:57:16.689644",
+            "sector": "Geral"
+        },
+        {
+            "name": "nucleo_perfis_coringa",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:49:03.778279",
+            "sector": "Geral"
+        },
+        {
+            "name": "Plataforma_IO_Booster",
+            "type": "python_module",
+            "last_update": "2026-02-19T13:38:29.766527",
+            "sector": "Geral"
+        },
+        {
+            "name": "prevenção_integrada",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:47:15.723316",
+            "sector": "Geral"
+        },
+        {
+            "name": "prev_integrada_avancada",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:48:17.545340",
+            "sector": "Geral"
+        },
+        {
+            "name": "raban_engine",
+            "type": "python_module",
+            "last_update": "2026-02-19T15:59:39.062131",
+            "sector": "Geral"
+        },
+        {
+            "name": "report_generator",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:03:06.316667",
+            "sector": "Geral"
+        },
+        {
+            "name": "rfq_generator",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:02:08.417527",
+            "sector": "Geral"
+        },
+        {
+            "name": "rum",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:45:49.849501",
+            "sector": "Geral"
+        },
+        {
+            "name": "run",
+            "type": "python_module",
+            "last_update": "2026-02-19T16:05:41.133222",
+            "sector": "Geral"
+        },
+        {
+            "name": "Technical_Brain",
+            "type": "python_module",
+            "last_update": "2026-02-18T18:36:21.477232",
+            "sector": "Inteligência Artificial"
+        },
+        {
+            "name": "telemetry_receiver",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:23:10.158620",
+            "sector": "Geral"
+        },
+        {
+            "name": "ThreeBrainsEngine",
+            "type": "python_module",
+            "last_update": "2026-02-18T18:39:19.238737",
+            "sector": "Inteligência Artificial"
+        },
+        {
+            "name": "TRANSFORMATION_CORE_ENGINE",
+            "type": "python_module",
+            "last_update": "2026-02-18T15:00:43.705362",
+            "sector": "Infraestrutura"
+        },
+        {
+            "name": "vitals_analyzer",
+            "type": "python_module",
+            "last_update": "2026-02-19T14:24:00.677094",
+            "sector": "Geral"
+        }
+    ]
+}

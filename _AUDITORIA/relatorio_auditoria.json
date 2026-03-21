@@ -1,0 +1,79 @@
+﻿{
+    "projeto":  "C:\\Users\\Bruno Lopes\\IOTEC_PLATFORM",
+    "data_hora":  "2026-03-11 16:16:48",
+    "total_pastas":  26,
+    "total_arquivos":  193,
+    "arquivos_python":  70,
+    "arquivos_js_ts":  0,
+    "arquivos_config":  0,
+    "arquivos_grandes":  0,
+    "arquivos_temporarios":  8,
+    "duplicados_por_nome":  4,
+    "status_criticos":  [
+                            {
+                                "Arquivo":  "README.md",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  ".gitignore",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  ".env",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  ".env.example",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  "requirements.txt",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  "pyproject.toml",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  "setup.py",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  "package.json",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  "docker-compose.yml",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            },
+                            {
+                                "Arquivo":  "Dockerfile",
+                                "Status":  "Ausente",
+                                "Caminho":  ""
+                            }
+                        ],
+    "pastas_raiz":  [
+                        "backend",
+                        "core",
+                        "frontend",
+                        "logs",
+                        "marketplace",
+                        "modules",
+                        "modules_extra",
+                        "nucleo",
+                        "PAINEIS",
+                        "scripts",
+                        "state",
+                        "_AUDITORIA",
+                        "__pycache__"
+                    ]
+}
