@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+logs/
+state/
+_ARQUIVO_MORTO_BAK/
+_QUARENTENA_DUPLICADOS/
+*.log
+.iotec_deploy/
